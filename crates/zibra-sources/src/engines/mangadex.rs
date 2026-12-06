@@ -1,3 +1,4 @@
+use crate::extractor::parse_upload_date;
 use crate::{MangaPageResult, Source};
 use async_trait::async_trait;
 use serde_json::Value;
@@ -51,10 +52,35 @@ impl MangaDexSource {
             }
         }
 
+        let mut genres: Vec<String> = attrs
+            .get("tags")
+            .and_then(|t| t.as_array())
+            .map(|arr| {
+                arr.iter()
+                    .filter_map(|tag| {
+                        tag.get("attributes")
+                            .and_then(|a| a.get("name"))
+                            .and_then(|n| n.get("en").or_else(|| n.as_object().and_then(|m| m.values().next())))
+                            .and_then(|s| s.as_str())
+                            .map(|s| s.trim().to_string())
+                    })
+                    .filter(|s| !s.is_empty())
+                    .collect()
+            })
+            .unwrap_or_default();
+        if let Some(rating) = attrs.get("contentRating").and_then(|v| v.as_str()) {
+            if matches!(rating, "erotica" | "pornographic")
+                && !genres.iter().any(|g| g == "18+" || g.eq_ignore_ascii_case("nsfw"))
+            {
+                genres.push("18+".to_string());
+            }
+        }
+
         let cover_url = cover_file.map(|f| format!("https://uploads.mangadex.org/covers/{}/{}", id, f));
         let mut m = Manga::new(id, title, "MANGADEX");
         m.cover_url = cover_url;
         m.description = desc;
+        m.genres = genres;
         m.is_manhwa = is_manhwa;
         m.enrich_manhwa_tags();
         Some(m)
@@ -84,8 +110,12 @@ impl MangaDexSource {
             .and_then(|d| d.as_array())
             .map(|arr| arr.iter().filter_map(|v| self.parse_manga_data(v)).collect())
             .unwrap_or_default();
+        let total = root.get("total").and_then(|v| v.as_u64()).unwrap_or(0);
+        let offset = root.get("offset").and_then(|v| v.as_u64()).unwrap_or(0);
+        let limit = root.get("limit").and_then(|v| v.as_u64()).unwrap_or(24);
+        let has_next_page = !items.is_empty() && (total == 0 || offset + limit < total);
         Ok(MangaPageResult {
-            has_next_page: !items.is_empty(),
+            has_next_page,
             items,
         })
     }
@@ -152,15 +182,30 @@ impl Source for MangaDexSource {
     }
 
     async fn chapters(&self, manga: &Manga) -> anyhow::Result<Vec<Chapter>> {
-        let url = format!(
-            "{}/manga/{}/feed?limit=200&translatedLanguage[]=en&translatedLanguage[]=ar&order[chapter]=desc",
-            self.api_url, manga.id
-        );
-        let root = self.get_json(&url).await?;
         let mut list = Vec::new();
-        if let Some(arr) = root.get("data").and_then(|d| d.as_array()) {
+        let mut seen = std::collections::HashSet::new();
+        let limit = 500usize;
+        let mut offset = 0usize;
+
+        for _batch in 0..30 {
+            let url = format!(
+                "{}/manga/{}/feed?limit={}&offset={}&translatedLanguage[]=en&translatedLanguage[]=ar&order[chapter]=desc",
+                self.api_url, manga.id, limit, offset
+            );
+            let root = self.get_json(&url).await?;
+            let Some(arr) = root.get("data").and_then(|d| d.as_array()) else {
+                break;
+            };
+            if arr.is_empty() {
+                break;
+            }
+
+            let mut added = 0usize;
             for item in arr {
                 let Some(ch_id) = item.get("id").and_then(|v| v.as_str()) else { continue };
+                if !seen.insert(ch_id.to_string()) {
+                    continue;
+                }
                 let Some(attrs) = item.get("attributes") else { continue };
                 let ch_num_str = attrs.get("chapter").and_then(|v| v.as_str()).unwrap_or("1");
                 let ch_title = attrs.get("title").and_then(|v| v.as_str()).unwrap_or("");
@@ -169,13 +214,27 @@ impl Source for MangaDexSource {
                 } else {
                     format!("Ch. {} - {}", ch_num_str, ch_title)
                 };
-                list.push(Chapter::new(
+                let mut ch = Chapter::new(
                     ch_id.to_string(),
                     manga.id.clone(),
                     label,
                     ch_num_str.parse::<f32>().ok(),
                     "MANGADEX",
-                ));
+                );
+                ch.upload_date = attrs
+                    .get("readableAt")
+                    .or_else(|| attrs.get("publishAt"))
+                    .or_else(|| attrs.get("updatedAt"))
+                    .and_then(|v| v.as_str())
+                    .and_then(parse_upload_date);
+                list.push(ch);
+                added += 1;
+            }
+
+            let total = root.get("total").and_then(|v| v.as_u64()).unwrap_or(0) as usize;
+            offset += arr.len();
+            if added == 0 || arr.len() < limit || (total > 0 && offset >= total) {
+                break;
             }
         }
         Ok(list)
