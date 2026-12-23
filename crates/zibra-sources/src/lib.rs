@@ -14,6 +14,12 @@ pub struct MangaPageResult {
     pub has_next_page: bool,
 }
 
+#[derive(Debug, Clone)]
+pub struct ChapterBatch {
+    pub chapters: Vec<Chapter>,
+    pub incomplete: bool,
+}
+
 #[async_trait]
 pub trait Source: Send + Sync {
     fn id(&self) -> &str;
@@ -27,59 +33,23 @@ pub trait Source: Send + Sync {
         if self.tags().contains(&SourceTag::Nsfw) {
             return true;
         }
-        let combined = format!(
-            "{} {} {}",
-            self.id().to_lowercase(),
-            self.name().to_lowercase(),
-            self.base_url().to_lowercase()
-        );
-        const ADULT_KEYWORDS: &[&str] = &[
-            "18+",
-            "+18",
-            "nsfw",
-            "hentai",
-            "adult",
-            "erotica",
-            "smut",
-            "porn",
-            "xxx",
-            "milftoon",
-            "nhentai",
-            "hitomi",
-            "imhentai",
-            "e-hentai",
-            "exhentai",
-            "hentairead",
-            "hentai2read",
-            "hentaifox",
-            "multporn",
-            "8muses",
-            "luscious",
-            "pururin",
-            "tsumino",
-            "simply-hentai",
-            "asmhentai",
-            "wnacg",
-            "18comic",
-            "jmcomic",
-            "manhwa18",
-            "manga18",
-            "webtoon18",
-            "hentaidex",
-            "doujins",
-            "allporncomic",
-            "myreadingmanga",
-            "yaoimanga",
-        ];
-        ADULT_KEYWORDS.iter().any(|k| combined.contains(k))
+        zibra_core::is_nsfw_source_text(self.id(), self.name(), self.base_url())
     }
 
     fn icon_url(&self) -> String {
-        let host = url::Url::parse(self.base_url())
-            .ok()
-            .and_then(|u| u.host_str().map(String::from))
-            .unwrap_or_else(|| format!("{}.com", self.name().to_lowercase().replace(' ', "")));
-        format!("https://www.google.com/s2/favicons?domain={}&sz=128", host)
+        let Ok(parsed) = url::Url::parse(self.base_url()) else {
+            return String::new();
+        };
+        let Some(host) = parsed.host_str() else {
+            return String::new();
+        };
+        if host.eq_ignore_ascii_case("localhost") || host == "127.0.0.1" {
+            return String::new();
+        }
+        match parsed.port() {
+            Some(p) => format!("{}://{}:{}/favicon.ico", parsed.scheme(), host, p),
+            None => format!("{}://{}/favicon.ico", parsed.scheme(), host),
+        }
     }
 
     async fn popular(&self, page: u32) -> anyhow::Result<MangaPageResult>;
@@ -87,5 +57,21 @@ pub trait Source: Send + Sync {
     async fn search(&self, page: u32, query: &str) -> anyhow::Result<MangaPageResult>;
     async fn details(&self, manga: &Manga) -> anyhow::Result<Manga>;
     async fn chapters(&self, manga: &Manga) -> anyhow::Result<Vec<Chapter>>;
+
+    async fn chapters_streamed(
+        &self,
+        manga: &Manga,
+        on_chunk: &(dyn Fn(Vec<Chapter>) + Send + Sync),
+    ) -> anyhow::Result<ChapterBatch> {
+        let chapters = self.chapters(manga).await?;
+        if !chapters.is_empty() {
+            on_chunk(chapters.clone());
+        }
+        Ok(ChapterBatch {
+            chapters,
+            incomplete: false,
+        })
+    }
+
     async fn pages(&self, chapter: &Chapter) -> anyhow::Result<Vec<MangaPage>>;
 }

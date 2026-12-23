@@ -13,9 +13,54 @@ pub struct Manga {
     pub artist: Option<String>,
     pub genres: Vec<String>,
     pub status: Option<String>,
+    #[serde(default)]
+    pub user_status: Option<String>,
     pub cached_chapter_count: Option<u32>,
     pub url: Option<String>,
     pub is_manhwa: bool,
+}
+
+pub const NSFW_EXPLICIT_WORDS: &[&str] = &[
+    "18+", "+18", "nsfw", "hentai", "erotica", "erotic", "ecchi", "uncensored", "doujin",
+    "futanari", "pornhwa", "manhwa18", "manga18", "webtoon18", "yaoi", "hanime", "dewasa",
+    "للكبار", "اباحي",
+];
+
+pub const NSFW_TAG_WORDS: &[&str] = &[
+    "r18", "xxx", "smut", "porn", "adult", "mature", "milf", "yuri", "bara",
+];
+
+pub const NSFW_SOURCE_HOSTS: &[&str] = &[
+    "nhentai", "hitomi", "imhentai", "e-hentai", "exhentai", "simply-hentai", "asmhentai",
+    "wnacg", "18comic", "jmcomic", "comic18", "multporn", "8muses", "luscious", "pururin",
+    "tsumino", "allporncomic", "myreadingmanga", "toomics", "harimanga", "toonily",
+    "templetoons", "hiperdex", "manhwaden", "manytoon",
+];
+
+pub fn contains_whole_word(haystack_lower: &str, needle: &str) -> bool {
+    for (idx, _) in haystack_lower.match_indices(needle) {
+        let before_ok = haystack_lower[..idx]
+            .chars()
+            .next_back()
+            .is_none_or(|c| !c.is_alphanumeric());
+        let after_ok = haystack_lower[idx + needle.len()..]
+            .chars()
+            .next()
+            .is_none_or(|c| !c.is_alphanumeric());
+        if before_ok && after_ok {
+            return true;
+        }
+    }
+    false
+}
+
+pub fn is_nsfw_source_text(id: &str, name: &str, base_url: &str) -> bool {
+    let combined = format!("{} {} {}", id, name, base_url).to_lowercase();
+    NSFW_EXPLICIT_WORDS
+        .iter()
+        .chain(NSFW_TAG_WORDS.iter())
+        .chain(NSFW_SOURCE_HOSTS.iter())
+        .any(|k| contains_whole_word(&combined, k))
 }
 
 impl Manga {
@@ -38,6 +83,7 @@ impl Manga {
                 Vec::new()
             },
             status: None,
+            user_status: None,
             cached_chapter_count: None,
             url: Some(id_str),
             is_manhwa,
@@ -71,17 +117,32 @@ impl Manga {
     }
 
     pub fn is_nsfw(&self) -> bool {
-        let keywords = [
-            "18+", "+18", "nsfw", "hentai", "adult", "erotica", "smut", "porn", "xxx",
-            "ecchi", "mature", "milf", "uncensored", "doujinshi", "للكبار", "+18",
-        ];
-        let combined = format!(
-            "{} {} {}",
-            self.title.to_lowercase(),
-            self.url.as_deref().unwrap_or(&self.id).to_lowercase(),
-            self.genres.join(" ").to_lowercase()
-        );
-        keywords.iter().any(|k| combined.contains(k))
+        let title_lower = self.title.to_lowercase();
+        if NSFW_EXPLICIT_WORDS
+            .iter()
+            .any(|k| contains_whole_word(&title_lower, k))
+        {
+            return true;
+        }
+        let genres_lower = self.genres.join(" ").to_lowercase();
+        if NSFW_EXPLICIT_WORDS
+            .iter()
+            .chain(NSFW_TAG_WORDS.iter())
+            .any(|k| contains_whole_word(&genres_lower, k))
+        {
+            return true;
+        }
+        let meta_lower = format!(
+            "{} {}",
+            self.url.as_deref().unwrap_or(&self.id),
+            self.source_id
+        )
+        .to_lowercase();
+        NSFW_EXPLICIT_WORDS
+            .iter()
+            .chain(NSFW_TAG_WORDS.iter())
+            .chain(NSFW_SOURCE_HOSTS.iter())
+            .any(|k| contains_whole_word(&meta_lower, k))
     }
 }
 
@@ -167,6 +228,8 @@ pub struct ReadingProgress {
     pub manga_id: String,
     pub chapter_id: String,
     pub page_index: usize,
+    #[serde(default)]
+    pub total_pages: Option<usize>,
     pub scroll_offset_y: f32,
     pub chapter_number: Option<f32>,
     pub updated_at: i64,
@@ -221,49 +284,6 @@ impl SourceTag {
             SourceTag::Nsfw => "18+ NSFW",
         }
     }
-
-    pub fn badge_color_rgb(&self) -> (u8, u8, u8) {
-        match self {
-            SourceTag::Manhwa | SourceTag::Webtoon => (111, 221, 226),
-            SourceTag::Arabic => (161, 211, 154),
-            SourceTag::English => (166, 200, 255),
-            SourceTag::OfficialApi | SourceTag::FastCdn => (255, 186, 143),
-            SourceTag::VerifiedWorking => (129, 230, 165),
-            SourceTag::Popular => (255, 177, 200),
-            SourceTag::EcdhEncrypted => (211, 187, 253),
-            SourceTag::Nsfw => (255, 82, 82),
-            _ => (188, 199, 220),
-        }
-    }
-}
-
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
-pub enum CatalogSortMode {
-    RecommendedOrder,
-    PinnedFirst,
-    FastestLatency,
-    Alphabetical,
-    LanguageGroup,
-}
-
-impl CatalogSortMode {
-    pub const ALL: &'static [CatalogSortMode] = &[
-        CatalogSortMode::RecommendedOrder,
-        CatalogSortMode::PinnedFirst,
-        CatalogSortMode::FastestLatency,
-        CatalogSortMode::Alphabetical,
-        CatalogSortMode::LanguageGroup,
-    ];
-
-    pub fn label(&self) -> &'static str {
-        match self {
-            CatalogSortMode::RecommendedOrder => "Recommended (Priority Rank)",
-            CatalogSortMode::PinnedFirst => "Pinned First",
-            CatalogSortMode::FastestLatency => "Fastest Response (ms)",
-            CatalogSortMode::Alphabetical => "Alphabetical (A-Z)",
-            CatalogSortMode::LanguageGroup => "Language Group",
-        }
-    }
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -281,17 +301,27 @@ pub struct DownloadedChapter {
     pub archive_path: Option<PathBuf>,
 }
 
+/// Lightweight on-disk Feed metadata entry cached up to 30 days (no chapter pages stored).
 #[derive(Debug, Clone, Serialize, Deserialize)]
-pub struct FeedItem {
-    pub manga: Manga,
-    pub chapter: Chapter,
-    pub is_read: bool,
+pub struct FeedCacheEntry {
+    pub manga_id: String,
+    pub source_id: String,
+    pub manga_title: String,
+    pub cover_url: Option<String>,
+    pub manga_url: Option<String>,
+    pub chapter_id: String,
+    pub chapter_title: String,
+    pub chapter_number: Option<f32>,
+    pub upload_date: Option<i64>,
+    pub chapter_url: Option<String>,
+    pub cached_at: i64,
 }
 
+/// Aggregated per-manga progress used to keep UI percentages reactive to new chapters.
 #[derive(Debug, Clone, Serialize, Deserialize)]
-pub struct RepositorySourceDescriptor {
-    pub id: String,
-    pub name: String,
-    pub language: String,
-    pub home_url: String,
+pub struct MangaProgressSummary {
+    pub cached_chapter_count: Option<u32>,
+    pub read_chapters: usize,
+    pub page_index: usize,
+    pub total_pages: Option<usize>,
 }
