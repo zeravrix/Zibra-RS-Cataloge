@@ -65,6 +65,29 @@ impl DesktopDownloader {
         &self.downloads_dir
     }
 
+    pub fn resolve_chapter_paths(
+        &self,
+        manga: &Manga,
+        chapter: &Chapter,
+    ) -> anyhow::Result<(PathBuf, PathBuf, PathBuf)> {
+        let safe_manga = sanitize_filename(&manga.title);
+        let safe_chapter = sanitize_filename(&chapter.title);
+        if matches!(safe_manga.as_str(), "." | "..") || matches!(safe_chapter.as_str(), "." | "..") {
+            anyhow::bail!("Refusing unsafe dot-segment path in download");
+        }
+        let stem = chapter_archive_stem(&safe_chapter, &chapter.id);
+        let manga_dir = self.downloads_dir.join(&safe_manga);
+        if manga_dir.parent() != Some(self.downloads_dir.as_path()) {
+            anyhow::bail!("Manga download path escaped downloads directory");
+        }
+        let temp_dir = manga_dir.join(format!(".tmp_{}", stem));
+        let target_cbz = manga_dir.join(format!("{}.cbz", stem));
+        if target_cbz.parent() != Some(manga_dir.as_path()) {
+            anyhow::bail!("Chapter download path escaped manga directory");
+        }
+        Ok((manga_dir, temp_dir, target_cbz))
+    }
+
     pub fn jobs(&self) -> Vec<DownloadJobState> {
         self.jobs.read().clone()
     }
@@ -153,7 +176,7 @@ impl DesktopDownloader {
                 }
             }
         }
-        results.sort_by(|a, b| b.downloaded_at.cmp(&a.downloaded_at));
+        results.sort_by_key(|a| std::cmp::Reverse(a.downloaded_at));
         results
     }
 
@@ -258,10 +281,7 @@ impl DesktopDownloader {
             });
         }
 
-        let safe_manga = sanitize_filename(&manga.title);
-        let safe_chapter = sanitize_filename(&chapter.title);
-        let manga_dir = self.downloads_dir.join(&safe_manga);
-        let temp_dir = manga_dir.join(format!(".tmp_{}", safe_chapter));
+        let (manga_dir, temp_dir, target_cbz) = self.resolve_chapter_paths(&manga, &chapter)?;
         fs::create_dir_all(&temp_dir)?;
         self.ensure_local_cover(&manga, &manga_dir).await;
 
@@ -358,7 +378,6 @@ impl DesktopDownloader {
             archive_images.push(img);
         }
 
-        let target_cbz = manga_dir.join(format!("{}.cbz", safe_chapter));
         let comic_info = format!(
             "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<ComicInfo>\n  <Series>{}</Series>\n  <Title>{}</Title>\n  <PageCount>{}</PageCount>\n</ComicInfo>",
             xml_escape(&manga.title),
@@ -507,6 +526,18 @@ pub fn build_image_referers(image_url: &str, primary_referer: Option<&str>) -> V
     referer_candidates
 }
 
+const IMAGE_FETCH_TOTAL_TIMEOUT: Duration = Duration::from_secs(10);
+
+pub fn is_transport_failure(err: &anyhow::Error) -> bool {
+    err.chain().any(|cause| {
+        if let Some(re) = cause.downcast_ref::<reqwest::Error>() {
+            re.is_connect() || re.is_timeout() || re.is_request()
+        } else {
+            false
+        }
+    })
+}
+
 pub async fn fetch_image_with_referers(
     client: &reqwest::Client,
     image_url: &str,
@@ -515,8 +546,20 @@ pub async fn fetch_image_with_referers(
     min_bytes: usize,
 ) -> anyhow::Result<Vec<u8>> {
     let mut last_err = anyhow::anyhow!("Failed to fetch image {}", image_url);
+    let deadline = tokio::time::Instant::now() + IMAGE_FETCH_TOTAL_TIMEOUT;
+
+    let has_explicit_ua = extra_headers
+        .keys()
+        .any(|k| k.eq_ignore_ascii_case("user-agent"));
+    let has_explicit_cookie = extra_headers
+        .keys()
+        .any(|k| k.eq_ignore_ascii_case("cookie"));
 
     for ref_opt in referers {
+        if tokio::time::Instant::now() >= deadline {
+            return Err(last_err);
+        }
+
         let mut req = client
             .get(image_url)
             .header(
@@ -524,6 +567,13 @@ pub async fn fetch_image_with_referers(
                 "image/webp,image/png,image/jpeg,image/gif,image/avif,image/x-icon,image/*,*/*;q=0.8",
             )
             .header("Accept-Language", "en-US,en;q=0.9,ar;q=0.8");
+        req = crate::session::apply_host_session_headers(
+            req,
+            image_url,
+            false,
+            !has_explicit_ua,
+            !has_explicit_cookie,
+        );
 
         for (k, v) in extra_headers {
             if !k.eq_ignore_ascii_case("referer") {
@@ -534,14 +584,35 @@ pub async fn fetch_image_with_referers(
             req = req.header("Referer", r);
         }
 
-        match req.send().await {
+        let send_res = match tokio::time::timeout_at(deadline, req.send()).await {
+            Ok(res) => res,
+            Err(_) => {
+                return Err(anyhow::anyhow!(
+                    "Image fetch timed out after {}s for {}",
+                    IMAGE_FETCH_TOTAL_TIMEOUT.as_secs(),
+                    image_url
+                ));
+            }
+        };
+
+        match send_res {
             Ok(resp) if resp.status().is_success() => {
                 if let Some(cl) = resp.content_length() {
                     if cl > MAX_SAFE_IMAGE_BYTES {
                         anyhow::bail!("Image response {} exceeds size guard", cl);
                     }
                 }
-                match resp.bytes().await {
+                let bytes_res = match tokio::time::timeout_at(deadline, resp.bytes()).await {
+                    Ok(res) => res,
+                    Err(_) => {
+                        return Err(anyhow::anyhow!(
+                            "Image body read timed out after {}s for {}",
+                            IMAGE_FETCH_TOTAL_TIMEOUT.as_secs(),
+                            image_url
+                        ));
+                    }
+                };
+                match bytes_res {
                     Ok(b) if b.len() as u64 > MAX_SAFE_IMAGE_BYTES => {
                         last_err = anyhow::anyhow!("Image response exceeds memory guard");
                     }
@@ -561,15 +632,25 @@ pub async fn fetch_image_with_referers(
                         );
                     }
                     Err(e) => {
-                        last_err = e.into();
+                        let err = anyhow::Error::from(e);
+                        if is_transport_failure(&err) {
+                            return Err(err);
+                        }
+                        last_err = err;
                     }
                 }
             }
             Ok(resp) => {
-                last_err = anyhow::anyhow!("HTTP {} fetching image {}", resp.status(), image_url);
+                let status = resp.status();
+                last_err = anyhow::anyhow!("HTTP {} fetching image {}", status, image_url);
+                // Only 401/403 (or 406) are hotlink/referer rejections worth retrying with another Referer.
+                if !matches!(status.as_u16(), 401 | 403 | 406) {
+                    break;
+                }
             }
             Err(e) => {
-                last_err = e.into();
+                // Connection/timeout/TLS errors never succeed by swapping the Referer header.
+                return Err(e.into());
             }
         }
     }
@@ -626,19 +707,34 @@ fn find_local_cover(manga_dir: &Path) -> Option<PathBuf> {
     None
 }
 
-fn sanitize_filename(name: &str) -> String {
+fn short_id_hash(id: &str) -> String {
+    let mut hash: u64 = 0xcbf29ce484222325;
+    for b in id.as_bytes() {
+        hash ^= *b as u64;
+        hash = hash.wrapping_mul(0x100000001b3);
+    }
+    format!("{:012x}", hash & 0xffff_ffff_ffff)
+}
+
+fn chapter_archive_stem(safe_chapter_title: &str, chapter_id: &str) -> String {
+    let prefix: String = safe_chapter_title.chars().take(84).collect();
+    let suffix = short_id_hash(chapter_id);
+    format!("{}_{}", prefix, suffix)
+}
+
+pub fn sanitize_filename(name: &str) -> String {
     let cleaned: String = name
         .chars()
         .map(|c| {
-            if matches!(c, '/' | '\\' | ':' | '*' | '?' | '"' | '<' | '>' | '|') {
+            if c.is_control() || matches!(c, '/' | '\\' | ':' | '*' | '?' | '"' | '<' | '>' | '|') {
                 '_'
             } else {
                 c
             }
         })
         .collect();
-    let trimmed = cleaned.trim();
-    if trimmed.is_empty() {
+    let trimmed = cleaned.trim().trim_start_matches('.');
+    if trimmed.is_empty() || trimmed == "." || trimmed == ".." || trimmed.chars().all(|c| c == '.') {
         "untitled".to_string()
     } else {
         trimmed.chars().take(100).collect()

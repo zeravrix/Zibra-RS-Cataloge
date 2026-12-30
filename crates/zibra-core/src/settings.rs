@@ -1,4 +1,3 @@
-use crate::models::CatalogSortMode;
 use parking_lot::Mutex;
 use serde::{Deserialize, Serialize};
 use std::collections::{HashMap, HashSet};
@@ -19,6 +18,7 @@ pub const DEFAULT_PLATFORM: &str = "\"Windows\"";
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum AppTheme {
     Dark,
+    Amoled,
     Light,
     Auto,
 }
@@ -118,37 +118,30 @@ pub fn default_pinned_source_ids() -> HashSet<String> {
     .collect()
 }
 
-fn default_auto_bg() -> bool {
+fn default_true() -> bool {
     true
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(default)]
 pub struct AppSettings {
     pub theme: AppTheme,
     pub color_theme: ColorTheme,
-    pub is_amoled: bool,
     pub language: AppLanguage,
     pub reader_mode: ReaderModePreference,
     pub reading_direction: String,
     pub fit_to_width: bool,
     pub seam_trim_px: u32,
-    pub auto_crop_margins: bool,
     pub preferred_source_language: String,
-    pub custom_icon_path: Option<String>,
     pub infinite_chapter_scroll: bool,
     pub preload_pages_ahead: usize,
-    pub preload_pages_behind: usize,
     pub ram_cache_budget_mb: usize,
-    pub disk_cache_budget_mb: usize,
+    #[serde(alias = "disk_cache_budget_mb")]
+    pub max_cache_size_mb: usize,
     pub max_concurrent_downloads: usize,
-    pub dns_over_https: bool,
     pub custom_user_agent: String,
     pub nsfw_enabled: bool,
-    pub minimize_to_tray: bool,
-    pub refresh_on_open: bool,
-    pub refresh_interval_hours: u32,
     pub animation_level: AnimationLevel,
-    pub catalog_sort_mode: CatalogSortMode,
     #[serde(default = "default_pinned_source_ids")]
     pub pinned_source_ids: HashSet<String>,
     pub custom_source_domains: HashMap<String, String>,
@@ -159,10 +152,8 @@ pub struct AppSettings {
     pub komga_api_key: String,
     pub kavita_server_url: String,
     pub kavita_api_key: String,
-    #[serde(default)]
-    pub custom_background_path: Option<String>,
-    #[serde(default = "default_auto_bg")]
-    pub auto_optimize_bg: bool,
+    #[serde(default = "default_true")]
+    pub onboarding_completed: bool,
 }
 
 impl Default for AppSettings {
@@ -170,31 +161,20 @@ impl Default for AppSettings {
         Self {
             theme: AppTheme::Dark,
             color_theme: ColorTheme::Totoro,
-            is_amoled: false,
             language: AppLanguage::English,
             reader_mode: ReaderModePreference::Vertical,
             reading_direction: "LTR".to_string(),
             fit_to_width: true,
             seam_trim_px: 0,
-            auto_crop_margins: false,
             preferred_source_language: "ALL".to_string(),
-            custom_icon_path: None,
-            custom_background_path: None,
-            auto_optimize_bg: true,
             infinite_chapter_scroll: true,
             preload_pages_ahead: 5,
-            preload_pages_behind: 3,
             ram_cache_budget_mb: 192,
-            disk_cache_budget_mb: 1024,
+            max_cache_size_mb: 1024,
             max_concurrent_downloads: 4,
-            dns_over_https: true,
             custom_user_agent: DEFAULT_USER_AGENT.to_string(),
             nsfw_enabled: false,
-            minimize_to_tray: false,
-            refresh_on_open: false,
-            refresh_interval_hours: 12,
             animation_level: AnimationLevel::Smooth,
-            catalog_sort_mode: CatalogSortMode::RecommendedOrder,
             pinned_source_ids: default_pinned_source_ids(),
             custom_source_domains: HashMap::new(),
             custom_source_cookies: HashMap::new(),
@@ -203,8 +183,25 @@ impl Default for AppSettings {
             komga_api_key: String::new(),
             kavita_server_url: String::new(),
             kavita_api_key: String::new(),
+            onboarding_completed: false,
         }
     }
+}
+
+impl AppSettings {
+    pub fn cache_budget_bytes(&self) -> u64 {
+        (self.max_cache_size_mb.max(64) as u64) * 1024 * 1024
+    }
+
+    #[cfg(feature = "sfw-only")]
+    pub fn enforce_sfw_policy(&mut self) {
+        self.nsfw_enabled = false;
+        self.pinned_source_ids
+            .retain(|id| !crate::is_nsfw_source_text(id, id, ""));
+    }
+
+    #[cfg(not(feature = "sfw-only"))]
+    pub fn enforce_sfw_policy(&mut self) {}
 }
 
 pub struct AppSettingsStore {
@@ -223,11 +220,22 @@ impl AppSettingsStore {
 
     fn read_or_default_locked(&self) -> AppSettings {
         if let Ok(text) = fs::read_to_string(&self.file_path) {
-            if let Ok(parsed) = serde_json::from_str::<AppSettings>(&text) {
-                return parsed;
+            if let Ok(raw) = serde_json::from_str::<serde_json::Value>(&text) {
+                let was_amoled = raw
+                    .get("is_amoled")
+                    .and_then(|v| v.as_bool())
+                    .unwrap_or(false);
+                if let Ok(mut parsed) = serde_json::from_value::<AppSettings>(raw) {
+                    if was_amoled && parsed.theme != AppTheme::Amoled {
+                        parsed.theme = AppTheme::Amoled;
+                    }
+                    parsed.enforce_sfw_policy();
+                    return parsed;
+                }
             }
         }
-        let default = AppSettings::default();
+        let mut default = AppSettings::default();
+        default.enforce_sfw_policy();
         let _ = self.write_locked(&default);
         default
     }
@@ -250,7 +258,9 @@ impl AppSettingsStore {
 
     pub fn save(&self, settings: &AppSettings) -> anyhow::Result<()> {
         let _g = self.write_lock.lock();
-        self.write_locked(settings)
+        let mut sanitized = settings.clone();
+        sanitized.enforce_sfw_policy();
+        self.write_locked(&sanitized)
     }
 
     /// Atomically load, mutate, and persist settings under the store write lock.
@@ -261,6 +271,7 @@ impl AppSettingsStore {
         let _g = self.write_lock.lock();
         let mut settings = self.read_or_default_locked();
         mutate(&mut settings);
+        settings.enforce_sfw_policy();
         self.write_locked(&settings)?;
         Ok(settings)
     }

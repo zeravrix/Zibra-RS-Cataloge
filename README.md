@@ -18,13 +18,15 @@ Engineered for performance, safety, and strict asynchronous concurrency, this cr
 
 ## Workspace Crates
 
+- **`crates/zibra-reader`**: Cached page, cover and source-logo fetching.
+
 - **`crates/zibra-core`**: Core domain models (`Manga`, `Chapter`, `MangaPage`, `SourceTag`), Material Design 3 color themes, SQLite WAL `LibraryStore`, atomic `.cbz` archiving, and asynchronous download management.
 - **`crates/zibra-sources`**: Dynamic data-driven catalog (`sources.json`) and native scraper engines:
   - **Madara WordPress Engine**: High-performance JSON/AJAX scraper for Madara-based platforms.
   - **MangaThemesia / MangaStream Engine**: Multi-selector chapter extraction with lazy image resolving.
   - **Zeist / Blogger Engine**: Fast extraction for ZeistManga webtoon platforms.
   - **Generic HTML Engine**: Fallback scraper supporting WpComics, Mmrcms, Foolslide, HeanCms, and universal HTML/CSS selectors.
-  - **Dedicated Native Engines**: Official MangaDex API v5, MangaSwat, Azora, Team-X, Dilar, Asura Scans, Flame Comics, Toonily, HariManga, Komga, Kavita, and local filesystem sources.
+  - **Dedicated Native Engines**: Official MangaDex API v5, MangaSwat, Azora, Team-X, Dilar, Asura Scans, Flame Comics, Komga, Kavita, and local filesystem sources.
 
 ---
 
@@ -32,7 +34,7 @@ Engineered for performance, safety, and strict asynchronous concurrency, this cr
 
 - **Pure Rust Scrapers**: Zero JVM, zero external JavaScript engines.
 - **NSFW Content Filtering**: Granular content tagging (`SourceTag::Nsfw`) and adult source isolation enabled by default.
-- **Resilient Parsing**: Automatic thumb size stripping, lazy-loaded image extraction (`data-src`, `data-cfsrc`, `data-lazy-src`), and anti-hotlink Referer headers.
+- **Resilient Parsing**: Lazy-loaded image extraction (`data-src`, `data-cfsrc`, `data-lazy-src`), and anti-hotlink Referer headers.
 - **Live Health & Latency Metrics**: Built-in ping latency tracking and health filtering.
 
 ---
@@ -43,6 +45,12 @@ Run the full automated test suite:
 
 ```bash
 cargo test
+```
+
+Check which sources still work (needs open internet; also available as the *Source health* GitHub workflow):
+
+```bash
+cargo run --release -p zibra-sources --example health > health.tsv
 ```
 
 ---

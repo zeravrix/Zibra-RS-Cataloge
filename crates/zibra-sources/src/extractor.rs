@@ -1,113 +1,32 @@
 use once_cell::sync::Lazy;
-use parking_lot::RwLock;
 use regex::Regex;
 use scraper::{ElementRef, Html, Selector};
 use std::collections::{HashMap, HashSet};
 use url::Url;
-use zibra_core::{MangaPage, DEFAULT_PLATFORM, DEFAULT_USER_AGENT};
+use zibra_core::{Chapter, MangaPage, DEFAULT_PLATFORM, DEFAULT_USER_AGENT};
 
-static DOMAIN_COOKIES: Lazy<RwLock<HashMap<String, String>>> =
-    Lazy::new(|| RwLock::new(HashMap::new()));
-static DOMAIN_USER_AGENTS: Lazy<RwLock<HashMap<String, String>>> =
-    Lazy::new(|| RwLock::new(HashMap::new()));
-
-pub fn set_domain_cookie(domain_or_url: &str, cookie: &str) {
-    let host = extract_cookie_host(domain_or_url);
-    if !host.is_empty() && !cookie.trim().is_empty() {
-        DOMAIN_COOKIES.write().insert(host, cookie.trim().to_string());
-    }
-}
-
-pub fn clear_domain_cookie(domain_or_url: &str) {
-    let host = extract_cookie_host(domain_or_url);
-    if !host.is_empty() {
-        DOMAIN_COOKIES.write().remove(&host);
-        DOMAIN_USER_AGENTS.write().remove(&host);
-    }
-}
-
-pub fn set_domain_user_agent(domain_or_url: &str, user_agent: &str) {
-    let host = extract_cookie_host(domain_or_url);
-    if !host.is_empty() && !user_agent.trim().is_empty() {
-        DOMAIN_USER_AGENTS.write().insert(host, user_agent.trim().to_string());
-    }
-}
-
-fn extract_cookie_host(input: &str) -> String {
-    let raw = if let Ok(u) = Url::parse(input.trim()) {
-        u.host_str().unwrap_or(input).to_lowercase()
-    } else {
-        input.trim().trim_start_matches("https://").trim_start_matches("http://").split('/').next().unwrap_or("").to_lowercase()
-    };
-    raw.trim_start_matches("www.").trim_start_matches('.').to_string()
-}
-
-fn lookup_domain_map(store: &Lazy<RwLock<HashMap<String, String>>>, url: &str) -> Option<String> {
-    let host = extract_cookie_host(url);
-    if host.is_empty() {
-        return None;
-    }
-    let map = store.read();
-    if let Some(c) = map.get(&host) {
-        return Some(c.clone());
-    }
-    for (k, v) in map.iter() {
-        if host == *k || host.ends_with(&format!(".{}", k)) || k.ends_with(&format!(".{}", host)) {
-            return Some(v.clone());
-        }
-    }
-    None
-}
-
-pub fn lookup_domain_cookie(url: &str) -> Option<String> {
-    lookup_domain_map(&DOMAIN_COOKIES, url)
-}
-
-pub fn lookup_domain_user_agent(url: &str) -> Option<String> {
-    lookup_domain_map(&DOMAIN_USER_AGENTS, url)
-}
+pub use zibra_core::{
+    clear_domain_cookie, lookup_domain_cookie, lookup_domain_user_agent, set_domain_cookie,
+    set_domain_user_agent,
+};
 
 /// Applies captured Z Browser User-Agent (omitting conflicting Chrome client hints for WebKit UAs) and cookies.
-pub fn apply_session_headers(mut req: reqwest::RequestBuilder, url: &str, is_document: bool) -> reqwest::RequestBuilder {
-    let ua = lookup_domain_user_agent(url).unwrap_or_else(|| DEFAULT_USER_AGENT.to_string());
-    req = req.header("User-Agent", &ua);
-    if ua.contains("Chrome/") || ua.contains("Chromium/") || ua.contains("Edg/") {
-        req = req
-            .header("Sec-Ch-Ua", "\"Google Chrome\";v=\"131\", \"Chromium\";v=\"131\", \"Not_A Brand\";v=\"24\"")
-            .header("Sec-Ch-Ua-Mobile", "?0")
-            .header("Sec-Ch-Ua-Platform", DEFAULT_PLATFORM);
-    }
-    if is_document {
-        req = req
-            .header("Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8")
-            .header("Accept-Language", "en-US,en;q=0.9,ar;q=0.8")
-            .header("Sec-Fetch-Dest", "document")
-            .header("Sec-Fetch-Mode", "navigate")
-            .header("Sec-Fetch-Site", "none")
-            .header("Sec-Fetch-User", "?1")
-            .header("Upgrade-Insecure-Requests", "1");
-    }
-    if let Some(cookie) = lookup_domain_cookie(url) {
-        req = req.header("Cookie", cookie);
-    }
-    req
+pub fn apply_session_headers(req: reqwest::RequestBuilder, url: &str, is_document: bool) -> reqwest::RequestBuilder {
+    zibra_core::apply_host_session_headers(req, url, is_document, true, true)
 }
 
 pub fn is_cloudflare_challenge(status: u16, body: &str) -> bool {
     let lower = body.get(..body.len().min(6000)).unwrap_or(body).to_ascii_lowercase();
-    let has_marker = lower.contains("just a moment...")
-        || lower.contains("cf-mitigated")
-        || lower.contains("challenge-platform")
+    // Cloudflare also injects its script into normal pages, so those markers only count on errors.
+    let ok = (200..300).contains(&status);
+    lower.contains("<title>just a moment")
         || lower.contains("cf-browser-verification")
         || lower.contains("_cf_chl_opt")
-        || lower.contains("__cf$cv$params")
         || lower.contains("enable javascript and cookies to continue")
         || lower.contains("attention required! | cloudflare")
-        || lower.contains("checking your browser before accessing");
-    if has_marker {
-        return true;
-    }
-    matches!(status, 403 | 503) && (lower.contains("cloudflare") || lower.contains("ddos-guard"))
+        || lower.contains("checking your browser before accessing")
+        || (!ok && ["cf-mitigated", "challenge-platform", "__cf$cv$params"].iter().any(|m| lower.contains(m)))
+        || (matches!(status, 403 | 503) && (lower.contains("cloudflare") || lower.contains("ddos-guard")))
 }
 
 static TS_READER_REGEX: Lazy<Regex> = Lazy::new(|| {
@@ -119,11 +38,11 @@ static CHAPTER_PRELOADED_REGEX: Lazy<Regex> = Lazy::new(|| {
 static EMBEDDED_IMG_URL_REGEX: Lazy<Regex> = Lazy::new(|| {
     Regex::new(r#"https?://[^"'\s<>\\]+\.(?:webp|jpg|jpeg|png|avif)(?:\?[^"'\s<>\\]*)?"#).unwrap()
 });
-static CHAPTER_NUMBER_REGEX: Lazy<Regex> = Lazy::new(|| {
-    Regex::new(r"(?i)(?:chapter|ch|episode|ep|chapitre|capítulo|capitulo|الفصل|فصل)?\s*([0-9]+(?:\.[0-9]+)?)").unwrap()
+static EXPLICIT_CHAPTER_NUMBER_REGEX: Lazy<Regex> = Lazy::new(|| {
+    Regex::new(r"(?i)(?:^|[^\p{L}])(?:chapter|ch|episode|ep|chapitre|capítulo|capitulo|الفصل|فصل)[\s.:#-]*([0-9]+(?:\.[0-9]+)?)").unwrap()
 });
-static THUMB_SIZE_REGEX: Lazy<Regex> = Lazy::new(|| {
-    Regex::new(r"[-_]\d{2,5}x\d{2,5}(\.[a-zA-Z0-9]{2,5})").unwrap()
+static FALLBACK_NUMBER_REGEX: Lazy<Regex> = Lazy::new(|| {
+    Regex::new(r"([0-9]+(?:\.[0-9]+)?)").unwrap()
 });
 
 /// The whole host is unusable (down, or behind a Cloudflare challenge); trying other paths on it only burns time.
@@ -141,48 +60,123 @@ pub fn is_host_unavailable(e: &anyhow::Error) -> bool {
     e.downcast_ref::<HostUnavailable>().is_some()
 }
 
+#[derive(Debug, Clone)]
+pub struct ChapterPageOutput {
+    pub chapters: Vec<Chapter>,
+    pub next_target: Option<String>,
+}
+
+#[derive(Debug, Clone)]
+pub struct PaginatedChapters {
+    pub chapters: Vec<Chapter>,
+    pub incomplete: bool,
+}
+
+/// Shared chapter-list pagination helper: emits page 1 immediately, paces/retries subsequent
+/// pages once on failure, and marks `incomplete` instead of silently truncating.
+pub async fn paginate_chapters<F, Fut, P>(
+    initial_target: String,
+    max_pages: usize,
+    inter_page_delay: std::time::Duration,
+    mut fetch_page: F,
+    mut parse_page: P,
+    on_chunk: &(dyn Fn(Vec<Chapter>) + Send + Sync),
+) -> anyhow::Result<PaginatedChapters>
+where
+    F: FnMut(usize, String) -> Fut,
+    Fut: std::future::Future<Output = anyhow::Result<String>>,
+    P: FnMut(usize, &str, &str) -> ChapterPageOutput,
+{
+    let mut seen_ids = HashSet::new();
+    let mut visited_targets = HashSet::new();
+    let mut collected = Vec::new();
+    let mut incomplete = false;
+    let mut next_target = Some(initial_target);
+
+    for page_idx in 0..max_pages {
+        let Some(target) = next_target.take() else {
+            break;
+        };
+        if !visited_targets.insert(target.clone()) {
+            break;
+        }
+        if page_idx > 0 && !inter_page_delay.is_zero() {
+            tokio::time::sleep(inter_page_delay).await;
+        }
+
+        let html = if page_idx == 0 {
+            fetch_page(0, target.clone()).await?
+        } else {
+            match fetch_page(page_idx, target.clone()).await {
+                Ok(h) => h,
+                Err(first_err) => {
+                    let msg = first_err.to_string();
+                    let skip_retry = msg.contains("Cloudflare verification required")
+                        || msg.contains("Connection refused")
+                        || msg.contains("tcp connect error");
+                    if skip_retry {
+                        incomplete = true;
+                        break;
+                    }
+                    tokio::time::sleep(std::time::Duration::from_millis(150)).await;
+                    match fetch_page(page_idx, target.clone()).await {
+                        Ok(h) => h,
+                        Err(_) => {
+                            incomplete = true;
+                            break;
+                        }
+                    }
+                }
+            }
+        };
+
+        let parsed = parse_page(page_idx, &target, &html);
+        let mut new_chapters = Vec::new();
+        for ch in parsed.chapters {
+            if seen_ids.insert(ch.id.clone()) {
+                new_chapters.push(ch);
+            }
+        }
+        if new_chapters.is_empty() {
+            break;
+        }
+        on_chunk(new_chapters.clone());
+        collected.extend(new_chapters);
+        next_target = parsed
+            .next_target
+            .filter(|t| !t.is_empty() && !visited_targets.contains(t));
+    }
+
+    Ok(PaginatedChapters {
+        chapters: collected,
+        incomplete,
+    })
+}
+
 pub fn parse_chapter_number(text: &str) -> Option<f32> {
-    CHAPTER_NUMBER_REGEX
+    EXPLICIT_CHAPTER_NUMBER_REGEX
         .captures(text)
+        .or_else(|| FALLBACK_NUMBER_REGEX.captures(text))
         .and_then(|c| c.get(1))
         .and_then(|m| m.as_str().parse::<f32>().ok())
 }
 
 pub fn normalize_cover_url(raw: &str) -> String {
-    let cleaned_ws: String = raw.trim().chars().filter(|c| !c.is_control()).collect();
-    let cleaned = THUMB_SIZE_REGEX.replace_all(&cleaned_ws, "$1");
-    let mut s = cleaned
-        .replace("/thumb/", "/")
-        .replace("/thumbs/", "/")
-        .replace("/thumbnail/", "/")
-        .replace("/thumbnails/", "/")
-        .replace("/thumbnail_", "/")
-        .replace("/thumb_", "/")
-        .replace("thumbnail_", "")
-        .replace("-thumbnail", "")
-        .replace("_thumbnail", "")
-        .replace(" ", "%20");
-    // Strip thumbnail resizing queries that downgrade covers to blurry 150px thumbnails
-    if let Some(pos) = s.find("?resize=") {
-        s.truncate(pos);
-    } else if let Some(pos) = s.find("?w=") {
-        s.truncate(pos);
-    } else if let Some(pos) = s.find("?fit=") {
-        s.truncate(pos);
-    } else if let Some(pos) = s.find("?zoom=") {
-        s.truncate(pos);
-    }
-    s
+    let cleaned: String = raw.trim().chars().filter(|c| !c.is_control()).collect();
+    cleaned.replace(' ', "%20")
 }
 
 pub fn extract_best_image_url(el: ElementRef<'_>, base_url: &str) -> Option<String> {
     // Check srcset first for maximum resolution cover
-    if let Some(srcset) = el.value().attr("srcset").or_else(|| el.value().attr("data-srcset")) {
+    if let Some(srcset) = el.value().attr("data-srcset").or_else(|| el.value().attr("srcset")) {
         let best = srcset
             .split(',')
             .filter_map(|token| {
-                let mut parts = token.trim().split_whitespace();
+                let mut parts = token.split_whitespace();
                 let raw_url = parts.next()?;
+                if raw_url.starts_with("data:") {
+                    return None;
+                }
                 let score = parts
                     .next()
                     .and_then(|s| s.trim_end_matches('w').trim_end_matches('x').parse::<f32>().ok())
@@ -358,18 +352,15 @@ pub fn resolve_url(base: &str, href: &str) -> Option<String> {
 
 pub fn is_junk_asset(url: &str) -> bool {
     let lower = url.to_ascii_lowercase();
-    lower.contains("logo")
-        || lower.contains("avatar")
-        || lower.contains("favicon")
-        || lower.contains("banner-ad")
-        || lower.contains("discord")
-        || lower.contains("gravatar")
-        || lower.ends_with(".svg")
-        || lower.ends_with(".ico")
-        || lower.contains("loading.gif")
-        || lower.contains("lazy_loading")
-        || lower.contains("placeholder")
-        || lower.contains("1x1")
+    // Only the file name counts: series folders like /avatar-world/ are not junk.
+    let path = lower.split(['?', '#']).next().unwrap_or_default();
+    let file = path.rsplit('/').next().unwrap_or_default();
+    lower.contains("gravatar.com")
+        || file.ends_with(".svg")
+        || file.ends_with(".ico")
+        || ["logo", "avatar", "favicon", "banner-ad", "discord", "loading.gif", "lazy_loading", "placeholder", "1x1"]
+            .iter()
+            .any(|junk| file.contains(junk))
 }
 
 pub async fn fetch_html_resilient(
@@ -429,6 +420,8 @@ async fn fetch_via_curl(url: &str, referer: Option<&str>) -> anyhow::Result<Stri
     }
     let effective_ua = lookup_domain_user_agent(trimmed).unwrap_or_else(|| DEFAULT_USER_AGENT.to_string());
     let mut cmd = tokio::process::Command::new("curl");
+    #[cfg(windows)]
+    cmd.creation_flags(0x0800_0000); // CREATE_NO_WINDOW: no console flash in the app
     cmd.arg("-sS")
         .arg("-L")
         .arg("--compressed")
@@ -450,7 +443,7 @@ async fn fetch_via_curl(url: &str, referer: Option<&str>) -> anyhow::Result<Stri
         .arg("Sec-Fetch-Site: none")
         .arg("-H")
         .arg("Sec-Fetch-User: ?1");
-    if effective_ua.contains("Chrome/") || effective_ua.contains("Chromium/") || effective_ua.contains("Edg/") {
+    if effective_ua.contains("Chrome/131.") {
         cmd.arg("-H")
             .arg("Sec-Ch-Ua: \"Google Chrome\";v=\"131\", \"Chromium\";v=\"131\", \"Not_A Brand\";v=\"24\"")
             .arg("-H")
@@ -631,17 +624,19 @@ mod tests {
     use super::*;
 
     #[test]
-    fn test_normalize_cover_url_teamx_olympus() {
-        let thumb = "https://cdn.olympustaff.com/images/manga/thumbnail_0a01b5ad6506dc25d228cafdd1c98d18.png";
-        let crisp = normalize_cover_url(thumb);
-        assert_eq!(crisp, "https://cdn.olympustaff.com/images/manga/0a01b5ad6506dc25d228cafdd1c98d18.png");
+    fn image_urls_stay_as_the_site_wrote_them() {
+        let url = "https://cdn.example.com/thumb/cover-150x225.jpg?w=800&token=abc";
+        assert_eq!(normalize_cover_url(url), url);
+        assert!(!is_junk_asset("https://example.com/avatar-world/ch1/001.jpg"));
+        assert!(is_junk_asset("https://example.com/img/site-logo.png?v=2"));
     }
 
     #[test]
-    fn test_normalize_cover_url_dimensions_and_resizing() {
-        let resized = "https://example.com/wp-content/uploads/cover-150x225.jpg?resize=150,225";
-        let norm = normalize_cover_url(resized);
-        assert_eq!(norm, "https://example.com/wp-content/uploads/cover.jpg");
+    fn injected_cloudflare_script_is_not_a_challenge_on_a_good_page() {
+        let page = "<html><title>Manga</title><script>window.__CF$cv$params={}</script></html>";
+        assert!(!is_cloudflare_challenge(200, page));
+        assert!(is_cloudflare_challenge(403, page));
+        assert!(is_cloudflare_challenge(200, "<title>Just a moment...</title>"));
     }
 
     #[test]
@@ -657,5 +652,15 @@ mod tests {
         let fixed_now = 1_700_000_000_000i64;
         assert_eq!(parse_relative_upload_date("yesterday", fixed_now), Some(fixed_now - 86_400_000));
         assert_eq!(parse_relative_upload_date("2 days ago", fixed_now), Some(fixed_now - 2 * 86_400_000));
+    }
+
+    #[test]
+    fn test_parse_chapter_number_prefers_chapter_token() {
+        assert_eq!(parse_chapter_number("Season 2 Chapter 15"), Some(15.0));
+        assert_eq!(parse_chapter_number("Vol.3 Chapter 40"), Some(40.0));
+        assert_eq!(parse_chapter_number("Vol. 2 Ch.12.5"), Some(12.5));
+        assert_eq!(parse_chapter_number("فصل 12"), Some(12.0));
+        assert_eq!(parse_chapter_number("Episode 7"), Some(7.0));
+        assert_eq!(parse_chapter_number("42"), Some(42.0));
     }
 }

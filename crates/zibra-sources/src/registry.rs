@@ -3,7 +3,6 @@ use crate::engines::{
     azora::AzoraSource,
     dilar::DilarSource,
     flame::FlameComicsSource,
-    hijala::HijalaSource,
     local::LocalFolderSource,
     madara::MadaraEngine,
     mangadex::MangaDexSource,
@@ -12,17 +11,15 @@ use crate::engines::{
     teamx::TeamXSource,
 };
 use crate::{MangaPageResult, Source};
-use parking_lot::RwLock;
 use std::collections::{HashMap, HashSet};
 use std::path::PathBuf;
 use std::sync::Arc;
-use std::time::{Duration, Instant};
-use zibra_core::{CatalogSortMode, SourceTag};
+use std::time::Duration;
+use zibra_core::SourceTag;
 
 pub struct LiveSourceRegistry {
     sources: Vec<Arc<dyn Source>>,
     source_map: HashMap<String, Arc<dyn Source>>,
-    latency_ms: Arc<RwLock<HashMap<String, u64>>>,
 }
 
 impl Default for LiveSourceRegistry {
@@ -53,6 +50,14 @@ impl LiveSourceRegistry {
         client: reqwest::Client,
         settings: &zibra_core::AppSettings,
     ) -> Self {
+        Self::new_with_client_settings_and_library(client, settings, None)
+    }
+
+    pub fn new_with_client_settings_and_library(
+        client: reqwest::Client,
+        settings: &zibra_core::AppSettings,
+        library: Option<Arc<zibra_core::LibraryStore>>,
+    ) -> Self {
         let domain_or = |id: &str, default_url: &str| -> String {
             settings
                 .custom_source_domains
@@ -69,7 +74,10 @@ impl LiveSourceRegistry {
                 .unwrap_or_else(|| default_url.to_string())
         };
         let mut sources: Vec<Arc<dyn Source>> = vec![
-            Arc::new(MangaDexSource::new(client.clone())),
+            Arc::new(
+                MangaDexSource::new(client.clone())
+                    .with_language(settings.preferred_source_language.clone()),
+            ),
             Arc::new(MangaSwatSource::new(client.clone())),
             Arc::new(AzoraSource::new(client.clone())),
             Arc::new(TeamXSource::new(client.clone())),
@@ -92,15 +100,33 @@ impl LiveSourceRegistry {
                 vec![SourceTag::Arabic, SourceTag::Manhwa, SourceTag::CloudflareProtected],
                 client.clone(),
             )),
-            Arc::new(HijalaSource::new(client.clone())),
+            Arc::new(MadaraEngine::new(
+                "HIJALA",
+                "Hijala",
+                domain_or("HIJALA", "https://hijala.com"),
+                "ar",
+                7,
+                vec![SourceTag::Arabic, SourceTag::Manhwa, SourceTag::VerifiedWorking],
+                client.clone(),
+            )),
             Arc::new(AsuraSource::new(
                 domain_or("ASURASCANS", "https://asurascans.com"),
                 client.clone(),
             )),
-            Arc::new(FlameComicsSource::new(
-                domain_or("FLAMESCANS", "https://flamecomics.xyz"),
-                client.clone(),
-            )),
+            Arc::new({
+                let mut src = FlameComicsSource::new(
+                    domain_or("FLAMESCANS", "https://flamecomics.xyz"),
+                    client.clone(),
+                );
+                if let Some(ref lib) = library {
+                    src = src.with_library(
+                        lib.clone(),
+                        settings.pinned_source_ids.contains("FLAMESCANS"),
+                    );
+                }
+                src
+            }),
+            #[cfg(not(feature = "sfw-only"))]
             Arc::new(
                 MadaraEngine::new(
                     "TOONILY",
@@ -122,6 +148,7 @@ impl LiveSourceRegistry {
                 vec![SourceTag::Arabic, SourceTag::Manhwa, SourceTag::Popular],
                 client.clone(),
             )),
+            #[cfg(not(feature = "sfw-only"))]
             Arc::new(MadaraEngine::new(
                 "ARABTOONS",
                 "ArabToons",
@@ -184,6 +211,9 @@ impl LiveSourceRegistry {
             Err(e) => eprintln!("zibra: bundled source catalog is invalid: {e}"),
         }
 
+        #[cfg(feature = "sfw-only")]
+        sources.retain(|s| !s.is_nsfw());
+
         let mut source_map = HashMap::new();
         for s in &sources {
             source_map.insert(s.id().to_string(), s.clone());
@@ -192,7 +222,6 @@ impl LiveSourceRegistry {
         Self {
             sources,
             source_map,
-            latency_ms: Arc::new(RwLock::new(HashMap::new())),
         }
     }
 
@@ -216,23 +245,13 @@ impl LiveSourceRegistry {
         &self.sources
     }
 
-    pub fn latency_for(&self, id: &str) -> Option<u64> {
-        self.latency_ms.read().get(id).copied()
-    }
-
-    pub fn record_latency(&self, id: &str, ms: u64) {
-        self.latency_ms.write().insert(id.to_string(), ms);
-    }
-
     pub fn ordered_catalog(
         &self,
-        sort_mode: CatalogSortMode,
-        pinned_ids: &HashSet<String>,
-        required_tags: &HashSet<SourceTag>,
         lang_filter: &str,
         search_query: &str,
         nsfw_enabled: bool,
     ) -> Vec<Arc<dyn Source>> {
+        let nsfw_enabled = if cfg!(feature = "sfw-only") { false } else { nsfw_enabled };
         let q = search_query.trim().to_lowercase();
         let mut filtered: Vec<Arc<dyn Source>> = self
             .sources
@@ -246,47 +265,12 @@ impl LiveSourceRegistry {
                     || s.name().to_lowercase().contains(&q)
                     || s.id().to_lowercase().contains(&q)
                     || s.tags().iter().any(|t| t.label().to_lowercase().contains(&q));
-                let match_tags = required_tags.is_empty()
-                    || required_tags.iter().all(|req| {
-                        if *req == SourceTag::Nsfw {
-                            s.is_nsfw()
-                        } else {
-                            s.tags().contains(req)
-                        }
-                    });
-                match_lang && match_query && match_tags
+                match_lang && match_query
             })
             .cloned()
             .collect();
 
-        let latencies = self.latency_ms.read().clone();
-        if sort_mode == CatalogSortMode::Alphabetical {
-            filtered.sort_by_cached_key(|s| s.name().to_lowercase());
-            return filtered;
-        }
-        filtered.sort_by(|a, b| match sort_mode {
-            CatalogSortMode::RecommendedOrder => a.priority_rank().cmp(&b.priority_rank()),
-            CatalogSortMode::PinnedFirst => {
-                let a_pin = pinned_ids.contains(a.id());
-                let b_pin = pinned_ids.contains(b.id());
-                b_pin
-                    .cmp(&a_pin)
-                    .then_with(|| a.priority_rank().cmp(&b.priority_rank()))
-            }
-            CatalogSortMode::FastestLatency => {
-                let a_lat = latencies.get(a.id()).copied().unwrap_or(9999);
-                let b_lat = latencies.get(b.id()).copied().unwrap_or(9999);
-                a_lat
-                    .cmp(&b_lat)
-                    .then_with(|| a.priority_rank().cmp(&b.priority_rank()))
-            }
-            CatalogSortMode::Alphabetical => unreachable!(),
-            CatalogSortMode::LanguageGroup => a
-                .language()
-                .cmp(b.language())
-                .then_with(|| a.priority_rank().cmp(&b.priority_rank())),
-        });
-
+        filtered.sort_by_key(|a| a.priority_rank());
         filtered
     }
 
@@ -298,13 +282,13 @@ impl LiveSourceRegistry {
         query: Option<&str>,
         nsfw_enabled: bool,
     ) -> anyhow::Result<MangaPageResult> {
+        let nsfw_enabled = if cfg!(feature = "sfw-only") { false } else { nsfw_enabled };
         let src = self
             .get(source_id)
             .ok_or_else(|| anyhow::anyhow!("Unknown source {}", source_id))?;
         if !nsfw_enabled && src.is_nsfw() {
             anyhow::bail!("18+ NSFW source '{}' is hidden while Disable 18+ / NSFW is active.", src.name());
         }
-        let start = Instant::now();
         let mut res = if let Some(q) = query.filter(|s| !s.trim().is_empty()) {
             src.search(page, q).await
         } else if latest {
@@ -312,7 +296,6 @@ impl LiveSourceRegistry {
         } else {
             src.popular(page).await
         }?;
-        self.record_latency(source_id, start.elapsed().as_millis() as u64);
         if !nsfw_enabled {
             res.items.retain(|m| !m.is_nsfw());
         }
@@ -325,6 +308,7 @@ impl LiveSourceRegistry {
         pinned_ids: &HashSet<String>,
         nsfw_enabled: bool,
     ) -> Vec<zibra_core::Manga> {
+        let nsfw_enabled = if cfg!(feature = "sfw-only") { false } else { nsfw_enabled };
         let q = query.trim().to_string();
         if q.is_empty() {
             return Vec::new();
