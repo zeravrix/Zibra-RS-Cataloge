@@ -11,6 +11,14 @@ pub struct AzoraSource {
 }
 
 impl AzoraSource {
+    /// The API lives on the `api.` host of the site.
+    pub fn with_base_url(mut self, url: String) -> Self {
+        let url = url.trim_end_matches('/').to_string();
+        self.api_url = format!("https://api.{}", crate::catalog::host_key(&url));
+        self.base_url = url;
+        self
+    }
+
     pub fn new(client: reqwest::Client) -> Self {
         Self {
             client,

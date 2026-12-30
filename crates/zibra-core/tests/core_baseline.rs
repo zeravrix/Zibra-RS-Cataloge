@@ -615,7 +615,7 @@ async fn test_downloader_chapter_id_uniqueness_dot_rejection_and_legacy_open() {
     });
 
     // Same title "Special", distinct chapter IDs must not overwrite each other
-    let manga = Manga::new("m-dup", "Same Title Test", "MANGADEX");
+    let manga = Manga::new("m-dup", "Same Title Test", "KOMGA"); // home server: may use 127.0.0.1
     let ch1 = Chapter::new("ch-id-1", "m-dup", "Special", Some(1.0), "MANGADEX");
     let ch2 = Chapter::new("ch-id-2", "m-dup", "Special", Some(2.0), "MANGADEX");
     let page1 = vec![zibra_core::MangaPage::new(

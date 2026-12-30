@@ -116,6 +116,18 @@ impl ChapterArchive {
         Ok(names)
     }
 
+    /// `zibra.json` and the page count, opening the archive once.
+    pub fn manifest_and_page_count(archive: &Path) -> anyhow::Result<(Option<Vec<u8>>, usize)> {
+        let mut zip = ZipArchive::new(File::open(archive)?)?;
+        let pages = zip.file_names().filter(|n| Self::is_image_name(n)).count();
+        let manifest = zip.by_name("zibra.json").ok().and_then(|entry| {
+            let mut buf = Vec::new();
+            entry.take(MAX_ARCHIVE_ENTRY_BYTES).read_to_end(&mut buf).ok()?;
+            Some(buf)
+        });
+        Ok((manifest, pages))
+    }
+
     pub fn read_entry(archive: &Path, entry_name: &str) -> anyhow::Result<Vec<u8>> {
         let file = File::open(archive)?;
         let mut zip = ZipArchive::new(file)?;

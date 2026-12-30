@@ -42,7 +42,9 @@ impl BackupManager {
         let _ = fs::remove_file(&tmp_db);
         let db_bytes = db_bytes?;
 
-        let file = File::create(target)?;
+        let mut part = target.as_os_str().to_owned();
+        part.push(".part");
+        let file = File::create(&part)?;
         let mut zip = ZipWriter::new(file);
         let options = SimpleFileOptions::default().compression_method(CompressionMethod::Deflated);
 
@@ -56,37 +58,45 @@ impl BackupManager {
             zip.write_all(&bytes)?;
         }
 
-        zip.finish()?;
+        zip.finish()?.sync_all()?;
+        // Rename last, so a failed export leaves the previous backup alone.
+        fs::rename(&part, target)?;
         Ok(target.to_path_buf())
     }
 
     pub fn import_backup(&self, library: &LibraryStore, archive_path: &Path) -> anyhow::Result<usize> {
         let file = File::open(archive_path)?;
         let mut zip = ZipArchive::new(file)?;
-        let mut restored = 0usize;
-
+        let (mut db, mut settings) = (None, None);
         for i in 0..zip.len() {
             let mut entry = zip.by_index(i)?;
-            let name = entry.name().to_string();
-            if name == "zibra_library.sqlite3" {
-                let mut buf = Vec::new();
-                entry.read_to_end(&mut buf)?;
-                let tmp_db = self.temp_path("import_db");
-                fs::write(&tmp_db, &buf)?;
-                let res = library.restore_from_snapshot(&tmp_db);
-                let _ = fs::remove_file(&tmp_db);
-                res?;
-                restored += 1;
-            } else if name == "zibra_settings.json" {
-                let mut buf = Vec::new();
-                entry.read_to_end(&mut buf)?;
-                serde_json::from_slice::<AppSettings>(&buf)?;
-                let dest = self.root.join("zibra_settings.json");
-                let tmp_settings = self.temp_path("import_settings");
-                fs::write(&tmp_settings, &buf)?;
-                fs::rename(&tmp_settings, &dest)?;
-                restored += 1;
-            }
+            let slot = match entry.name() {
+                "zibra_library.sqlite3" => &mut db,
+                "zibra_settings.json" => &mut settings,
+                _ => continue,
+            };
+            let mut buf = Vec::new();
+            entry.read_to_end(&mut buf)?;
+            *slot = Some(buf);
+        }
+        // Check the settings before anything is replaced.
+        if let Some(buf) = &settings {
+            serde_json::from_slice::<AppSettings>(buf)?;
+        }
+        let mut restored = 0usize;
+        if let Some(buf) = db {
+            let tmp_db = self.temp_path("import_db");
+            fs::write(&tmp_db, &buf)?;
+            let res = library.restore_from_snapshot(&tmp_db);
+            let _ = fs::remove_file(&tmp_db);
+            res?;
+            restored += 1;
+        }
+        if let Some(buf) = settings {
+            let tmp_settings = self.temp_path("import_settings");
+            fs::write(&tmp_settings, &buf)?;
+            fs::rename(&tmp_settings, self.root.join("zibra_settings.json"))?;
+            restored += 1;
         }
         Ok(restored)
     }

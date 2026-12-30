@@ -219,25 +219,35 @@ impl AppSettingsStore {
     }
 
     fn read_or_default_locked(&self) -> AppSettings {
-        if let Ok(text) = fs::read_to_string(&self.file_path) {
-            if let Ok(raw) = serde_json::from_str::<serde_json::Value>(&text) {
-                let was_amoled = raw
-                    .get("is_amoled")
-                    .and_then(|v| v.as_bool())
-                    .unwrap_or(false);
-                if let Ok(mut parsed) = serde_json::from_value::<AppSettings>(raw) {
-                    if was_amoled && parsed.theme != AppTheme::Amoled {
-                        parsed.theme = AppTheme::Amoled;
+        match fs::read_to_string(&self.file_path) {
+            Ok(text) => {
+                if let Ok(raw) = serde_json::from_str::<serde_json::Value>(&text) {
+                    let was_amoled = raw.get("is_amoled").and_then(|v| v.as_bool()).unwrap_or(false);
+                    if let Ok(mut parsed) = serde_json::from_value::<AppSettings>(raw) {
+                        if was_amoled {
+                            parsed.theme = AppTheme::Amoled;
+                        }
+                        parsed.enforce_sfw_policy();
+                        return parsed;
                     }
-                    parsed.enforce_sfw_policy();
-                    return parsed;
+                }
+                // Never write defaults over a file we could not understand.
+                if fs::rename(&self.file_path, self.file_path.with_extension("json.bak")).is_err() {
+                    return Self::default_settings();
                 }
             }
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => {}
+            Err(_) => return Self::default_settings(),
         }
-        let mut default = AppSettings::default();
-        default.enforce_sfw_policy();
+        let default = Self::default_settings();
         let _ = self.write_locked(&default);
         default
+    }
+
+    fn default_settings() -> AppSettings {
+        let mut settings = AppSettings::default();
+        settings.enforce_sfw_policy();
+        settings
     }
 
     fn write_locked(&self, settings: &AppSettings) -> anyhow::Result<()> {

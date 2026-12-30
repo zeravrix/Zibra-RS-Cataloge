@@ -26,6 +26,11 @@ pub struct TeamXSource {
 }
 
 impl TeamXSource {
+    pub fn with_base_url(mut self, url: String) -> Self {
+        self.base_url = url.trim_end_matches('/').to_string();
+        self
+    }
+
     pub fn new(client: reqwest::Client) -> Self {
         Self {
             client,

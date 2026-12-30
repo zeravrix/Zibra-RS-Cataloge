@@ -3,7 +3,6 @@ use parking_lot::Mutex;
 use sha2::{Digest, Sha256};
 use std::collections::{HashMap, HashSet};
 use std::fs;
-use std::net::{IpAddr, Ipv6Addr};
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
@@ -14,8 +13,6 @@ use zibra_core::{
     ChapterArchive, LibraryStore, MangaPage, CACHE_REVALIDATE_AFTER_MS, DEFAULT_USER_AGENT,
     MAX_SAFE_IMAGE_BYTES,
 };
-
-pub use zibra_core::MAX_SAFE_IMAGE_BYTES as MAX_MEDIA_BYTES;
 
 fn now_ms() -> i64 {
     SystemTime::now()
@@ -68,6 +65,7 @@ impl ReaderPagePipeline {
             .timeout(Duration::from_secs(30))
             .connect_timeout(Duration::from_secs(12))
             .cookie_store(true)
+            .redirect(zibra_core::net::redirect_policy())
             .user_agent(DEFAULT_USER_AGENT)
             .build()
             .unwrap_or_default();
@@ -177,6 +175,10 @@ impl ReaderPagePipeline {
             return Ok((*cached).clone());
         }
 
+        if !allow_private && zibra_core::net::reaches_private(url_trimmed).await {
+            anyhow::bail!("Private network address blocked");
+        }
+
         let referers = build_image_referers(url_trimmed, page.referer.as_deref());
         let bytes = fetch_image_with_referers(
             &self.client,
@@ -244,6 +246,7 @@ impl CoverImageCache {
             .timeout(Duration::from_secs(12))
             .connect_timeout(Duration::from_secs(6))
             .cookie_store(true)
+            .redirect(zibra_core::net::redirect_policy())
             .user_agent(DEFAULT_USER_AGENT)
             .build()
             .unwrap_or_default();
@@ -440,7 +443,16 @@ impl CoverImageCache {
         let _permit = self.fetch_semaphore.acquire().await?;
         let referers = build_image_referers(url, referer);
         let headers = HashMap::new();
-        match fetch_image_with_referers(&self.client, url, &referers, &headers, 32).await {
+        // Try the full-size upload behind a WordPress thumbnail link, keep the thumbnail as fallback.
+        let full = match full_size_url(url) {
+            Some(full) => fetch_image_with_referers(&self.client, &full, &referers, &headers, 32).await.ok(),
+            None => None,
+        };
+        let fetched = match full {
+            Some(bytes) => Ok(bytes),
+            None => fetch_image_with_referers(&self.client, url, &referers, &headers, 32).await,
+        };
+        match fetched {
             Ok(bytes) => {
                 self.failed_urls.lock().remove(url);
                 self.failed_hosts.lock().remove(&host);
@@ -516,6 +528,9 @@ impl CoverImageCache {
             }
         }
 
+        if !allow_private && zibra_core::net::reaches_private(url).await {
+            anyhow::bail!("Private network address blocked");
+        }
         let bytes = self.fetch_remote_cover(url, referer).await?;
         self.persist_cover_or_icon(
             CacheKind::Cover,
@@ -590,6 +605,9 @@ impl CoverImageCache {
             anyhow::bail!("Host {} recently unreachable for icon", host);
         }
 
+        if !allow_private && zibra_core::net::reaches_private(url).await {
+            anyhow::bail!("Private network address blocked");
+        }
         let _permit = self.icon_semaphore.acquire().await?;
         let headers = HashMap::new();
         let mut refs = Vec::new();
@@ -665,6 +683,15 @@ impl CoverImageCache {
             .ok()?;
         extract_html_icon_url(&html, base_url)
     }
+}
+
+/// `cover-150x225.jpg` -> `cover.jpg`. Links with a query are left alone.
+fn full_size_url(url: &str) -> Option<String> {
+    let (stem, ext) = url.rsplit_once('.')?;
+    let (base, size) = stem.rsplit_once('-')?;
+    let (w, h) = size.split_once('x')?;
+    let digits = |s: &str| (2..=4).contains(&s.len()) && s.bytes().all(|b| b.is_ascii_digit());
+    (digits(w) && digits(h) && ext.bytes().all(|b| b.is_ascii_alphanumeric())).then(|| format!("{base}.{ext}"))
 }
 
 pub fn extract_html_icon_url(html: &str, base_url: &str) -> Option<String> {
@@ -878,35 +905,6 @@ async fn write_cache_file_synced(tmp: PathBuf, dst: PathBuf, bytes: Vec<u8>) -> 
     .unwrap_or(false)
 }
 
-fn is_disallowed_ip(ip: IpAddr) -> bool {
-    match ip {
-        IpAddr::V4(v4) => {
-            let o = v4.octets();
-            v4.is_loopback()
-                || v4.is_private()
-                || v4.is_link_local()
-                || v4.is_unspecified()
-                || v4.is_broadcast()
-                || v4.is_multicast()
-                || (o[0] == 100 && (o[1] & 0b1100_0000) == 64)
-        }
-        IpAddr::V6(v6) => {
-            if let Some(mapped) = v6.to_ipv4_mapped() {
-                return is_disallowed_ip(IpAddr::V4(mapped));
-            }
-            v6.is_loopback()
-                || v6.is_unspecified()
-                || v6.is_multicast()
-                || is_ipv6_ula_or_link_local(v6)
-        }
-    }
-}
-
-fn is_ipv6_ula_or_link_local(v6: Ipv6Addr) -> bool {
-    let seg0 = v6.segments()[0];
-    (seg0 & 0xfe00) == 0xfc00 || (seg0 & 0xffc0) == 0xfe80
-}
-
 pub fn validate_remote_media_url(raw_url: &str, allow_private: bool) -> anyhow::Result<reqwest::Url> {
     let parsed = reqwest::Url::parse(raw_url.trim())
         .map_err(|_| anyhow::anyhow!("Invalid media URL"))?;
@@ -922,20 +920,18 @@ pub fn validate_remote_media_url(raw_url: &str, allow_private: bool) -> anyhow::
         .trim_end_matches('.')
         .to_ascii_lowercase();
 
-    if !allow_private {
-        if host == "localhost"
-            || host.ends_with(".localhost")
-            || host.ends_with(".local")
-            || host.ends_with(".internal")
-        {
-            anyhow::bail!("Private/local host blocked: {}", host);
-        }
-        let host_unbracketed = host.trim_start_matches('[').trim_end_matches(']');
-        if let Ok(ip) = host_unbracketed.parse::<IpAddr>() {
-            if is_disallowed_ip(ip) {
-                anyhow::bail!("Private/loopback IP blocked: {}", ip);
-            }
-        }
+    if !allow_private && zibra_core::net::is_private_url(&parsed) {
+        anyhow::bail!("Private/local host blocked: {}", host);
     }
     Ok(parsed)
+}
+
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn full_size_url_strips_only_a_size_suffix() {
+        assert_eq!(super::full_size_url("https://a.com/c-150x225.jpg").as_deref(), Some("https://a.com/c.jpg"));
+        assert_eq!(super::full_size_url("https://a.com/chapter-12.jpg"), None);
+        assert_eq!(super::full_size_url("https://a.com/c-150x225.jpg?token=1"), None);
+    }
 }

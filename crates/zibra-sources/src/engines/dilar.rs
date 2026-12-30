@@ -26,6 +26,11 @@ pub struct DilarSource {
 }
 
 impl DilarSource {
+    pub fn with_base_url(mut self, url: String) -> Self {
+        self.base_url = url.trim_end_matches('/').to_string();
+        self
+    }
+
     pub fn new(client: reqwest::Client) -> Self {
         let secret_key = SecretKey::random(&mut OsRng);
         let client_pub_raw = secret_key

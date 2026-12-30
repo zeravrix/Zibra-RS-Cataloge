@@ -12,7 +12,6 @@ use crate::engines::{
 };
 use crate::{MangaPageResult, Source};
 use std::collections::{HashMap, HashSet};
-use std::path::PathBuf;
 use std::sync::Arc;
 use std::time::Duration;
 use zibra_core::SourceTag;
@@ -79,13 +78,13 @@ impl LiveSourceRegistry {
                     .with_language(settings.preferred_source_language.clone()),
             ),
             Arc::new(MangaSwatSource::new(client.clone())),
-            Arc::new(AzoraSource::new(client.clone())),
-            Arc::new(TeamXSource::new(client.clone())),
-            Arc::new(DilarSource::new(client.clone())),
+            Arc::new(AzoraSource::new(client.clone()).with_base_url(domain_or("AZORA", "https://azorafly.com"))),
+            Arc::new(TeamXSource::new(client.clone()).with_base_url(domain_or("TEAMX", "https://olympustaff.com"))),
+            Arc::new(DilarSource::new(client.clone()).with_base_url(domain_or("DILAR", "https://dilar.tube"))),
             Arc::new(MadaraEngine::new(
                 "MANGALEK",
                 "Mangalek",
-                domain_or("MANGALEK", "https://mangalik.net"),
+                domain_or("MANGALEK", "https://mangaleknet.com"),
                 "ar",
                 5,
                 vec![SourceTag::Arabic, SourceTag::Manhwa, SourceTag::Popular, SourceTag::CloudflareProtected],
@@ -142,7 +141,7 @@ impl LiveSourceRegistry {
             Arc::new(MadaraEngine::new(
                 "LEKMANGA",
                 "LekManga",
-                domain_or("LEKMANGA", "https://lekmanga.net"),
+                domain_or("LEKMANGA", "https://mangaleknet.com"),
                 "ar",
                 12,
                 vec![SourceTag::Arabic, SourceTag::Manhwa, SourceTag::Popular],
@@ -176,7 +175,9 @@ impl LiveSourceRegistry {
                 vec![SourceTag::English, SourceTag::Manhwa, SourceTag::Manhua],
                 client.clone(),
             )),
-            Arc::new(LocalFolderSource::new(PathBuf::from("./downloads"))),
+            Arc::new(LocalFolderSource::new(
+                library.as_ref().map(|l| l.root().join("downloads")).unwrap_or_default(),
+            )),
             Arc::new(SelfHostedServerSource::new_komga_with_config(
                 &settings.komga_server_url,
                 &settings.komga_api_key,
@@ -222,18 +223,6 @@ impl LiveSourceRegistry {
         Self {
             sources,
             source_map,
-        }
-    }
-
-    pub fn total_count(&self) -> usize {
-        self.sources.len()
-    }
-
-    pub fn visible_count(&self, nsfw_enabled: bool) -> usize {
-        if nsfw_enabled {
-            self.sources.len()
-        } else {
-            self.sources.iter().filter(|s| !s.is_nsfw()).count()
         }
     }
 

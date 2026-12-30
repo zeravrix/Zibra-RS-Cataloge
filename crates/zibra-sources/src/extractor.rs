@@ -318,6 +318,13 @@ pub fn extract_chapter_pages(
                 urls.push(candidate.to_string());
             }
         }
+        // Pages of one chapter share a folder. Covers and adverts live elsewhere.
+        let folder = |u: &str| u.rsplit_once('/').map_or_else(String::new, |(f, _)| f.to_string());
+        let mut counts = HashMap::<String, usize>::new();
+        urls.iter().for_each(|u| *counts.entry(folder(u)).or_default() += 1);
+        if let Some((biggest, _)) = counts.into_iter().max_by_key(|(_, n)| *n).filter(|(_, n)| *n >= 3) {
+            urls.retain(|u| folder(u) == biggest);
+        }
     }
 
     let mut seen = HashSet::new();
@@ -380,8 +387,11 @@ pub async fn fetch_html_resilient(
             if status.is_success() && text.len() > 100 && !is_cloudflare_challenge(code, &text) {
                 return Ok(text);
             }
+            if code == 429 && !is_cloudflare_challenge(code, &text) {
+                return Err(HostUnavailable("HTTP 429: the site is rate limiting. Wait a minute and retry.".to_string()).into());
+            }
             // Retry via curl (forwards saved Z Browser cookies and uses system TLS/HTTP2) on WAF/TLS challenge responses.
-            if matches!(code, 403 | 429 | 503) || is_cloudflare_challenge(code, &text) {
+            if matches!(code, 403 | 503) || is_cloudflare_challenge(code, &text) {
                 if let Ok(body) = fetch_via_curl(url, referer).await {
                     return Ok(body);
                 }
@@ -473,7 +483,10 @@ async fn fetch_via_curl(url: &str, referer: Option<&str>) -> anyhow::Result<Stri
         if (200..300).contains(&code) && body.len() > 100 && !is_cloudflare_challenge(code, body) {
             return Ok(body.to_string());
         }
-        if is_cloudflare_challenge(code, body) || matches!(code, 403 | 429 | 503) {
+        if code == 429 && !is_cloudflare_challenge(code, body) {
+            return Err(HostUnavailable("HTTP 429: the site is rate limiting. Wait a minute and retry.".to_string()).into());
+        }
+        if is_cloudflare_challenge(code, body) || matches!(code, 403 | 503) {
             return Err(HostUnavailable(format!(
                 "Cloudflare verification required (HTTP {}). Use Z Browser to verify.",
                 code
@@ -637,6 +650,13 @@ mod tests {
         assert!(!is_cloudflare_challenge(200, page));
         assert!(is_cloudflare_challenge(403, page));
         assert!(is_cloudflare_challenge(200, "<title>Just a moment...</title>"));
+    }
+
+    #[test]
+    fn last_resort_scan_keeps_only_the_page_folder() {
+        let html = r#"<script>["https://a.com/uploads/c/1.jpg","https://a.com/uploads/c/2.jpg","https://a.com/uploads/c/3.jpg","https://a.com/uploads/covers/x.jpg"]</script>"#;
+        let pages = extract_chapter_pages(html, "https://a.com/ch1", ".none", &HashMap::new());
+        assert_eq!(pages.len(), 3);
     }
 
     #[test]

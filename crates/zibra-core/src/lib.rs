@@ -4,6 +4,7 @@ pub mod cache;
 pub mod downloader;
 pub mod library;
 pub mod models;
+pub mod net;
 pub mod session;
 pub mod settings;
 

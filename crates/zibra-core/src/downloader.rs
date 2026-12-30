@@ -41,6 +41,7 @@ impl DesktopDownloader {
     pub fn new(app_dir: &Path, max_concurrent: usize) -> Self {
         let client = reqwest::Client::builder()
             .timeout(Duration::from_secs(45))
+            .redirect(crate::net::redirect_policy())
             .user_agent(DEFAULT_USER_AGENT)
             .build()
             .unwrap_or_default();
@@ -92,97 +93,65 @@ impl DesktopDownloader {
         self.jobs.read().clone()
     }
 
-    pub fn list_downloaded(&self) -> Vec<DownloadedChapter> {
-        let mut results = Vec::new();
-        let Ok(manga_dirs) = fs::read_dir(&self.downloads_dir) else {
-            return results;
-        };
-        for m_entry in manga_dirs.flatten() {
-            if !m_entry.path().is_dir() {
-                continue;
-            }
-            let manga_title = m_entry.file_name().to_string_lossy().to_string();
-            if manga_title.starts_with('.') {
-                continue;
-            }
-            let local_cover = find_local_cover(&m_entry.path())
-                .map(|p| p.to_string_lossy().to_string());
-            if let Ok(ch_entries) = fs::read_dir(m_entry.path()) {
-                for ch_entry in ch_entries.flatten() {
-                    let path = ch_entry.path();
-                    if path.extension().and_then(|e| e.to_str()) == Some("cbz") {
-                        let mut manga_id = manga_title.clone();
-                        let mut real_manga_title = manga_title.clone();
-                        let mut chapter_id = path.to_string_lossy().to_string();
-                        let mut ch_title = path
-                            .file_stem()
-                            .map(|s| s.to_string_lossy().to_string())
-                            .unwrap_or_else(|| "Chapter".to_string());
-                        let mut source_id = "LOCAL_FILES".to_string();
-                        let mut cover_url = None;
-                        let mut chapter_number = None;
+    /// Every saved `.cbz` with its manga folder.
+    fn archives(&self) -> impl Iterator<Item = (PathBuf, PathBuf)> {
+        fs::read_dir(&self.downloads_dir)
+            .into_iter()
+            .flatten()
+            .flatten()
+            .filter(|m| m.path().is_dir() && !m.file_name().to_string_lossy().starts_with('.'))
+            .flat_map(|m| {
+                let dir = m.path();
+                fs::read_dir(&dir)
+                    .into_iter()
+                    .flatten()
+                    .flatten()
+                    .map(|c| c.path())
+                    .filter(|p| p.extension().and_then(|e| e.to_str()) == Some("cbz"))
+                    .map(move |p| (dir.clone(), p))
+            })
+    }
 
-                        if let Ok(manifest_bytes) = ChapterArchive::read_entry(&path, "zibra.json") {
-                            if let Ok(val) = serde_json::from_slice::<serde_json::Value>(&manifest_bytes) {
-                                if let Some(mid) = val.get("mangaId").and_then(|v| v.as_str()) {
-                                    manga_id = mid.to_string();
-                                }
-                                if let Some(mt) = val.get("mangaTitle").and_then(|v| v.as_str()) {
-                                    real_manga_title = mt.to_string();
-                                }
-                                if let Some(cid) = val.get("chapterId").and_then(|v| v.as_str()) {
-                                    chapter_id = cid.to_string();
-                                }
-                                if let Some(ct) = val.get("chapterTitle").and_then(|v| v.as_str()) {
-                                    ch_title = ct.to_string();
-                                }
-                                if let Some(sid) = val.get("sourceId").and_then(|v| v.as_str()) {
-                                    source_id = sid.to_string();
-                                }
-                                if let Some(cov) = val.get("mangaCoverUrl").and_then(|v| v.as_str()) {
-                                    cover_url = Some(cov.to_string());
-                                }
-                                if let Some(num) = val.get("chapterNumber").and_then(|v| v.as_f64()) {
-                                    chapter_number = Some(num as f32);
-                                }
-                            }
-                        }
-
-                        let effective_cover = local_cover.clone().or(cover_url);
-                        let page_count = ChapterArchive::image_entries(&path)
-                            .map(|v| v.len())
-                            .unwrap_or(0);
-                        let downloaded_at = ch_entry
-                            .metadata()
-                            .and_then(|m| m.modified())
-                            .ok()
-                            .and_then(|t| t.duration_since(std::time::UNIX_EPOCH).ok())
-                            .map(|d| d.as_millis() as i64)
-                            .unwrap_or(0);
-                        results.push(DownloadedChapter {
-                            manga_id,
-                            source_id,
-                            manga_title: real_manga_title,
-                            manga_cover_url: effective_cover,
-                            chapter_id,
-                            chapter_title: ch_title,
-                            number: chapter_number,
-                            directory: m_entry.path(),
-                            page_count,
-                            downloaded_at,
-                            archive_path: Some(path),
-                        });
-                    }
-                }
-            }
+    fn describe_archive(dir: PathBuf, path: PathBuf) -> DownloadedChapter {
+        let (manifest, page_count) = ChapterArchive::manifest_and_page_count(&path).unwrap_or_default();
+        let manifest: serde_json::Value = manifest
+            .and_then(|bytes| serde_json::from_slice(&bytes).ok())
+            .unwrap_or_default();
+        let text = |key: &str| manifest.get(key).and_then(|v| v.as_str()).map(str::to_string);
+        let folder = dir.file_name().unwrap_or_default().to_string_lossy().to_string();
+        let stem = path.file_stem().unwrap_or_default().to_string_lossy().to_string();
+        let downloaded_at = fs::metadata(&path)
+            .and_then(|m| m.modified())
+            .ok()
+            .and_then(|t| t.duration_since(std::time::UNIX_EPOCH).ok())
+            .map(|d| d.as_millis() as i64)
+            .unwrap_or(0);
+        DownloadedChapter {
+            manga_id: text("mangaId").unwrap_or_else(|| folder.clone()),
+            source_id: text("sourceId").unwrap_or_else(|| "LOCAL_FILES".to_string()),
+            manga_title: text("mangaTitle").unwrap_or(folder),
+            manga_cover_url: find_local_cover(&dir)
+                .map(|p| p.to_string_lossy().to_string())
+                .or_else(|| text("mangaCoverUrl")),
+            chapter_id: text("chapterId").unwrap_or_else(|| path.to_string_lossy().to_string()),
+            chapter_title: text("chapterTitle").unwrap_or(stem),
+            number: manifest.get("chapterNumber").and_then(|v| v.as_f64()).map(|n| n as f32),
+            directory: dir,
+            page_count,
+            downloaded_at,
+            archive_path: Some(path),
         }
+    }
+
+    pub fn list_downloaded(&self) -> Vec<DownloadedChapter> {
+        let mut results: Vec<_> = self.archives().map(|(d, p)| Self::describe_archive(d, p)).collect();
         results.sort_by_key(|a| std::cmp::Reverse(a.downloaded_at));
         results
     }
 
     pub fn find_downloaded_chapter(&self, chapter_id: &str) -> Option<DownloadedChapter> {
-        self.list_downloaded()
-            .into_iter()
+        self.archives()
+            .map(|(d, p)| Self::describe_archive(d, p))
             .find(|d| d.chapter_id == chapter_id)
     }
 
@@ -281,13 +250,32 @@ impl DesktopDownloader {
             });
         }
 
+        let chapter_id = chapter.id.clone();
+        let result = self.run_download(manga, chapter, pages).await;
+        self.abort_handles.lock().remove(&chapter_id);
+        self.update_status(
+            &chapter_id,
+            match &result {
+                Ok(path) => DownloadStatus::Completed { archive_path: path.clone() },
+                Err(e) => DownloadStatus::Failed { error: e.to_string() },
+            },
+        );
+        result
+    }
+
+    async fn run_download(
+        &self,
+        manga: Manga,
+        chapter: Chapter,
+        pages: Vec<MangaPage>,
+    ) -> anyhow::Result<PathBuf> {
+        // Komga and Kavita live on the home network, everything else must not reach it.
+        let self_hosted = matches!(manga.source_id.as_str(), "KOMGA" | "KAVITA");
         let (manga_dir, temp_dir, target_cbz) = self.resolve_chapter_paths(&manga, &chapter)?;
         fs::create_dir_all(&temp_dir)?;
         self.ensure_local_cover(&manga, &manga_dir).await;
 
         let total = pages.len();
-        let mut archive_images = Vec::with_capacity(total);
-
         let completed_counter = Arc::new(std::sync::atomic::AtomicUsize::new(0));
         let mut join_handles = Vec::with_capacity(total);
         let mut abort_list = Vec::with_capacity(total);
@@ -301,17 +289,32 @@ impl DesktopDownloader {
 
             let handle = tokio::spawn(async move {
                 let _permit = sem.acquire().await?;
-                let bytes = dl_self.fetch_page_with_retry(&page).await?;
-
-                if is_html_or_challenge(&bytes) {
-                    anyhow::bail!("Page {} returned an HTML challenge instead of image bytes", idx + 1);
-                }
-
-                let ext = detect_image_ext(&bytes);
-                let entry_name = format!("{:04}.{}", idx + 1, ext);
-                let file_path = temp_dir_clone.join(&entry_name);
-                let path_for_write = file_path.clone();
-                tokio::task::spawn_blocking(move || fs::write(&path_for_write, &bytes)).await??;
+                // Pages saved by an earlier failed try are reused.
+                // shortcut: matched by page number, clear the folder if a site reorders pages.
+                let saved = ["jpg", "png", "webp", "gif", "bmp", "ico", "avif"]
+                    .iter()
+                    .map(|ext| temp_dir_clone.join(format!("{:04}.{}", idx + 1, ext)))
+                    .find(|p| p.is_file());
+                let file_path = match saved {
+                    Some(path) => path,
+                    None => {
+                        if !self_hosted && crate::net::reaches_private(&page.image_url).await {
+                            anyhow::bail!("Page {} points at a private network address", idx + 1);
+                        }
+                        let bytes = dl_self.fetch_page_with_retry(&page).await?;
+                        if is_html_or_challenge(&bytes) {
+                            anyhow::bail!("Page {} returned an HTML challenge instead of image bytes", idx + 1);
+                        }
+                        let path = temp_dir_clone.join(format!("{:04}.{}", idx + 1, detect_image_ext(&bytes)));
+                        let (part, target) = (path.with_extension("part"), path.clone());
+                        tokio::task::spawn_blocking(move || {
+                            fs::write(&part, &bytes).and_then(|()| fs::rename(&part, &target))
+                        })
+                        .await??;
+                        path
+                    }
+                };
+                let entry_name = file_path.file_name().unwrap_or_default().to_string_lossy().to_string();
 
                 let done = counter.fetch_add(1, std::sync::atomic::Ordering::SeqCst) + 1;
                 dl_self.update_status(
@@ -322,60 +325,40 @@ impl DesktopDownloader {
                     },
                 );
 
-                Ok::<(usize, ArchiveImage), anyhow::Error>((
-                    idx,
-                    ArchiveImage {
-                        entry_name,
-                        file_path,
-                    },
-                ))
+                Ok::<ArchiveImage, anyhow::Error>(ArchiveImage { entry_name, file_path })
             });
             abort_list.push(handle.abort_handle());
             join_handles.push(handle);
         }
 
-        self.abort_handles.lock().insert(chapter.id.clone(), abort_list);
+        self.abort_handles.lock().insert(chapter.id.clone(), abort_list.clone());
+        let cancelled = || !self.jobs.read().iter().any(|j| j.chapter.id == chapter.id);
+        // A cancel that arrived while the cover was loading found no handles to stop.
+        if cancelled() {
+            abort_list.iter().for_each(|h| h.abort());
+        }
 
-        let mut indexed_images = Vec::with_capacity(total);
+        let mut archive_images = Vec::with_capacity(total);
+        let mut errors = Vec::new();
         for handle in join_handles {
             match handle.await {
-                Ok(Ok(pair)) => indexed_images.push(pair),
-                Ok(Err(e)) => {
-                    if let Some(rest) = self.abort_handles.lock().remove(&chapter.id) {
-                        for h in rest {
-                            h.abort();
-                        }
-                    }
-                    let _ = fs::remove_dir_all(&temp_dir);
-                    self.update_status(
-                        &chapter.id,
-                        DownloadStatus::Failed {
-                            error: e.to_string(),
-                        },
-                    );
-                    return Err(e);
-                }
-                Err(join_err) => {
-                    if let Some(rest) = self.abort_handles.lock().remove(&chapter.id) {
-                        for h in rest {
-                            h.abort();
-                        }
-                    }
-                    let _ = fs::remove_dir_all(&temp_dir);
-                    let msg = if join_err.is_cancelled() {
-                        "Cancelled".to_string()
-                    } else {
-                        format!("Download worker panicked: {}", join_err)
-                    };
-                    self.update_status(&chapter.id, DownloadStatus::Failed { error: msg.clone() });
-                    anyhow::bail!(msg);
-                }
+                Ok(Ok(image)) => archive_images.push(image),
+                Ok(Err(e)) => errors.push(e),
+                Err(e) if e.is_cancelled() => {}
+                Err(e) => errors.push(anyhow::anyhow!("Download worker panicked: {}", e)),
+            }
+            // Three failures means the site is in trouble, stop asking it.
+            if errors.len() == 3 {
+                abort_list.iter().for_each(|h| h.abort());
             }
         }
-        self.abort_handles.lock().remove(&chapter.id);
-        indexed_images.sort_by_key(|(idx, _)| *idx);
-        for (_, img) in indexed_images {
-            archive_images.push(img);
+        if cancelled() {
+            let _ = fs::remove_dir_all(&temp_dir);
+            anyhow::bail!("Cancelled");
+        }
+        // Finished pages stay in the temp folder for the next try.
+        if let Some(e) = errors.into_iter().next() {
+            return Err(e);
         }
 
         let comic_info = format!(
@@ -396,34 +379,12 @@ impl DesktopDownloader {
         })
         .to_string();
 
-        let archive_res = tokio::task::spawn_blocking(move || {
+        tokio::task::spawn_blocking(move || {
             ChapterArchive::write(&target_cbz, &archive_images, Some(&comic_info), Some(&manifest))?;
             let _ = fs::remove_dir_all(&temp_dir);
-            Ok::<PathBuf, anyhow::Error>(target_cbz)
+            Ok(target_cbz)
         })
-        .await?;
-
-        let target_cbz = match archive_res {
-            Ok(p) => p,
-            Err(e) => {
-                self.update_status(
-                    &chapter.id,
-                    DownloadStatus::Failed {
-                        error: e.to_string(),
-                    },
-                );
-                return Err(e);
-            }
-        };
-
-        self.update_status(
-            &chapter.id,
-            DownloadStatus::Completed {
-                archive_path: target_cbz.clone(),
-            },
-        );
-
-        Ok(target_cbz)
+        .await?
     }
 
     async fn fetch_page_with_retry(&self, page: &MangaPage) -> anyhow::Result<Vec<u8>> {
