@@ -12,3 +12,4 @@ jobs:
         with:
           name: health
           path: health.tsv
+      - run: echo "::notice title=ok::$(awk -F'\t' '$5=="ok"{printf "%s ",$1}' health.tsv)"
