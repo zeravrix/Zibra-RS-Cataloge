@@ -1,4058 +1,4305 @@
 [
   {
-    "name": "KIRYUU",
-    "title": "Kiryuu",
-    "lang": "id",
-    "domain": "kiryuu.io",
+    "name": "ONEPIECETUBE",
+    "title": "OnePiece-Tube",
+    "lang": "de",
+    "domain": "onepiece.tube",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:kiryuu~madara"
+    "id": "zibra:onepiecetube_de~madara"
   },
   {
-    "name": "KIRYUU",
-    "title": "Kiryuu",
-    "lang": "id",
-    "domain": "kiryuu.io",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:kiryuu~zeist"
-  },
-  {
-    "name": "KIRYUU",
-    "title": "Kiryuu",
-    "lang": "id",
-    "domain": "kiryuu.io",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:kiryuu~generic"
-  },
-  {
-    "name": "SEKAIKOMIK",
-    "title": "SekaiKomik",
-    "lang": "id",
-    "domain": "sekaikomik.mom",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sekaikomik~madara"
-  },
-  {
-    "name": "SEKAIKOMIK",
-    "title": "SekaiKomik",
-    "lang": "id",
-    "domain": "sekaikomik.mom",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sekaikomik~zeist"
-  },
-  {
-    "name": "SEKAIKOMIK",
-    "title": "SekaiKomik",
-    "lang": "id",
-    "domain": "sekaikomik.mom",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sekaikomik~generic"
-  },
-  {
-    "name": "KOMIKU",
-    "title": "Komiku",
-    "lang": "id",
-    "domain": "komiku.to",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:komiku~madara"
-  },
-  {
-    "name": "KOMIKU",
-    "title": "Komiku",
-    "lang": "id",
-    "domain": "komiku.to",
+    "name": "ONEPIECETUBE",
+    "title": "OnePiece-Tube",
+    "lang": "de",
+    "domain": "onepiece.tube",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "list_path": "/manga/",
-    "id": "zibra:komiku~mangareader"
+    "id": "zibra:onepiecetube_de~mangareader"
   },
   {
-    "name": "KOMIKU",
-    "title": "Komiku",
-    "lang": "id",
-    "domain": "komiku.to",
+    "name": "ONEPIECETUBE",
+    "title": "OnePiece-Tube",
+    "lang": "de",
+    "domain": "onepiece.tube",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komiku~zeist"
+    "id": "zibra:onepiecetube_de~zeist"
   },
   {
-    "name": "KOMIKU",
-    "title": "Komiku",
-    "lang": "id",
-    "domain": "komiku.to",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:komiku~generic"
-  },
-  {
-    "name": "KATAKOMIK",
-    "title": "KataKomik",
-    "lang": "id",
-    "domain": "katakomik.my.id",
+    "name": "ONEPUNCHMANONLINE",
+    "title": "One Punch Man Online",
+    "lang": "en",
+    "domain": "w21.1punchman.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:katakomik~madara"
+    "id": "zibra:onepunchmanonline_en~madara"
   },
   {
-    "name": "KATAKOMIK",
-    "title": "KataKomik",
-    "lang": "id",
-    "domain": "katakomik.my.id",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:katakomik~zeist"
-  },
-  {
-    "name": "KATAKOMIK",
-    "title": "KataKomik",
-    "lang": "id",
-    "domain": "katakomik.my.id",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:katakomik~generic"
-  },
-  {
-    "name": "ALTERKAISCANS",
-    "title": "AlterkaiScans",
-    "lang": "id",
-    "domain": "alterkaiscans.my.id",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:alterkaiscans~madara"
-  },
-  {
-    "name": "ALTERKAISCANS",
-    "title": "AlterkaiScans",
-    "lang": "id",
-    "domain": "alterkaiscans.my.id",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:alterkaiscans~zeist"
-  },
-  {
-    "name": "ALTERKAISCANS",
-    "title": "AlterkaiScans",
-    "lang": "id",
-    "domain": "alterkaiscans.my.id",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:alterkaiscans~generic"
-  },
-  {
-    "name": "SOULSCANS",
-    "title": "SoulScans",
-    "lang": "id",
-    "domain": "soulscans.my.id",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:soulscans~madara"
-  },
-  {
-    "name": "SOULSCANS",
-    "title": "SoulScans",
-    "lang": "id",
-    "domain": "soulscans.my.id",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:soulscans~zeist"
-  },
-  {
-    "name": "SOULSCANS",
-    "title": "SoulScans",
-    "lang": "id",
-    "domain": "soulscans.my.id",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:soulscans~generic"
-  },
-  {
-    "name": "NGOMIK",
-    "title": "Ngomik",
-    "lang": "id",
-    "domain": "ngomik.mom",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:ngomik~madara"
-  },
-  {
-    "name": "NGOMIK",
-    "title": "Ngomik",
-    "lang": "id",
-    "domain": "ngomik.mom",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:ngomik~zeist"
-  },
-  {
-    "name": "NGOMIK",
-    "title": "Ngomik",
-    "lang": "id",
-    "domain": "ngomik.mom",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:ngomik~generic"
-  },
-  {
-    "name": "NATSU",
-    "title": "Natsu",
-    "lang": "id",
-    "domain": "natsu.id",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:natsu~madara"
-  },
-  {
-    "name": "NATSU",
-    "title": "Natsu",
-    "lang": "id",
-    "domain": "natsu.id",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:natsu~zeist"
-  },
-  {
-    "name": "NATSU",
-    "title": "Natsu",
-    "lang": "id",
-    "domain": "natsu.id",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:natsu~generic"
-  },
-  {
-    "name": "ATHENAMANGA",
-    "title": "AthenaManga",
-    "lang": "tr",
-    "domain": "athenamanga.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:athenamanga~madara"
-  },
-  {
-    "name": "ATHENAMANGA",
-    "title": "AthenaManga",
-    "lang": "tr",
-    "domain": "athenamanga.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:athenamanga~zeist"
-  },
-  {
-    "name": "ATHENAMANGA",
-    "title": "AthenaManga",
-    "lang": "tr",
-    "domain": "athenamanga.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:athenamanga~generic"
-  },
-  {
-    "name": "GOLGEBAHCESI",
-    "title": "GolgeBahcesi",
-    "lang": "tr",
-    "domain": "golgebahcesi.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:golgebahcesi~madara"
-  },
-  {
-    "name": "GOLGEBAHCESI",
-    "title": "GolgeBahcesi",
-    "lang": "tr",
-    "domain": "golgebahcesi.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:golgebahcesi~zeist"
-  },
-  {
-    "name": "GOLGEBAHCESI",
-    "title": "GolgeBahcesi",
-    "lang": "tr",
-    "domain": "golgebahcesi.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:golgebahcesi~generic"
-  },
-  {
-    "name": "ADONISFANSUB",
-    "title": "AdonisFansub",
-    "lang": "tr",
-    "domain": "manga.adonisfansub.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:adonisfansub~madara"
-  },
-  {
-    "name": "ADONISFANSUB",
-    "title": "AdonisFansub",
-    "lang": "tr",
-    "domain": "manga.adonisfansub.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:adonisfansub~zeist"
-  },
-  {
-    "name": "ADONISFANSUB",
-    "title": "AdonisFansub",
-    "lang": "tr",
-    "domain": "manga.adonisfansub.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:adonisfansub~generic"
-  },
-  {
-    "name": "VEXMANGA",
-    "title": "VexManga",
-    "lang": "ar",
-    "domain": "vortexscans.org",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:vexmanga~madara"
-  },
-  {
-    "name": "VEXMANGA",
-    "title": "VexManga",
-    "lang": "ar",
-    "domain": "vortexscans.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:vexmanga~zeist"
-  },
-  {
-    "name": "VEXMANGA",
-    "title": "VexManga",
-    "lang": "ar",
-    "domain": "vortexscans.org",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:vexmanga~generic"
-  },
-  {
-    "name": "MANGAPRO",
-    "title": "MangaPro",
-    "lang": "ar",
-    "domain": "procomic.net",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangapro~madara"
-  },
-  {
-    "name": "MANGAPRO",
-    "title": "MangaPro",
-    "lang": "ar",
-    "domain": "procomic.net",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangapro~zeist"
-  },
-  {
-    "name": "MANGAPRO",
-    "title": "MangaPro",
-    "lang": "ar",
-    "domain": "procomic.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangapro~generic"
-  },
-  {
-    "name": "MANGAFLAME",
-    "title": "MangaFlame",
-    "lang": "ar",
-    "domain": "mangaflame.org",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaflame~madara"
-  },
-  {
-    "name": "MANGAFLAME",
-    "title": "MangaFlame",
-    "lang": "ar",
-    "domain": "mangaflame.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaflame~zeist"
-  },
-  {
-    "name": "MANGAFLAME",
-    "title": "MangaFlame",
-    "lang": "ar",
-    "domain": "mangaflame.org",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaflame~generic"
-  },
-  {
-    "name": "UMIMANGA",
-    "title": "UmiManga",
-    "lang": "ar",
-    "domain": "umimanga.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:umimanga~madara"
-  },
-  {
-    "name": "UMIMANGA",
-    "title": "UmiManga",
-    "lang": "ar",
-    "domain": "umimanga.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:umimanga~zeist"
-  },
-  {
-    "name": "UMIMANGA",
-    "title": "UmiManga",
-    "lang": "ar",
-    "domain": "umimanga.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:umimanga~generic"
-  },
-  {
-    "name": "FLARES",
-    "title": "Fl-Ares",
-    "lang": "ar",
-    "domain": "fl-ares.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:flares~madara"
-  },
-  {
-    "name": "FLARES",
-    "title": "Fl-Ares",
-    "lang": "ar",
-    "domain": "fl-ares.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:flares~zeist"
-  },
-  {
-    "name": "FLARES",
-    "title": "Fl-Ares",
-    "lang": "ar",
-    "domain": "fl-ares.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:flares~generic"
-  },
-  {
-    "name": "MAKIMAAAAA",
-    "title": "Makimaaaaa",
-    "lang": "th",
-    "domain": "makimaaaaa.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:makimaaaaa~madara"
-  },
-  {
-    "name": "MAKIMAAAAA",
-    "title": "Makimaaaaa",
-    "lang": "th",
-    "domain": "makimaaaaa.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:makimaaaaa~zeist"
-  },
-  {
-    "name": "MAKIMAAAAA",
-    "title": "Makimaaaaa",
-    "lang": "th",
-    "domain": "makimaaaaa.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:makimaaaaa~generic"
-  },
-  {
-    "name": "TANUKIMANGA",
-    "title": "TanukiManga",
-    "lang": "th",
-    "domain": "tanuki-manga.net",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:tanukimanga~madara"
-  },
-  {
-    "name": "TANUKIMANGA",
-    "title": "TanukiManga",
-    "lang": "th",
-    "domain": "tanuki-manga.net",
+    "name": "ONEPUNCHMANONLINE",
+    "title": "One Punch Man Online",
+    "lang": "en",
+    "domain": "w21.1punchman.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "list_path": "/manga",
-    "id": "zibra:tanukimanga~mangareader"
+    "id": "zibra:onepunchmanonline_en~mangareader"
   },
   {
-    "name": "TANUKIMANGA",
-    "title": "TanukiManga",
-    "lang": "th",
-    "domain": "tanuki-manga.net",
+    "name": "ONEPUNCHMANONLINE",
+    "title": "One Punch Man Online",
+    "lang": "en",
+    "domain": "w21.1punchman.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:tanukimanga~zeist"
+    "id": "zibra:onepunchmanonline_en~zeist"
   },
   {
-    "name": "TANUKIMANGA",
-    "title": "TanukiManga",
-    "lang": "th",
-    "domain": "tanuki-manga.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:tanukimanga~generic"
-  },
-  {
-    "name": "EROSSCANS",
-    "title": "ErosScans",
+    "name": "DARKSCIENCE",
+    "title": "Dark Science",
     "lang": "en",
-    "domain": "erosxscans.xyz",
+    "domain": "dresdencodak.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:erosscans~madara"
+    "id": "zibra:darkscience_en~madara"
   },
   {
-    "name": "EROSSCANS",
-    "title": "ErosScans",
+    "name": "DARKSCIENCE",
+    "title": "Dark Science",
     "lang": "en",
-    "domain": "erosxscans.xyz",
+    "domain": "dresdencodak.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:darkscience_en~mangareader"
+  },
+  {
+    "name": "DARKSCIENCE",
+    "title": "Dark Science",
+    "lang": "en",
+    "domain": "dresdencodak.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:erosscans~zeist"
+    "id": "zibra:darkscience_en~zeist"
   },
   {
-    "name": "EROSSCANS",
-    "title": "ErosScans",
+    "name": "MLBBLORE",
+    "title": "MLBB Lore",
     "lang": "en",
-    "domain": "erosxscans.xyz",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:erosscans~generic"
-  },
-  {
-    "name": "VOIDSCANS",
-    "title": "HiveToon",
-    "lang": "en",
-    "domain": "hivetoons.org",
+    "domain": "play.mobilelegends.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:voidscans~madara"
+    "id": "zibra:mlbblore_en~madara"
   },
   {
-    "name": "VOIDSCANS",
-    "title": "HiveToon",
+    "name": "MLBBLORE",
+    "title": "MLBB Lore",
     "lang": "en",
-    "domain": "hivetoons.org",
+    "domain": "play.mobilelegends.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mlbblore_en~mangareader"
+  },
+  {
+    "name": "MLBBLORE",
+    "title": "MLBB Lore",
+    "lang": "en",
+    "domain": "play.mobilelegends.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:voidscans~zeist"
+    "id": "zibra:mlbblore_en~zeist"
   },
   {
-    "name": "VOIDSCANS",
-    "title": "HiveToon",
+    "name": "SIRENSCANS",
+    "title": "Siren Scans",
     "lang": "en",
-    "domain": "hivetoons.org",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:voidscans~generic"
-  },
-  {
-    "name": "NIGHTSCANS",
-    "title": "NightScans",
-    "lang": "en",
-    "domain": "qimanga.com",
+    "domain": "sirenscans.net",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:nightscans~madara"
+    "id": "zibra:sirenscans_en~madara"
   },
   {
-    "name": "NIGHTSCANS",
-    "title": "NightScans",
+    "name": "SIRENSCANS",
+    "title": "Siren Scans",
     "lang": "en",
-    "domain": "qimanga.com",
+    "domain": "sirenscans.net",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:sirenscans_en~mangareader"
+  },
+  {
+    "name": "SIRENSCANS",
+    "title": "Siren Scans",
+    "lang": "en",
+    "domain": "sirenscans.net",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:nightscans~zeist"
+    "id": "zibra:sirenscans_en~zeist"
   },
   {
-    "name": "NIGHTSCANS",
-    "title": "NightScans",
+    "name": "THEPROPERTYOFHATE",
+    "title": "The Property of Hate",
     "lang": "en",
-    "domain": "qimanga.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:nightscans~generic"
-  },
-  {
-    "name": "RIZZCOMIC",
-    "title": "RizzComic",
-    "lang": "en",
-    "domain": "rizzfables.com",
+    "domain": "jolleycomics.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:rizzcomic~madara"
+    "id": "zibra:thepropertyofhate_en~madara"
   },
   {
-    "name": "RIZZCOMIC",
-    "title": "RizzComic",
+    "name": "THEPROPERTYOFHATE",
+    "title": "The Property of Hate",
     "lang": "en",
-    "domain": "rizzfables.com",
+    "domain": "jolleycomics.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:thepropertyofhate_en~mangareader"
+  },
+  {
+    "name": "THEPROPERTYOFHATE",
+    "title": "The Property of Hate",
+    "lang": "en",
+    "domain": "jolleycomics.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:rizzcomic~zeist"
+    "id": "zibra:thepropertyofhate_en~zeist"
   },
   {
-    "name": "RIZZCOMIC",
-    "title": "RizzComic",
+    "name": "NYANUKAFE",
+    "title": "Nyanu Kafe",
     "lang": "en",
-    "domain": "rizzfables.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:rizzcomic~generic"
-  },
-  {
-    "name": "DRAKESCANS",
-    "title": "DrakeComic",
-    "lang": "en",
-    "domain": "drakecomic.net",
+    "domain": "nyanukafe.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:drakescans~madara"
+    "id": "zibra:nyanukafe_en~madara"
   },
   {
-    "name": "DRAKESCANS",
-    "title": "DrakeComic",
+    "name": "NYANUKAFE",
+    "title": "Nyanu Kafe",
     "lang": "en",
-    "domain": "drakecomic.net",
+    "domain": "nyanukafe.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nyanukafe_en~mangareader"
+  },
+  {
+    "name": "NYANUKAFE",
+    "title": "Nyanu Kafe",
+    "lang": "en",
+    "domain": "nyanukafe.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:drakescans~zeist"
+    "id": "zibra:nyanukafe_en~zeist"
   },
   {
-    "name": "DRAKESCANS",
-    "title": "DrakeComic",
+    "name": "RANDOWIZ",
+    "title": "Randowiz",
     "lang": "en",
-    "domain": "drakecomic.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:drakescans~generic"
-  },
-  {
-    "name": "MANGAMATE",
-    "title": "MangaMate",
-    "lang": "ja",
-    "domain": "manga-mate.org",
+    "domain": "randowis.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangamate~madara"
+    "id": "zibra:randowiz_en~madara"
   },
   {
-    "name": "MANGAMATE",
-    "title": "MangaMate",
-    "lang": "ja",
-    "domain": "manga-mate.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangamate~zeist"
-  },
-  {
-    "name": "MANGAMATE",
-    "title": "MangaMate",
-    "lang": "ja",
-    "domain": "manga-mate.org",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangamate~generic"
-  },
-  {
-    "name": "TU_MANHWAS",
-    "title": "TuManhwas.com",
-    "lang": "es",
-    "domain": "tumanhwas.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:tu_manhwas~madara"
-  },
-  {
-    "name": "TU_MANHWAS",
-    "title": "TuManhwas.com",
-    "lang": "es",
-    "domain": "tumanhwas.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:tu_manhwas~zeist"
-  },
-  {
-    "name": "TU_MANHWAS",
-    "title": "TuManhwas.com",
-    "lang": "es",
-    "domain": "tumanhwas.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:tu_manhwas~generic"
-  },
-  {
-    "name": "MANGASHIINA",
-    "title": "MangaMukai.com",
-    "lang": "es",
-    "domain": "mangamukai.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangashiina~madara"
-  },
-  {
-    "name": "MANGASHIINA",
-    "title": "MangaMukai.com",
-    "lang": "es",
-    "domain": "mangamukai.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangashiina~zeist"
-  },
-  {
-    "name": "MANGASHIINA",
-    "title": "MangaMukai.com",
-    "lang": "es",
-    "domain": "mangamukai.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangashiina~generic"
-  },
-  {
-    "name": "REVOLUTIONSCANTRAD",
-    "title": "RevolutionScantrad",
-    "lang": "fr",
-    "domain": "manganimeden.net",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:revolutionscantrad~madara"
-  },
-  {
-    "name": "REVOLUTIONSCANTRAD",
-    "title": "RevolutionScantrad",
-    "lang": "fr",
-    "domain": "manganimeden.net",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:revolutionscantrad~zeist"
-  },
-  {
-    "name": "REVOLUTIONSCANTRAD",
-    "title": "RevolutionScantrad",
-    "lang": "fr",
-    "domain": "manganimeden.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:revolutionscantrad~generic"
-  },
-  {
-    "name": "MGKOMIK",
-    "title": "MgKomik",
-    "lang": "id",
-    "domain": "one.mgkomik.to",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "list_path": "komik/",
-    "id": "zibra:mgkomik~madara"
-  },
-  {
-    "name": "MGKOMIK",
-    "title": "MgKomik",
-    "lang": "id",
-    "domain": "one.mgkomik.to",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mgkomik~mangareader"
-  },
-  {
-    "name": "MGKOMIK",
-    "title": "MgKomik",
-    "lang": "id",
-    "domain": "one.mgkomik.to",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mgkomik~zeist"
-  },
-  {
-    "name": "MGKOMIK",
-    "title": "MgKomik",
-    "lang": "id",
-    "domain": "one.mgkomik.to",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mgkomik~generic"
-  },
-  {
-    "name": "GARCIAMANGA",
-    "title": "GarciaManga",
-    "lang": "tr",
-    "domain": "garciamanga.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:garciamanga~mangareader"
-  },
-  {
-    "name": "GARCIAMANGA",
-    "title": "GarciaManga",
-    "lang": "tr",
-    "domain": "garciamanga.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:garciamanga~zeist"
-  },
-  {
-    "name": "GARCIAMANGA",
-    "title": "GarciaManga",
-    "lang": "tr",
-    "domain": "garciamanga.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:garciamanga~generic"
-  },
-  {
-    "name": "ROCKSMANGA",
-    "title": "RocksManga",
-    "lang": "ar",
-    "domain": "rocksmanga.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:rocksmanga~mangareader"
-  },
-  {
-    "name": "ROCKSMANGA",
-    "title": "RocksManga",
-    "lang": "ar",
-    "domain": "rocksmanga.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:rocksmanga~zeist"
-  },
-  {
-    "name": "ROCKSMANGA",
-    "title": "RocksManga",
-    "lang": "ar",
-    "domain": "rocksmanga.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:rocksmanga~generic"
-  },
-  {
-    "name": "AZORAMOON",
-    "title": "AzoraMoon",
-    "lang": "ar",
-    "domain": "azorafly.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:azoramoon~mangareader"
-  },
-  {
-    "name": "AZORAMOON",
-    "title": "AzoraMoon",
-    "lang": "ar",
-    "domain": "azorafly.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:azoramoon~zeist"
-  },
-  {
-    "name": "AZORAMOON",
-    "title": "AzoraMoon",
-    "lang": "ar",
-    "domain": "azorafly.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:azoramoon~generic"
-  },
-  {
-    "name": "CROWSCANS",
-    "title": "Hadess",
-    "lang": "ar",
-    "domain": "hadess.xyz",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:crowscans~mangareader"
-  },
-  {
-    "name": "CROWSCANS",
-    "title": "Hadess",
-    "lang": "ar",
-    "domain": "hadess.xyz",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:crowscans~zeist"
-  },
-  {
-    "name": "CROWSCANS",
-    "title": "Hadess",
-    "lang": "ar",
-    "domain": "hadess.xyz",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:crowscans~generic"
-  },
-  {
-    "name": "STONESCAPE",
-    "title": "StoneScape",
+    "name": "RANDOWIZ",
+    "title": "Randowiz",
     "lang": "en",
-    "domain": "stonescape.xyz",
+    "domain": "randowis.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:stonescape~mangareader"
+    "id": "zibra:randowiz_en~mangareader"
   },
   {
-    "name": "STONESCAPE",
-    "title": "StoneScape",
+    "name": "RANDOWIZ",
+    "title": "Randowiz",
     "lang": "en",
-    "domain": "stonescape.xyz",
+    "domain": "randowis.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:stonescape~zeist"
+    "id": "zibra:randowiz_en~zeist"
   },
   {
-    "name": "STONESCAPE",
-    "title": "StoneScape",
-    "lang": "en",
-    "domain": "stonescape.xyz",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:stonescape~generic"
-  },
-  {
-    "name": "MANHWASCO",
-    "title": "ManhwaSco",
-    "lang": "en",
-    "domain": "manhwasco.net",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhwasco~mangareader"
-  },
-  {
-    "name": "MANHWASCO",
-    "title": "ManhwaSco",
-    "lang": "en",
-    "domain": "manhwasco.net",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhwasco~zeist"
-  },
-  {
-    "name": "MANHWASCO",
-    "title": "ManhwaSco",
-    "lang": "en",
-    "domain": "manhwasco.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhwasco~generic"
-  },
-  {
-    "name": "WOOPREAD",
-    "title": "Woopread",
-    "lang": "en",
-    "domain": "woopread.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:woopread~mangareader"
-  },
-  {
-    "name": "WOOPREAD",
-    "title": "Woopread",
-    "lang": "en",
-    "domain": "woopread.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:woopread~zeist"
-  },
-  {
-    "name": "WOOPREAD",
-    "title": "Woopread",
-    "lang": "en",
-    "domain": "woopread.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:woopread~generic"
-  },
-  {
-    "name": "ALONESCANLATOR",
-    "title": "AloneScanlator",
-    "lang": "pt",
-    "domain": "alonescanlator.com.br",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:alonescanlator~mangareader"
-  },
-  {
-    "name": "ALONESCANLATOR",
-    "title": "AloneScanlator",
-    "lang": "pt",
-    "domain": "alonescanlator.com.br",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:alonescanlator~zeist"
-  },
-  {
-    "name": "ALONESCANLATOR",
-    "title": "AloneScanlator",
-    "lang": "pt",
-    "domain": "alonescanlator.com.br",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:alonescanlator~generic"
-  },
-  {
-    "name": "NEOX_SCANS",
-    "title": "NeoxScans",
-    "lang": "pt",
-    "domain": "mangalivre.net",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:neox_scans~mangareader"
-  },
-  {
-    "name": "NEOX_SCANS",
-    "title": "NeoxScans",
-    "lang": "pt",
-    "domain": "mangalivre.net",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:neox_scans~zeist"
-  },
-  {
-    "name": "NEOX_SCANS",
-    "title": "NeoxScans",
-    "lang": "pt",
-    "domain": "mangalivre.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:neox_scans~generic"
-  },
-  {
-    "name": "HUNTERSSCAN",
-    "title": "HuntersScan",
-    "lang": "pt",
-    "domain": "readhunters.xyz",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:huntersscan~mangareader"
-  },
-  {
-    "name": "HUNTERSSCAN",
-    "title": "HuntersScan",
-    "lang": "pt",
-    "domain": "readhunters.xyz",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:huntersscan~zeist"
-  },
-  {
-    "name": "HUNTERSSCAN",
-    "title": "HuntersScan",
-    "lang": "pt",
-    "domain": "readhunters.xyz",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:huntersscan~generic"
-  },
-  {
-    "name": "XSSCAN",
-    "title": "XsScan",
-    "lang": "pt",
-    "domain": "xsscan.xyz",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:xsscan~mangareader"
-  },
-  {
-    "name": "XSSCAN",
-    "title": "XsScan",
-    "lang": "pt",
-    "domain": "xsscan.xyz",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:xsscan~zeist"
-  },
-  {
-    "name": "XSSCAN",
-    "title": "XsScan",
-    "lang": "pt",
-    "domain": "xsscan.xyz",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:xsscan~generic"
-  },
-  {
-    "name": "ARTHUR_SCAN",
-    "title": "ArthurScan",
-    "lang": "pt",
-    "domain": "arthurscan.xyz",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:arthur_scan~mangareader"
-  },
-  {
-    "name": "ARTHUR_SCAN",
-    "title": "ArthurScan",
-    "lang": "pt",
-    "domain": "arthurscan.xyz",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:arthur_scan~zeist"
-  },
-  {
-    "name": "ARTHUR_SCAN",
-    "title": "ArthurScan",
-    "lang": "pt",
-    "domain": "arthurscan.xyz",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:arthur_scan~generic"
-  },
-  {
-    "name": "MANHASTRO",
-    "title": "Manhastro",
-    "lang": "pt",
-    "domain": "manhastro.net",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhastro~mangareader"
-  },
-  {
-    "name": "MANHASTRO",
-    "title": "Manhastro",
-    "lang": "pt",
-    "domain": "manhastro.net",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhastro~zeist"
-  },
-  {
-    "name": "MANHASTRO",
-    "title": "Manhastro",
-    "lang": "pt",
-    "domain": "manhastro.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhastro~generic"
-  },
-  {
-    "name": "LEGENDSCANLATIONS",
-    "title": "LegendScanlations",
-    "lang": "es",
-    "domain": "escaneodeleyendas.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:legendscanlations~mangareader"
-  },
-  {
-    "name": "LEGENDSCANLATIONS",
-    "title": "LegendScanlations",
-    "lang": "es",
-    "domain": "escaneodeleyendas.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:legendscanlations~zeist"
-  },
-  {
-    "name": "LEGENDSCANLATIONS",
-    "title": "LegendScanlations",
-    "lang": "es",
-    "domain": "escaneodeleyendas.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:legendscanlations~generic"
-  },
-  {
-    "name": "DRAGONTRANSLATIONORG",
-    "title": "DragonTranslation.org",
-    "lang": "es",
-    "domain": "dragontranslation.org",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:dragontranslationorg~mangareader"
-  },
-  {
-    "name": "DRAGONTRANSLATIONORG",
-    "title": "DragonTranslation.org",
-    "lang": "es",
-    "domain": "dragontranslation.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:dragontranslationorg~zeist"
-  },
-  {
-    "name": "DRAGONTRANSLATIONORG",
-    "title": "DragonTranslation.org",
-    "lang": "es",
-    "domain": "dragontranslation.org",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:dragontranslationorg~generic"
-  },
-  {
-    "name": "MANGA_CRAB",
-    "title": "MangaCrab",
-    "lang": "es",
-    "domain": "es.mangacrab.org",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "list_path": "series/",
-    "id": "zibra:manga_crab~madara"
-  },
-  {
-    "name": "MANGA_CRAB",
-    "title": "MangaCrab",
-    "lang": "es",
-    "domain": "es.mangacrab.org",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manga_crab~mangareader"
-  },
-  {
-    "name": "MANGA_CRAB",
-    "title": "MangaCrab",
-    "lang": "es",
-    "domain": "es.mangacrab.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manga_crab~zeist"
-  },
-  {
-    "name": "MANGA_CRAB",
-    "title": "MangaCrab",
-    "lang": "es",
-    "domain": "es.mangacrab.org",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manga_crab~generic"
-  },
-  {
-    "name": "LECTORMANGA",
-    "title": "LectorManga",
-    "lang": "es",
-    "domain": "lector-mangas.lat",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "list_path": "biblioteca/",
-    "id": "zibra:lectormanga~madara"
-  },
-  {
-    "name": "LECTORMANGA",
-    "title": "LectorManga",
-    "lang": "es",
-    "domain": "lector-mangas.lat",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:lectormanga~mangareader"
-  },
-  {
-    "name": "LECTORMANGA",
-    "title": "LectorManga",
-    "lang": "es",
-    "domain": "lector-mangas.lat",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:lectormanga~zeist"
-  },
-  {
-    "name": "LECTORMANGA",
-    "title": "LectorManga",
-    "lang": "es",
-    "domain": "lector-mangas.lat",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:lectormanga~generic"
-  },
-  {
-    "name": "TERRITORIOLEAL",
-    "title": "TerritorioLeal",
-    "lang": "es",
-    "domain": "territorioleal.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:territorioleal~mangareader"
-  },
-  {
-    "name": "TERRITORIOLEAL",
-    "title": "TerritorioLeal",
-    "lang": "es",
-    "domain": "territorioleal.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:territorioleal~zeist"
-  },
-  {
-    "name": "TERRITORIOLEAL",
-    "title": "TerritorioLeal",
-    "lang": "es",
-    "domain": "territorioleal.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:territorioleal~generic"
-  },
-  {
-    "name": "SAPPHIRESCAN",
-    "title": "SapphireScan",
-    "lang": "es",
-    "domain": "sapphirescan.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sapphirescan~mangareader"
-  },
-  {
-    "name": "SAPPHIRESCAN",
-    "title": "SapphireScan",
-    "lang": "es",
-    "domain": "sapphirescan.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sapphirescan~zeist"
-  },
-  {
-    "name": "SAPPHIRESCAN",
-    "title": "SapphireScan",
-    "lang": "es",
-    "domain": "sapphirescan.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sapphirescan~generic"
-  },
-  {
-    "name": "EMPERORSCAN",
-    "title": "EmperorScan",
-    "lang": "es",
-    "domain": "emperorscan.mundoalterno.org",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:emperorscan~mangareader"
-  },
-  {
-    "name": "EMPERORSCAN",
-    "title": "EmperorScan",
-    "lang": "es",
-    "domain": "emperorscan.mundoalterno.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:emperorscan~zeist"
-  },
-  {
-    "name": "EMPERORSCAN",
-    "title": "EmperorScan",
-    "lang": "es",
-    "domain": "emperorscan.mundoalterno.org",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:emperorscan~generic"
-  },
-  {
-    "name": "ASTRALMANGA",
-    "title": "AstralManga",
-    "lang": "fr",
-    "domain": "astral-manga.fr",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:astralmanga~mangareader"
-  },
-  {
-    "name": "ASTRALMANGA",
-    "title": "AstralManga",
-    "lang": "fr",
-    "domain": "astral-manga.fr",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:astralmanga~zeist"
-  },
-  {
-    "name": "ASTRALMANGA",
-    "title": "AstralManga",
-    "lang": "fr",
-    "domain": "astral-manga.fr",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:astralmanga~generic"
-  },
-  {
-    "name": "VORTEXSCANS",
-    "title": "VortexScans",
-    "lang": "en",
-    "domain": "vortexscans.org",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:vortexscans~madara"
-  },
-  {
-    "name": "VORTEXSCANS",
-    "title": "VortexScans",
-    "lang": "en",
-    "domain": "vortexscans.org",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:vortexscans~mangareader"
-  },
-  {
-    "name": "VORTEXSCANS",
-    "title": "VortexScans",
-    "lang": "en",
-    "domain": "vortexscans.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:vortexscans~zeist"
-  },
-  {
-    "name": "MAGUSMANGA",
-    "title": "MagusToon",
-    "lang": "en",
-    "domain": "magustoon.org",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:magusmanga~madara"
-  },
-  {
-    "name": "MAGUSMANGA",
-    "title": "MagusToon",
-    "lang": "en",
-    "domain": "magustoon.org",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:magusmanga~mangareader"
-  },
-  {
-    "name": "MAGUSMANGA",
-    "title": "MagusToon",
-    "lang": "en",
-    "domain": "magustoon.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:magusmanga~zeist"
-  },
-  {
-    "name": "HIVECOMIC",
-    "title": "HiveComic",
-    "lang": "en",
-    "domain": "hivetoons.org",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:hivecomic~madara"
-  },
-  {
-    "name": "HIVECOMIC",
-    "title": "HiveComic",
-    "lang": "en",
-    "domain": "hivetoons.org",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:hivecomic~mangareader"
-  },
-  {
-    "name": "HIVECOMIC",
-    "title": "HiveComic",
-    "lang": "en",
-    "domain": "hivetoons.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:hivecomic~zeist"
-  },
-  {
-    "name": "ARCRELIGHT",
-    "title": "Arc-Relight",
-    "lang": "en",
-    "domain": "arc-relight.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:arcrelight~madara"
-  },
-  {
-    "name": "ARCRELIGHT",
-    "title": "Arc-Relight",
-    "lang": "en",
-    "domain": "arc-relight.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:arcrelight~mangareader"
-  },
-  {
-    "name": "ARCRELIGHT",
-    "title": "Arc-Relight",
-    "lang": "en",
-    "domain": "arc-relight.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:arcrelight~zeist"
-  },
-  {
-    "name": "ASSORTEDSCANS",
-    "title": "AssortedScans",
-    "lang": "en",
-    "domain": "assortedscans.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:assortedscans~madara"
-  },
-  {
-    "name": "ASSORTEDSCANS",
-    "title": "AssortedScans",
-    "lang": "en",
-    "domain": "assortedscans.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:assortedscans~mangareader"
-  },
-  {
-    "name": "ASSORTEDSCANS",
-    "title": "AssortedScans",
-    "lang": "en",
-    "domain": "assortedscans.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:assortedscans~zeist"
-  },
-  {
-    "name": "KEWNSCANS",
-    "title": "KewnScans",
-    "lang": "en",
-    "domain": "kewnscans.org",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:kewnscans~madara"
-  },
-  {
-    "name": "KEWNSCANS",
-    "title": "KewnScans",
-    "lang": "en",
-    "domain": "kewnscans.org",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:kewnscans~mangareader"
-  },
-  {
-    "name": "KEWNSCANS",
-    "title": "KewnScans",
-    "lang": "en",
-    "domain": "kewnscans.org",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:kewnscans~zeist"
-  },
-  {
-    "name": "SURYASCANS",
-    "title": "GenzToon",
+    "name": "GENZTOONS",
+    "title": "Genz Toons",
     "lang": "en",
     "domain": "genztoons.net",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:suryascans~madara"
+    "id": "zibra:genztoons_en~madara"
   },
   {
-    "name": "SURYASCANS",
-    "title": "GenzToon",
+    "name": "GENZTOONS",
+    "title": "Genz Toons",
     "lang": "en",
     "domain": "genztoons.net",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:suryascans~mangareader"
+    "id": "zibra:genztoons_en~mangareader"
   },
   {
-    "name": "SURYASCANS",
-    "title": "GenzToon",
+    "name": "GENZTOONS",
+    "title": "Genz Toons",
     "lang": "en",
     "domain": "genztoons.net",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:suryascans~zeist"
+    "id": "zibra:genztoons_en~zeist"
   },
   {
-    "name": "SURYASCANS",
-    "title": "GenzToon",
+    "name": "GRIMSCANS",
+    "title": "Grim Scans",
     "lang": "en",
-    "domain": "genztoons.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "list_path": "series/",
-    "id": "zibra:suryascans~generic"
-  },
-  {
-    "name": "WAMANGA",
-    "title": "WaManga",
-    "lang": "ru",
-    "domain": "wamanga.ru",
+    "domain": "grimscans.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:wamanga~madara"
+    "id": "zibra:grimscans_en~madara"
   },
   {
-    "name": "WAMANGA",
-    "title": "WaManga",
-    "lang": "ru",
-    "domain": "wamanga.ru",
+    "name": "GRIMSCANS",
+    "title": "Grim Scans",
+    "lang": "en",
+    "domain": "grimscans.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:wamanga~mangareader"
+    "id": "zibra:grimscans_en~mangareader"
   },
   {
-    "name": "WAMANGA",
-    "title": "WaManga",
-    "lang": "ru",
-    "domain": "wamanga.ru",
+    "name": "GRIMSCANS",
+    "title": "Grim Scans",
+    "lang": "en",
+    "domain": "grimscans.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:wamanga~zeist"
+    "id": "zibra:grimscans_en~zeist"
   },
   {
-    "name": "SEIMANGA",
-    "title": "SeiManga",
-    "lang": "ru",
-    "domain": "1.seimanga.me",
+    "name": "THEDRAWPLAY",
+    "title": "The Draw Play",
+    "lang": "en",
+    "domain": "thedrawplay.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:seimanga~madara"
+    "id": "zibra:thedrawplay_en~madara"
   },
   {
-    "name": "SEIMANGA",
-    "title": "SeiManga",
-    "lang": "ru",
-    "domain": "1.seimanga.me",
+    "name": "THEDRAWPLAY",
+    "title": "The Draw Play",
+    "lang": "en",
+    "domain": "thedrawplay.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:seimanga~mangareader"
+    "id": "zibra:thedrawplay_en~mangareader"
   },
   {
-    "name": "SEIMANGA",
-    "title": "SeiManga",
-    "lang": "ru",
-    "domain": "1.seimanga.me",
+    "name": "THEDRAWPLAY",
+    "title": "The Draw Play",
+    "lang": "en",
+    "domain": "thedrawplay.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:seimanga~zeist"
+    "id": "zibra:thedrawplay_en~zeist"
   },
   {
-    "name": "SELFMANGA",
-    "title": "SelfManga",
-    "lang": "ru",
-    "domain": "1.selfmanga.live",
+    "name": "NUVIATOON",
+    "title": "Nuvia Toon",
+    "lang": "en",
+    "domain": "nuviatoon.org",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:selfmanga~madara"
+    "id": "zibra:nuviatoon_en~madara"
   },
   {
-    "name": "SELFMANGA",
-    "title": "SelfManga",
-    "lang": "ru",
-    "domain": "1.selfmanga.live",
+    "name": "NUVIATOON",
+    "title": "Nuvia Toon",
+    "lang": "en",
+    "domain": "nuviatoon.org",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:selfmanga~mangareader"
+    "id": "zibra:nuviatoon_en~mangareader"
   },
   {
-    "name": "SELFMANGA",
-    "title": "SelfManga",
-    "lang": "ru",
-    "domain": "1.selfmanga.live",
+    "name": "NUVIATOON",
+    "title": "Nuvia Toon",
+    "lang": "en",
+    "domain": "nuviatoon.org",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:selfmanga~zeist"
+    "id": "zibra:nuviatoon_en~zeist"
   },
   {
-    "name": "SELFMANGA",
-    "title": "SelfManga",
-    "lang": "ru",
-    "domain": "1.selfmanga.live",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:selfmanga~generic"
-  },
-  {
-    "name": "MINTMANGA",
-    "title": "MintManga",
-    "lang": "ru",
-    "domain": "2.mintmanga.one",
+    "name": "NINKOCOMICS",
+    "title": "Ninko Comics",
+    "lang": "en",
+    "domain": "ninkocomics.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mintmanga~madara"
+    "id": "zibra:ninkocomics_en~madara"
   },
   {
-    "name": "MINTMANGA",
-    "title": "MintManga",
-    "lang": "ru",
-    "domain": "2.mintmanga.one",
+    "name": "NINKOCOMICS",
+    "title": "Ninko Comics",
+    "lang": "en",
+    "domain": "ninkocomics.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mintmanga~mangareader"
+    "id": "zibra:ninkocomics_en~mangareader"
   },
   {
-    "name": "MINTMANGA",
-    "title": "MintManga",
-    "lang": "ru",
-    "domain": "2.mintmanga.one",
+    "name": "NINKOCOMICS",
+    "title": "Ninko Comics",
+    "lang": "en",
+    "domain": "ninkocomics.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mintmanga~zeist"
+    "id": "zibra:ninkocomics_en~zeist"
   },
   {
-    "name": "USAGI",
-    "title": "Usagi",
-    "lang": "ru",
-    "domain": "web.usagi.one",
+    "name": "AETHONWEBCOMICS",
+    "title": "Aethon Webcomics",
+    "lang": "en",
+    "domain": "aethonwebcomics.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:usagi~madara"
+    "id": "zibra:aethonwebcomics_en~madara"
   },
   {
-    "name": "USAGI",
-    "title": "Usagi",
-    "lang": "ru",
-    "domain": "web.usagi.one",
+    "name": "AETHONWEBCOMICS",
+    "title": "Aethon Webcomics",
+    "lang": "en",
+    "domain": "aethonwebcomics.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:usagi~mangareader"
+    "id": "zibra:aethonwebcomics_en~mangareader"
   },
   {
-    "name": "USAGI",
-    "title": "Usagi",
-    "lang": "ru",
-    "domain": "web.usagi.one",
+    "name": "AETHONWEBCOMICS",
+    "title": "Aethon Webcomics",
+    "lang": "en",
+    "domain": "aethonwebcomics.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:usagi~zeist"
+    "id": "zibra:aethonwebcomics_en~zeist"
   },
   {
-    "name": "READMANGA_RU",
-    "title": "ReadManga",
-    "lang": "ru",
-    "domain": "a.zazaza.me",
+    "name": "READHORIMIYAONLINE",
+    "title": "Read Horimiya Online",
+    "lang": "en",
+    "domain": "read-horimiya.online",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:readmanga_ru~madara"
+    "id": "zibra:readhorimiyaonline_en~madara"
   },
   {
-    "name": "READMANGA_RU",
-    "title": "ReadManga",
-    "lang": "ru",
-    "domain": "a.zazaza.me",
+    "name": "READHORIMIYAONLINE",
+    "title": "Read Horimiya Online",
+    "lang": "en",
+    "domain": "read-horimiya.online",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:readmanga_ru~mangareader"
+    "id": "zibra:readhorimiyaonline_en~mangareader"
   },
   {
-    "name": "READMANGA_RU",
-    "title": "ReadManga",
-    "lang": "ru",
-    "domain": "a.zazaza.me",
+    "name": "READHORIMIYAONLINE",
+    "title": "Read Horimiya Online",
+    "lang": "en",
+    "domain": "read-horimiya.online",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:readmanga_ru~zeist"
+    "id": "zibra:readhorimiyaonline_en~zeist"
   },
   {
-    "name": "TRUYENQQ",
-    "title": "TruyenQQ",
-    "lang": "vi",
-    "domain": "truyenqqko.com",
+    "name": "COMICIMANGA",
+    "title": "Comici Manga",
+    "lang": "en",
+    "domain": "manga.comici.jp",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:truyenqq~madara"
+    "id": "zibra:comicimanga_en~madara"
   },
   {
-    "name": "TRUYENQQ",
-    "title": "TruyenQQ",
-    "lang": "vi",
-    "domain": "truyenqqko.com",
+    "name": "COMICIMANGA",
+    "title": "Comici Manga",
+    "lang": "en",
+    "domain": "manga.comici.jp",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:truyenqq~mangareader"
+    "id": "zibra:comicimanga_en~mangareader"
   },
   {
-    "name": "TRUYENQQ",
-    "title": "TruyenQQ",
-    "lang": "vi",
-    "domain": "truyenqqko.com",
+    "name": "COMICIMANGA",
+    "title": "Comici Manga",
+    "lang": "en",
+    "domain": "manga.comici.jp",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:truyenqq~zeist"
+    "id": "zibra:comicimanga_en~zeist"
   },
   {
-    "name": "TRUYENQQ",
-    "title": "TruyenQQ",
-    "lang": "vi",
-    "domain": "truyenqqko.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:truyenqq~generic"
-  },
-  {
-    "name": "GOCTRUYENTRANH",
-    "title": "G\u00f3c Truy\u1ec7n Tranh",
-    "lang": "vi",
-    "domain": "goctruyentranh.net",
+    "name": "VIZ",
+    "title": "VIZ",
+    "lang": "en",
+    "domain": "viz.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:goctruyentranh~madara"
+    "id": "zibra:viz_en~madara"
   },
   {
-    "name": "GOCTRUYENTRANH",
-    "title": "G\u00f3c Truy\u1ec7n Tranh",
-    "lang": "vi",
-    "domain": "goctruyentranh.net",
+    "name": "VIZ",
+    "title": "VIZ",
+    "lang": "en",
+    "domain": "viz.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:goctruyentranh~mangareader"
+    "id": "zibra:viz_en~mangareader"
   },
   {
-    "name": "GOCTRUYENTRANH",
-    "title": "G\u00f3c Truy\u1ec7n Tranh",
-    "lang": "vi",
-    "domain": "goctruyentranh.net",
+    "name": "VIZ",
+    "title": "VIZ",
+    "lang": "en",
+    "domain": "viz.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:goctruyentranh~zeist"
+    "id": "zibra:viz_en~zeist"
   },
   {
-    "name": "CUUTRUYEN",
-    "title": "C\u1ee9u Truy\u1ec7n",
-    "lang": "vi",
-    "domain": "cuutruyen.net",
+    "name": "MONOCHROMESCANS",
+    "title": "Monochrome Scans",
+    "lang": "en",
+    "domain": "manga.d34d.one",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:cuutruyen~madara"
+    "id": "zibra:monochromescans_en~madara"
   },
   {
-    "name": "CUUTRUYEN",
-    "title": "C\u1ee9u Truy\u1ec7n",
-    "lang": "vi",
-    "domain": "cuutruyen.net",
+    "name": "MONOCHROMESCANS",
+    "title": "Monochrome Scans",
+    "lang": "en",
+    "domain": "manga.d34d.one",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:cuutruyen~mangareader"
+    "id": "zibra:monochromescans_en~mangareader"
   },
   {
-    "name": "CUUTRUYEN",
-    "title": "C\u1ee9u Truy\u1ec7n",
-    "lang": "vi",
-    "domain": "cuutruyen.net",
+    "name": "MONOCHROMESCANS",
+    "title": "Monochrome Scans",
+    "lang": "en",
+    "domain": "manga.d34d.one",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:cuutruyen~zeist"
+    "id": "zibra:monochromescans_en~zeist"
   },
   {
-    "name": "KOMIKREALM",
-    "title": "KomikRealm",
-    "lang": "id",
-    "domain": "komikrealm.org",
+    "name": "BROCCOLISOUP",
+    "title": "Broccoli Soup",
+    "lang": "en",
+    "domain": "politeandgood.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komikrealm~madara"
+    "id": "zibra:broccolisoup_en~madara"
   },
   {
-    "name": "KOMIKREALM",
-    "title": "KomikRealm",
-    "lang": "id",
-    "domain": "komikrealm.org",
+    "name": "BROCCOLISOUP",
+    "title": "Broccoli Soup",
+    "lang": "en",
+    "domain": "politeandgood.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komikrealm~mangareader"
+    "id": "zibra:broccolisoup_en~mangareader"
   },
   {
-    "name": "KOMIKREALM",
-    "title": "KomikRealm",
-    "lang": "id",
-    "domain": "komikrealm.org",
-    "family": "generic",
+    "name": "BROCCOLISOUP",
+    "title": "Broccoli Soup",
+    "lang": "en",
+    "domain": "politeandgood.com",
+    "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komikrealm~generic"
+    "id": "zibra:broccolisoup_en~zeist"
   },
   {
-    "name": "MAGERIN",
-    "title": "Magerin",
-    "lang": "id",
-    "domain": "magerin.com",
+    "name": "KEENSPOT",
+    "title": "keenspot",
+    "lang": "en",
+    "domain": "twokinds.keenspot.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:magerin~madara"
+    "id": "zibra:keenspot_en~madara"
   },
   {
-    "name": "MAGERIN",
-    "title": "Magerin",
-    "lang": "id",
-    "domain": "magerin.com",
+    "name": "KEENSPOT",
+    "title": "keenspot",
+    "lang": "en",
+    "domain": "twokinds.keenspot.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:magerin~mangareader"
+    "id": "zibra:keenspot_en~mangareader"
   },
   {
-    "name": "MAGERIN",
-    "title": "Magerin",
-    "lang": "id",
-    "domain": "magerin.com",
-    "family": "generic",
+    "name": "KEENSPOT",
+    "title": "keenspot",
+    "lang": "en",
+    "domain": "twokinds.keenspot.com",
+    "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:magerin~generic"
+    "id": "zibra:keenspot_en~zeist"
   },
   {
-    "name": "GALAXSCANS",
-    "title": "GalaxScanlator",
-    "lang": "pt",
-    "domain": "galaxscanlator.blogspot.com",
+    "name": "ELGOONISHSHIVE",
+    "title": "El Goonish Shive",
+    "lang": "en",
+    "domain": "egscomics.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:galaxscans~madara"
+    "id": "zibra:elgoonishshive_en~madara"
   },
   {
-    "name": "GALAXSCANS",
-    "title": "GalaxScanlator",
-    "lang": "pt",
-    "domain": "galaxscanlator.blogspot.com",
+    "name": "ELGOONISHSHIVE",
+    "title": "El Goonish Shive",
+    "lang": "en",
+    "domain": "egscomics.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:galaxscans~mangareader"
+    "id": "zibra:elgoonishshive_en~mangareader"
   },
   {
-    "name": "GALAXSCANS",
-    "title": "GalaxScanlator",
-    "lang": "pt",
-    "domain": "galaxscanlator.blogspot.com",
-    "family": "generic",
+    "name": "ELGOONISHSHIVE",
+    "title": "El Goonish Shive",
+    "lang": "en",
+    "domain": "egscomics.com",
+    "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:galaxscans~generic"
+    "id": "zibra:elgoonishshive_en~zeist"
   },
   {
-    "name": "TEMAKIMANGAS",
-    "title": "TemakiMangas",
-    "lang": "pt",
-    "domain": "temakimangas.blogspot.com",
+    "name": "DCUNIVERSEINFINITE",
+    "title": "DC Universe Infinite",
+    "lang": "en",
+    "domain": "dcuniverseinfinite.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:temakimangas~madara"
+    "id": "zibra:dcuniverseinfinite_en~madara"
   },
   {
-    "name": "TEMAKIMANGAS",
-    "title": "TemakiMangas",
-    "lang": "pt",
-    "domain": "temakimangas.blogspot.com",
+    "name": "DCUNIVERSEINFINITE",
+    "title": "DC Universe Infinite",
+    "lang": "en",
+    "domain": "dcuniverseinfinite.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:temakimangas~mangareader"
+    "id": "zibra:dcuniverseinfinite_en~mangareader"
   },
   {
-    "name": "TEMAKIMANGAS",
-    "title": "TemakiMangas",
-    "lang": "pt",
-    "domain": "temakimangas.blogspot.com",
-    "family": "generic",
+    "name": "DCUNIVERSEINFINITE",
+    "title": "DC Universe Infinite",
+    "lang": "en",
+    "domain": "dcuniverseinfinite.com",
+    "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:temakimangas~generic"
+    "id": "zibra:dcuniverseinfinite_en~zeist"
   },
   {
-    "name": "GISTAMISHOUSEFANSUB",
-    "title": "GistamisHouseFansub",
+    "name": "READTHEEXILEDHEAVYKNIGHTMANGAONLINE",
+    "title": "Read The Exiled Heavy Knight Manga Online",
+    "lang": "en",
+    "domain": "w4.theexiledheavyknight.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readtheexiledheavyknightmangaonline_en~madara"
+  },
+  {
+    "name": "READTHEEXILEDHEAVYKNIGHTMANGAONLINE",
+    "title": "Read The Exiled Heavy Knight Manga Online",
+    "lang": "en",
+    "domain": "w4.theexiledheavyknight.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readtheexiledheavyknightmangaonline_en~mangareader"
+  },
+  {
+    "name": "READTHEEXILEDHEAVYKNIGHTMANGAONLINE",
+    "title": "Read The Exiled Heavy Knight Manga Online",
+    "lang": "en",
+    "domain": "w4.theexiledheavyknight.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readtheexiledheavyknightmangaonline_en~zeist"
+  },
+  {
+    "name": "CYANIDEHAPPINESS",
+    "title": "Cyanide & Happiness",
+    "lang": "en",
+    "domain": "explosm.net",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:cyanidehappiness_en~madara"
+  },
+  {
+    "name": "CYANIDEHAPPINESS",
+    "title": "Cyanide & Happiness",
+    "lang": "en",
+    "domain": "explosm.net",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:cyanidehappiness_en~mangareader"
+  },
+  {
+    "name": "CYANIDEHAPPINESS",
+    "title": "Cyanide & Happiness",
+    "lang": "en",
+    "domain": "explosm.net",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:cyanidehappiness_en~zeist"
+  },
+  {
+    "name": "MANGACLOUD",
+    "title": "MangaCloud",
+    "lang": "en",
+    "domain": "mangacloud.org",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangacloud_en~madara"
+  },
+  {
+    "name": "MANGACLOUD",
+    "title": "MangaCloud",
+    "lang": "en",
+    "domain": "mangacloud.org",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangacloud_en~mangareader"
+  },
+  {
+    "name": "MANGACLOUD",
+    "title": "MangaCloud",
+    "lang": "en",
+    "domain": "mangacloud.org",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangacloud_en~zeist"
+  },
+  {
+    "name": "GRRLPOWERCOMIC",
+    "title": "Grrl Power Comic",
+    "lang": "en",
+    "domain": "grrlpowercomic.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:grrlpowercomic_en~madara"
+  },
+  {
+    "name": "GRRLPOWERCOMIC",
+    "title": "Grrl Power Comic",
+    "lang": "en",
+    "domain": "grrlpowercomic.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:grrlpowercomic_en~mangareader"
+  },
+  {
+    "name": "GRRLPOWERCOMIC",
+    "title": "Grrl Power Comic",
+    "lang": "en",
+    "domain": "grrlpowercomic.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:grrlpowercomic_en~zeist"
+  },
+  {
+    "name": "READMAIDSAMAMANGAONLINE",
+    "title": "Read Maid Sama Manga Online",
+    "lang": "en",
+    "domain": "w14.maid-sama.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readmaidsamamangaonline_en~madara"
+  },
+  {
+    "name": "READMAIDSAMAMANGAONLINE",
+    "title": "Read Maid Sama Manga Online",
+    "lang": "en",
+    "domain": "w14.maid-sama.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readmaidsamamangaonline_en~mangareader"
+  },
+  {
+    "name": "READMAIDSAMAMANGAONLINE",
+    "title": "Read Maid Sama Manga Online",
+    "lang": "en",
+    "domain": "w14.maid-sama.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readmaidsamamangaonline_en~zeist"
+  },
+  {
+    "name": "ARKNIGHTSCOMICS",
+    "title": "Arknights Comics",
+    "lang": "en",
+    "domain": "arknights.global",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:arknightscomics_en~madara"
+  },
+  {
+    "name": "ARKNIGHTSCOMICS",
+    "title": "Arknights Comics",
+    "lang": "en",
+    "domain": "arknights.global",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:arknightscomics_en~mangareader"
+  },
+  {
+    "name": "ARKNIGHTSCOMICS",
+    "title": "Arknights Comics",
+    "lang": "en",
+    "domain": "arknights.global",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:arknightscomics_en~zeist"
+  },
+  {
+    "name": "EXISTENTIALCOMICS",
+    "title": "Existential Comics",
+    "lang": "en",
+    "domain": "existentialcomics.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:existentialcomics_en~madara"
+  },
+  {
+    "name": "EXISTENTIALCOMICS",
+    "title": "Existential Comics",
+    "lang": "en",
+    "domain": "existentialcomics.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:existentialcomics_en~mangareader"
+  },
+  {
+    "name": "EXISTENTIALCOMICS",
+    "title": "Existential Comics",
+    "lang": "en",
+    "domain": "existentialcomics.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:existentialcomics_en~zeist"
+  },
+  {
+    "name": "MANHUAUSUNORIGINAL",
+    "title": "ManhuaUS (Unoriginal)",
+    "lang": "en",
+    "domain": "manhuaus.club",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:manhuausunoriginal_en~mangareader"
+  },
+  {
+    "name": "MANHUAUSUNORIGINAL",
+    "title": "ManhuaUS (Unoriginal)",
+    "lang": "en",
+    "domain": "manhuaus.club",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:manhuausunoriginal_en~zeist"
+  },
+  {
+    "name": "SCHLOCKMERCENARY",
+    "title": "Schlock Mercenary",
+    "lang": "en",
+    "domain": "schlockmercenary.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:schlockmercenary_en~madara"
+  },
+  {
+    "name": "SCHLOCKMERCENARY",
+    "title": "Schlock Mercenary",
+    "lang": "en",
+    "domain": "schlockmercenary.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:schlockmercenary_en~mangareader"
+  },
+  {
+    "name": "SCHLOCKMERCENARY",
+    "title": "Schlock Mercenary",
+    "lang": "en",
+    "domain": "schlockmercenary.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:schlockmercenary_en~zeist"
+  },
+  {
+    "name": "MANGATREND",
+    "title": "Manga Trend",
+    "lang": "en",
+    "domain": "mangatrend.org",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangatrend_en~madara"
+  },
+  {
+    "name": "MANGATREND",
+    "title": "Manga Trend",
+    "lang": "en",
+    "domain": "mangatrend.org",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangatrend_en~zeist"
+  },
+  {
+    "name": "READCOMICSONLINELOL",
+    "title": "ReadComicsOnline.lol",
+    "lang": "en",
+    "domain": "readcomicsonline.lol",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readcomicsonlinelol_en~madara"
+  },
+  {
+    "name": "READCOMICSONLINELOL",
+    "title": "ReadComicsOnline.lol",
+    "lang": "en",
+    "domain": "readcomicsonline.lol",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readcomicsonlinelol_en~mangareader"
+  },
+  {
+    "name": "READCOMICSONLINELOL",
+    "title": "ReadComicsOnline.lol",
+    "lang": "en",
+    "domain": "readcomicsonline.lol",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readcomicsonlinelol_en~zeist"
+  },
+  {
+    "name": "MADOKAMI",
+    "title": "Madokami",
+    "lang": "en",
+    "domain": "manga.madokami.al",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:madokami_en~madara"
+  },
+  {
+    "name": "MADOKAMI",
+    "title": "Madokami",
+    "lang": "en",
+    "domain": "manga.madokami.al",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:madokami_en~mangareader"
+  },
+  {
+    "name": "MADOKAMI",
+    "title": "Madokami",
+    "lang": "en",
+    "domain": "manga.madokami.al",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:madokami_en~zeist"
+  },
+  {
+    "name": "AURORA",
+    "title": "aurora",
+    "lang": "en",
+    "domain": "comicaurora.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:aurora_en~madara"
+  },
+  {
+    "name": "AURORA",
+    "title": "aurora",
+    "lang": "en",
+    "domain": "comicaurora.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:aurora_en~mangareader"
+  },
+  {
+    "name": "AURORA",
+    "title": "aurora",
+    "lang": "en",
+    "domain": "comicaurora.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:aurora_en~zeist"
+  },
+  {
+    "name": "LOVESJANESCANS",
+    "title": "Lovesjane Scans",
+    "lang": "en",
+    "domain": "lovesjane.site",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lovesjanescans_en~mangareader"
+  },
+  {
+    "name": "LOVESJANESCANS",
+    "title": "Lovesjane Scans",
+    "lang": "en",
+    "domain": "lovesjane.site",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lovesjanescans_en~zeist"
+  },
+  {
+    "name": "SOLARANDSUNDRY",
+    "title": "Solar and Sundry",
+    "lang": "en",
+    "domain": "sas-api.fly.dev",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:solarandsundry_en~madara"
+  },
+  {
+    "name": "SOLARANDSUNDRY",
+    "title": "Solar and Sundry",
+    "lang": "en",
+    "domain": "sas-api.fly.dev",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:solarandsundry_en~mangareader"
+  },
+  {
+    "name": "SOLARANDSUNDRY",
+    "title": "Solar and Sundry",
+    "lang": "en",
+    "domain": "sas-api.fly.dev",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:solarandsundry_en~zeist"
+  },
+  {
+    "name": "HIVEWORKSCOMICS",
+    "title": "Hiveworks Comics",
+    "lang": "en",
+    "domain": "hiveworkscomics.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:hiveworkscomics_en~madara"
+  },
+  {
+    "name": "HIVEWORKSCOMICS",
+    "title": "Hiveworks Comics",
+    "lang": "en",
+    "domain": "hiveworkscomics.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:hiveworkscomics_en~mangareader"
+  },
+  {
+    "name": "HIVEWORKSCOMICS",
+    "title": "Hiveworks Comics",
+    "lang": "en",
+    "domain": "hiveworkscomics.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:hiveworkscomics_en~zeist"
+  },
+  {
+    "name": "BAKKIN",
+    "title": "Bakkin",
+    "lang": "en",
+    "domain": "bakkin.moe",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:bakkin_en~madara"
+  },
+  {
+    "name": "BAKKIN",
+    "title": "Bakkin",
+    "lang": "en",
+    "domain": "bakkin.moe",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:bakkin_en~mangareader"
+  },
+  {
+    "name": "BAKKIN",
+    "title": "Bakkin",
+    "lang": "en",
+    "domain": "bakkin.moe",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:bakkin_en~zeist"
+  },
+  {
+    "name": "LAGOONSCANS",
+    "title": "Lagoon Scans",
+    "lang": "en",
+    "domain": "lagoonscans.net",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lagoonscans_en~madara"
+  },
+  {
+    "name": "LAGOONSCANS",
+    "title": "Lagoon Scans",
+    "lang": "en",
+    "domain": "lagoonscans.net",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lagoonscans_en~zeist"
+  },
+  {
+    "name": "SWORDSCOMIC",
+    "title": "Swords Comic",
+    "lang": "en",
+    "domain": "swordscomic.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:swordscomic_en~madara"
+  },
+  {
+    "name": "SWORDSCOMIC",
+    "title": "Swords Comic",
+    "lang": "en",
+    "domain": "swordscomic.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:swordscomic_en~mangareader"
+  },
+  {
+    "name": "SWORDSCOMIC",
+    "title": "Swords Comic",
+    "lang": "en",
+    "domain": "swordscomic.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:swordscomic_en~zeist"
+  },
+  {
+    "name": "GODA",
+    "title": "Goda",
+    "lang": "en",
+    "domain": "manhuascans.org",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:goda_en~madara"
+  },
+  {
+    "name": "GODA",
+    "title": "Goda",
+    "lang": "en",
+    "domain": "manhuascans.org",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:goda_en~mangareader"
+  },
+  {
+    "name": "GODA",
+    "title": "Goda",
+    "lang": "en",
+    "domain": "manhuascans.org",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:goda_en~zeist"
+  },
+  {
+    "name": "MONOCHROMECUSTOM",
+    "title": "Monochrome Custom",
+    "lang": "en",
+    "domain": "monochromecms.netlify.app",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:monochromecustom_en~madara"
+  },
+  {
+    "name": "MONOCHROMECUSTOM",
+    "title": "Monochrome Custom",
+    "lang": "en",
+    "domain": "monochromecms.netlify.app",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:monochromecustom_en~mangareader"
+  },
+  {
+    "name": "MONOCHROMECUSTOM",
+    "title": "Monochrome Custom",
+    "lang": "en",
+    "domain": "monochromecms.netlify.app",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:monochromecustom_en~zeist"
+  },
+  {
+    "name": "WRITERSCANS",
+    "title": "Writer Scans",
+    "lang": "en",
+    "domain": "writerscans.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:writerscans_en~madara"
+  },
+  {
+    "name": "WRITERSCANS",
+    "title": "Writer Scans",
+    "lang": "en",
+    "domain": "writerscans.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:writerscans_en~mangareader"
+  },
+  {
+    "name": "WRITERSCANS",
+    "title": "Writer Scans",
+    "lang": "en",
+    "domain": "writerscans.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:writerscans_en~zeist"
+  },
+  {
+    "name": "MANGA5",
+    "title": "Manga-5",
+    "lang": "ja",
+    "domain": "manga-5.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:manga5_ja~madara"
+  },
+  {
+    "name": "MANGA5",
+    "title": "Manga-5",
+    "lang": "ja",
+    "domain": "manga-5.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:manga5_ja~mangareader"
+  },
+  {
+    "name": "MANGA5",
+    "title": "Manga-5",
+    "lang": "ja",
+    "domain": "manga-5.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:manga5_ja~zeist"
+  },
+  {
+    "name": "PASHUP",
+    "title": "Pash Up!",
+    "lang": "ja",
+    "domain": "pash-up.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:pashup_ja~madara"
+  },
+  {
+    "name": "PASHUP",
+    "title": "Pash Up!",
+    "lang": "ja",
+    "domain": "pash-up.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:pashup_ja~mangareader"
+  },
+  {
+    "name": "PASHUP",
+    "title": "Pash Up!",
+    "lang": "ja",
+    "domain": "pash-up.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:pashup_ja~zeist"
+  },
+  {
+    "name": "GANMA",
+    "title": "GANMA!",
+    "lang": "ja",
+    "domain": "ganma.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ganma_ja~madara"
+  },
+  {
+    "name": "GANMA",
+    "title": "GANMA!",
+    "lang": "ja",
+    "domain": "ganma.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ganma_ja~mangareader"
+  },
+  {
+    "name": "GANMA",
+    "title": "GANMA!",
+    "lang": "ja",
+    "domain": "ganma.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ganma_ja~zeist"
+  },
+  {
+    "name": "TWI4",
+    "title": "Twi4",
+    "lang": "ja",
+    "domain": "sai-zen-sen.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:twi4_ja~madara"
+  },
+  {
+    "name": "TWI4",
+    "title": "Twi4",
+    "lang": "ja",
+    "domain": "sai-zen-sen.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:twi4_ja~mangareader"
+  },
+  {
+    "name": "TWI4",
+    "title": "Twi4",
+    "lang": "ja",
+    "domain": "sai-zen-sen.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:twi4_ja~zeist"
+  },
+  {
+    "name": "MANGAUPJAPAN",
+    "title": "Manga UP! (Japan)",
+    "lang": "ja",
+    "domain": "manga-up.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaupjapan_ja~madara"
+  },
+  {
+    "name": "MANGAUPJAPAN",
+    "title": "Manga UP! (Japan)",
+    "lang": "ja",
+    "domain": "manga-up.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaupjapan_ja~mangareader"
+  },
+  {
+    "name": "MANGAUPJAPAN",
+    "title": "Manga UP! (Japan)",
+    "lang": "ja",
+    "domain": "manga-up.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaupjapan_ja~zeist"
+  },
+  {
+    "name": "PIECOMICS",
+    "title": "PIE COMICS",
+    "lang": "ja",
+    "domain": "comics.pie.co.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:piecomics_ja~madara"
+  },
+  {
+    "name": "PIECOMICS",
+    "title": "PIE COMICS",
+    "lang": "ja",
+    "domain": "comics.pie.co.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:piecomics_ja~mangareader"
+  },
+  {
+    "name": "PIECOMICS",
+    "title": "PIE COMICS",
+    "lang": "ja",
+    "domain": "comics.pie.co.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:piecomics_ja~zeist"
+  },
+  {
+    "name": "YOUNGJUMP",
+    "title": "Young Jump+",
+    "lang": "ja",
+    "domain": "ynjn.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:youngjump_ja~madara"
+  },
+  {
+    "name": "YOUNGJUMP",
+    "title": "Young Jump+",
+    "lang": "ja",
+    "domain": "ynjn.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:youngjump_ja~mangareader"
+  },
+  {
+    "name": "YOUNGJUMP",
+    "title": "Young Jump+",
+    "lang": "ja",
+    "domain": "ynjn.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:youngjump_ja~zeist"
+  },
+  {
+    "name": "JUMPROOKIE",
+    "title": "Jump Rookie!",
+    "lang": "ja",
+    "domain": "rookie.shonenjump.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:jumprookie_ja~madara"
+  },
+  {
+    "name": "JUMPROOKIE",
+    "title": "Jump Rookie!",
+    "lang": "ja",
+    "domain": "rookie.shonenjump.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:jumprookie_ja~mangareader"
+  },
+  {
+    "name": "JUMPROOKIE",
+    "title": "Jump Rookie!",
+    "lang": "ja",
+    "domain": "rookie.shonenjump.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:jumprookie_ja~zeist"
+  },
+  {
+    "name": "COMICBOOST",
+    "title": "Comic Boost",
+    "lang": "ja",
+    "domain": "comic-boost.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicboost_ja~madara"
+  },
+  {
+    "name": "COMICBOOST",
+    "title": "Comic Boost",
+    "lang": "ja",
+    "domain": "comic-boost.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicboost_ja~mangareader"
+  },
+  {
+    "name": "COMICBOOST",
+    "title": "Comic Boost",
+    "lang": "ja",
+    "domain": "comic-boost.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicboost_ja~zeist"
+  },
+  {
+    "name": "CIAOPLUS",
+    "title": "Ciao Plus",
+    "lang": "ja",
+    "domain": "ciao.shogakukan.co.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ciaoplus_ja~madara"
+  },
+  {
+    "name": "CIAOPLUS",
+    "title": "Ciao Plus",
+    "lang": "ja",
+    "domain": "ciao.shogakukan.co.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ciaoplus_ja~mangareader"
+  },
+  {
+    "name": "CIAOPLUS",
+    "title": "Ciao Plus",
+    "lang": "ja",
+    "domain": "ciao.shogakukan.co.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ciaoplus_ja~zeist"
+  },
+  {
+    "name": "SHONENJUMP",
+    "title": "Shonen Jump+",
+    "lang": "ja",
+    "domain": "shonenjumpplus.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:shonenjump_ja~madara"
+  },
+  {
+    "name": "SHONENJUMP",
+    "title": "Shonen Jump+",
+    "lang": "ja",
+    "domain": "shonenjumpplus.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:shonenjump_ja~mangareader"
+  },
+  {
+    "name": "SHONENJUMP",
+    "title": "Shonen Jump+",
+    "lang": "ja",
+    "domain": "shonenjumpplus.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:shonenjump_ja~zeist"
+  },
+  {
+    "name": "FIRECROSS",
+    "title": "FireCross",
+    "lang": "ja",
+    "domain": "firecross.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:firecross_ja~madara"
+  },
+  {
+    "name": "FIRECROSS",
+    "title": "FireCross",
+    "lang": "ja",
+    "domain": "firecross.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:firecross_ja~mangareader"
+  },
+  {
+    "name": "FIRECROSS",
+    "title": "FireCross",
+    "lang": "ja",
+    "domain": "firecross.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:firecross_ja~zeist"
+  },
+  {
+    "name": "CORONAEX",
+    "title": "Corona EX",
+    "lang": "ja",
+    "domain": "to-corona-ex.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:coronaex_ja~madara"
+  },
+  {
+    "name": "CORONAEX",
+    "title": "Corona EX",
+    "lang": "ja",
+    "domain": "to-corona-ex.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:coronaex_ja~mangareader"
+  },
+  {
+    "name": "CORONAEX",
+    "title": "Corona EX",
+    "lang": "ja",
+    "domain": "to-corona-ex.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:coronaex_ja~zeist"
+  },
+  {
+    "name": "COMICEARTHSTAR",
+    "title": "Comic Earth Star",
+    "lang": "ja",
+    "domain": "comic-earthstar.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicearthstar_ja~madara"
+  },
+  {
+    "name": "COMICEARTHSTAR",
+    "title": "Comic Earth Star",
+    "lang": "ja",
+    "domain": "comic-earthstar.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicearthstar_ja~mangareader"
+  },
+  {
+    "name": "COMICEARTHSTAR",
+    "title": "Comic Earth Star",
+    "lang": "ja",
+    "domain": "comic-earthstar.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicearthstar_ja~zeist"
+  },
+  {
+    "name": "NIKKANGECCHAN",
+    "title": "Nikkangecchan",
+    "lang": "ja",
+    "domain": "nikkangecchan.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nikkangecchan_ja~madara"
+  },
+  {
+    "name": "NIKKANGECCHAN",
+    "title": "Nikkangecchan",
+    "lang": "ja",
+    "domain": "nikkangecchan.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nikkangecchan_ja~mangareader"
+  },
+  {
+    "name": "NIKKANGECCHAN",
+    "title": "Nikkangecchan",
+    "lang": "ja",
+    "domain": "nikkangecchan.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nikkangecchan_ja~zeist"
+  },
+  {
+    "name": "MANGAMEETS",
+    "title": "MangaMeets",
+    "lang": "ja",
+    "domain": "manga-meets.jp",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangameets_ja~madara"
+  },
+  {
+    "name": "MANGAMEETS",
+    "title": "MangaMeets",
+    "lang": "ja",
+    "domain": "manga-meets.jp",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangameets_ja~mangareader"
+  },
+  {
+    "name": "MANGAMEETS",
+    "title": "MangaMeets",
+    "lang": "ja",
+    "domain": "manga-meets.jp",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangameets_ja~zeist"
+  },
+  {
+    "name": "INSANOSSCAN",
+    "title": "InsanosScan",
     "lang": "es",
-    "domain": "gistamishousefansub.blogspot.com",
+    "domain": "insanoslibrary.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:gistamishousefansub~madara"
+    "id": "zibra:insanosscan_es~madara"
   },
   {
-    "name": "GISTAMISHOUSEFANSUB",
-    "title": "GistamisHouseFansub",
+    "name": "INSANOSSCAN",
+    "title": "InsanosScan",
     "lang": "es",
-    "domain": "gistamishousefansub.blogspot.com",
+    "domain": "insanoslibrary.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:gistamishousefansub~mangareader"
+    "id": "zibra:insanosscan_es~mangareader"
   },
   {
-    "name": "GISTAMISHOUSEFANSUB",
-    "title": "GistamisHouseFansub",
+    "name": "INSANOSSCAN",
+    "title": "InsanosScan",
     "lang": "es",
-    "domain": "gistamishousefansub.blogspot.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:gistamishousefansub~generic"
-  },
-  {
-    "name": "KOMIIC",
-    "title": "Komiic",
-    "lang": "zh",
-    "domain": "komiic.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:komiic~madara"
-  },
-  {
-    "name": "KOMIIC",
-    "title": "Komiic",
-    "lang": "zh",
-    "domain": "komiic.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:komiic~mangareader"
-  },
-  {
-    "name": "KOMIIC",
-    "title": "Komiic",
-    "lang": "zh",
-    "domain": "komiic.com",
+    "domain": "insanoslibrary.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komiic~zeist"
+    "id": "zibra:insanosscan_es~zeist"
   },
   {
-    "name": "TRWEBTOON",
-    "title": "TrWebtoon",
-    "lang": "tr",
-    "domain": "trwebtoon.com",
+    "name": "FOKASCANS",
+    "title": "FokaScans",
+    "lang": "es",
+    "domain": "fokascans.pages.dev",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:trwebtoon~madara"
+    "id": "zibra:fokascans_es~madara"
   },
   {
-    "name": "TRWEBTOON",
-    "title": "TrWebtoon",
-    "lang": "tr",
-    "domain": "trwebtoon.com",
+    "name": "FOKASCANS",
+    "title": "FokaScans",
+    "lang": "es",
+    "domain": "fokascans.pages.dev",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:trwebtoon~mangareader"
+    "id": "zibra:fokascans_es~mangareader"
   },
   {
-    "name": "TRWEBTOON",
-    "title": "TrWebtoon",
-    "lang": "tr",
-    "domain": "trwebtoon.com",
+    "name": "FOKASCANS",
+    "title": "FokaScans",
+    "lang": "es",
+    "domain": "fokascans.pages.dev",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:trwebtoon~zeist"
+    "id": "zibra:fokascans_es~zeist"
   },
   {
-    "name": "TRWEBTOON",
-    "title": "TrWebtoon",
-    "lang": "tr",
-    "domain": "trwebtoon.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:trwebtoon~generic"
-  },
-  {
-    "name": "MANGAAY",
-    "title": "MangaAy",
-    "lang": "tr",
-    "domain": "manga-ay.com",
+    "name": "TVYMANGA",
+    "title": "Tv y Manga",
+    "lang": "es",
+    "domain": "tvymanga3.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaay~madara"
+    "id": "zibra:tvymanga_es~madara"
   },
   {
-    "name": "MANGAAY",
-    "title": "MangaAy",
-    "lang": "tr",
-    "domain": "manga-ay.com",
+    "name": "TVYMANGA",
+    "title": "Tv y Manga",
+    "lang": "es",
+    "domain": "tvymanga3.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaay~mangareader"
+    "id": "zibra:tvymanga_es~mangareader"
   },
   {
-    "name": "MANGAAY",
-    "title": "MangaAy",
-    "lang": "tr",
-    "domain": "manga-ay.com",
+    "name": "TVYMANGA",
+    "title": "Tv y Manga",
+    "lang": "es",
+    "domain": "tvymanga3.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaay~zeist"
+    "id": "zibra:tvymanga_es~zeist"
   },
   {
-    "name": "KOMIKID",
-    "title": "KomikId",
-    "lang": "id",
-    "domain": "komiku.to",
+    "name": "SINERGIASINCONTROL",
+    "title": "Sinergia sin control",
+    "lang": "es",
+    "domain": "sinergiasincontrol.blogspot.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komikid~madara"
+    "id": "zibra:sinergiasincontrol_es~madara"
   },
   {
-    "name": "KOMIKID",
-    "title": "KomikId",
-    "lang": "id",
-    "domain": "komiku.to",
+    "name": "SINERGIASINCONTROL",
+    "title": "Sinergia sin control",
+    "lang": "es",
+    "domain": "sinergiasincontrol.blogspot.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komikid~mangareader"
+    "id": "zibra:sinergiasincontrol_es~mangareader"
   },
   {
-    "name": "KOMIKID",
-    "title": "KomikId",
-    "lang": "id",
-    "domain": "komiku.to",
+    "name": "SINERGIASINCONTROL",
+    "title": "Sinergia sin control",
+    "lang": "es",
+    "domain": "sinergiasincontrol.blogspot.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komikid~zeist"
+    "id": "zibra:sinergiasincontrol_es~zeist"
   },
   {
-    "name": "KOMIKID",
-    "title": "KomikId",
-    "lang": "id",
-    "domain": "komiku.to",
-    "family": "generic",
+    "name": "RAVENMANGA",
+    "title": "RavenManga",
+    "lang": "es",
+    "domain": "raventard.xyz",
+    "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:komikid~generic"
+    "id": "zibra:ravenmanga_es~madara"
   },
   {
-    "name": "ANZMANGASHD",
-    "title": "AnzMangasHd",
+    "name": "RAVENMANGA",
+    "title": "RavenManga",
+    "lang": "es",
+    "domain": "raventard.xyz",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ravenmanga_es~mangareader"
+  },
+  {
+    "name": "RAVENMANGA",
+    "title": "RavenManga",
+    "lang": "es",
+    "domain": "raventard.xyz",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ravenmanga_es~zeist"
+  },
+  {
+    "name": "SHONENSEMANAL",
+    "title": "Shonen Semanal",
+    "lang": "es",
+    "domain": "mangas.shonensemanal.cc",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:shonensemanal_es~madara"
+  },
+  {
+    "name": "SHONENSEMANAL",
+    "title": "Shonen Semanal",
+    "lang": "es",
+    "domain": "mangas.shonensemanal.cc",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:shonensemanal_es~mangareader"
+  },
+  {
+    "name": "SHONENSEMANAL",
+    "title": "Shonen Semanal",
+    "lang": "es",
+    "domain": "mangas.shonensemanal.cc",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:shonensemanal_es~zeist"
+  },
+  {
+    "name": "NORANOFANSUB",
+    "title": "Nora no Fansub",
+    "lang": "es",
+    "domain": "noranofansub.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:noranofansub_es~madara"
+  },
+  {
+    "name": "NORANOFANSUB",
+    "title": "Nora no Fansub",
+    "lang": "es",
+    "domain": "noranofansub.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:noranofansub_es~mangareader"
+  },
+  {
+    "name": "NORANOFANSUB",
+    "title": "Nora no Fansub",
+    "lang": "es",
+    "domain": "noranofansub.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:noranofansub_es~zeist"
+  },
+  {
+    "name": "ICHIJOUTRANSLATIONS",
+    "title": "Ichijou Translations",
+    "lang": "es",
+    "domain": "ichijoutranslations.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ichijoutranslations_es~madara"
+  },
+  {
+    "name": "ICHIJOUTRANSLATIONS",
+    "title": "Ichijou Translations",
+    "lang": "es",
+    "domain": "ichijoutranslations.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ichijoutranslations_es~mangareader"
+  },
+  {
+    "name": "ICHIJOUTRANSLATIONS",
+    "title": "Ichijou Translations",
+    "lang": "es",
+    "domain": "ichijoutranslations.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ichijoutranslations_es~zeist"
+  },
+  {
+    "name": "ELVOSQUE",
+    "title": "El Vosque",
+    "lang": "es",
+    "domain": "elvosque.es",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:elvosque_es~madara"
+  },
+  {
+    "name": "ELVOSQUE",
+    "title": "El Vosque",
+    "lang": "es",
+    "domain": "elvosque.es",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:elvosque_es~mangareader"
+  },
+  {
+    "name": "ELVOSQUE",
+    "title": "El Vosque",
+    "lang": "es",
+    "domain": "elvosque.es",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:elvosque_es~zeist"
+  },
+  {
+    "name": "ANZMANGA",
+    "title": "AnzManga",
     "lang": "es",
     "domain": "anzmanga25.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:anzmangashd~madara"
+    "id": "zibra:anzmanga_es~madara"
   },
   {
-    "name": "ANZMANGASHD",
-    "title": "AnzMangasHd",
+    "name": "ANZMANGA",
+    "title": "AnzManga",
     "lang": "es",
     "domain": "anzmanga25.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:anzmangashd~mangareader"
+    "id": "zibra:anzmanga_es~mangareader"
   },
   {
-    "name": "ANZMANGASHD",
-    "title": "AnzMangasHd",
+    "name": "ANZMANGA",
+    "title": "AnzManga",
     "lang": "es",
     "domain": "anzmanga25.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:anzmangashd~zeist"
+    "id": "zibra:anzmanga_es~zeist"
   },
   {
-    "name": "ANZMANGASHD",
-    "title": "AnzMangasHd",
+    "name": "RANOA",
+    "title": "Ranoa",
     "lang": "es",
-    "domain": "anzmanga25.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:anzmangashd~generic"
-  },
-  {
-    "name": "RAW1001",
-    "title": "Raw1001",
-    "lang": "ja",
-    "domain": "raw1001.net",
+    "domain": "ranoa.lat",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:raw1001~madara"
+    "id": "zibra:ranoa_es~madara"
   },
   {
-    "name": "RAW1001",
-    "title": "Raw1001",
-    "lang": "ja",
-    "domain": "raw1001.net",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:raw1001~mangareader"
-  },
-  {
-    "name": "RAW1001",
-    "title": "Raw1001",
-    "lang": "ja",
-    "domain": "raw1001.net",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:raw1001~zeist"
-  },
-  {
-    "name": "MANGAKOMA01",
-    "title": "MangaKoma01",
-    "lang": "ja",
-    "domain": "mangakoma01.top",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangakoma01~madara"
-  },
-  {
-    "name": "MANGAKOMA01",
-    "title": "MangaKoma01",
-    "lang": "ja",
-    "domain": "mangakoma01.top",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangakoma01~mangareader"
-  },
-  {
-    "name": "MANGAKOMA01",
-    "title": "MangaKoma01",
-    "lang": "ja",
-    "domain": "mangakoma01.top",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangakoma01~zeist"
-  },
-  {
-    "name": "MANGAKOMA01",
-    "title": "MangaKoma01",
-    "lang": "ja",
-    "domain": "mangakoma01.top",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangakoma01~generic"
-  },
-  {
-    "name": "XOXOCOMICS",
-    "title": "XoxoComics",
-    "lang": "en",
-    "domain": "xoxocomic.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:xoxocomics~madara"
-  },
-  {
-    "name": "XOXOCOMICS",
-    "title": "XoxoComics",
-    "lang": "en",
-    "domain": "xoxocomic.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:xoxocomics~mangareader"
-  },
-  {
-    "name": "XOXOCOMICS",
-    "title": "XoxoComics",
-    "lang": "en",
-    "domain": "xoxocomic.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:xoxocomics~zeist"
-  },
-  {
-    "name": "XOXOCOMICS",
-    "title": "XoxoComics",
-    "lang": "en",
-    "domain": "xoxocomic.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:xoxocomics~generic"
-  },
-  {
-    "name": "DEATHTOLLSCANS",
-    "title": "DeathTollScans",
-    "lang": "en",
-    "domain": "reader.deathtollscans.net",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:deathtollscans~madara"
-  },
-  {
-    "name": "DEATHTOLLSCANS",
-    "title": "DeathTollScans",
-    "lang": "en",
-    "domain": "reader.deathtollscans.net",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:deathtollscans~mangareader"
-  },
-  {
-    "name": "DEATHTOLLSCANS",
-    "title": "DeathTollScans",
-    "lang": "en",
-    "domain": "reader.deathtollscans.net",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:deathtollscans~zeist"
-  },
-  {
-    "name": "DEATHTOLLSCANS",
-    "title": "DeathTollScans",
-    "lang": "en",
-    "domain": "reader.deathtollscans.net",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:deathtollscans~generic"
-  },
-  {
-    "name": "DYNASTYSCANS",
-    "title": "DynastyScans",
-    "lang": "en",
-    "domain": "dynasty-scans.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:dynastyscans~madara"
-  },
-  {
-    "name": "DYNASTYSCANS",
-    "title": "DynastyScans",
-    "lang": "en",
-    "domain": "dynasty-scans.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:dynastyscans~mangareader"
-  },
-  {
-    "name": "DYNASTYSCANS",
-    "title": "DynastyScans",
-    "lang": "en",
-    "domain": "dynasty-scans.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:dynastyscans~zeist"
-  },
-  {
-    "name": "MANGAKAWAII_EN",
-    "title": "MangaKawaii En",
-    "lang": "en",
-    "domain": "mangakawaii.io",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangakawaii_en~madara"
-  },
-  {
-    "name": "MANGAKAWAII_EN",
-    "title": "MangaKawaii En",
-    "lang": "en",
-    "domain": "mangakawaii.io",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangakawaii_en~mangareader"
-  },
-  {
-    "name": "MANGAKAWAII_EN",
-    "title": "MangaKawaii En",
-    "lang": "en",
-    "domain": "mangakawaii.io",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangakawaii_en~zeist"
-  },
-  {
-    "name": "MANGATOWN",
-    "title": "MangaTown",
-    "lang": "en",
-    "domain": "mangatown.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangatown~madara"
-  },
-  {
-    "name": "MANGATOWN",
-    "title": "MangaTown",
-    "lang": "en",
-    "domain": "mangatown.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangatown~mangareader"
-  },
-  {
-    "name": "MANGATOWN",
-    "title": "MangaTown",
-    "lang": "en",
-    "domain": "mangatown.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangatown~zeist"
-  },
-  {
-    "name": "MANHWA210",
-    "title": "Manhwa210",
-    "lang": "",
-    "domain": "manhwa210.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhwa210~madara"
-  },
-  {
-    "name": "MANHWA210",
-    "title": "Manhwa210",
-    "lang": "",
-    "domain": "manhwa210.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhwa210~mangareader"
-  },
-  {
-    "name": "MANHWA210",
-    "title": "Manhwa210",
-    "lang": "",
-    "domain": "manhwa210.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:manhwa210~zeist"
-  },
-  {
-    "name": "BATOTO",
-    "title": "Bato.To",
-    "lang": "",
-    "domain": "bato.to",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:batoto~madara"
-  },
-  {
-    "name": "BATOTO",
-    "title": "Bato.To",
-    "lang": "",
-    "domain": "bato.to",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:batoto~mangareader"
-  },
-  {
-    "name": "BATOTO",
-    "title": "Bato.To",
-    "lang": "",
-    "domain": "bato.to",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:batoto~zeist"
-  },
-  {
-    "name": "BATOTO",
-    "title": "Bato.To",
-    "lang": "",
-    "domain": "bato.to",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:batoto~generic"
-  },
-  {
-    "name": "MANGAPLUSPARSER_EN",
-    "title": "MANGA Plus English",
-    "lang": "en",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_en~madara"
-  },
-  {
-    "name": "MANGAPLUSPARSER_EN",
-    "title": "MANGA Plus English",
-    "lang": "en",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_en~mangareader"
-  },
-  {
-    "name": "MANGAPLUSPARSER_EN",
-    "title": "MANGA Plus English",
-    "lang": "en",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_en~zeist"
-  },
-  {
-    "name": "MANGAPLUSPARSER_ES",
-    "title": "MANGA Plus Spanish",
+    "name": "RANOA",
+    "title": "Ranoa",
     "lang": "es",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "madara",
+    "domain": "ranoa.lat",
+    "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_es~madara"
+    "id": "zibra:ranoa_es~mangareader"
   },
   {
-    "name": "MANGAPLUSPARSER_ES",
-    "title": "MANGA Plus Spanish",
+    "name": "RANOA",
+    "title": "Ranoa",
     "lang": "es",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "mangareader",
+    "domain": "ranoa.lat",
+    "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_es~mangareader"
+    "id": "zibra:ranoa_es~zeist"
   },
   {
-    "name": "MANGAPLUSPARSER_ES",
-    "title": "MANGA Plus Spanish",
+    "name": "LEERCAPITULO",
+    "title": "LeerCapitulo",
     "lang": "es",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_es~zeist"
-  },
-  {
-    "name": "MANGAPLUSPARSER_FR",
-    "title": "MANGA Plus French",
-    "lang": "fr",
-    "domain": "mangaplus.shueisha.co.jp",
+    "domain": "leercapitulo.co",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_fr~madara"
+    "id": "zibra:leercapitulo_es~madara"
   },
   {
-    "name": "MANGAPLUSPARSER_FR",
-    "title": "MANGA Plus French",
-    "lang": "fr",
-    "domain": "mangaplus.shueisha.co.jp",
+    "name": "LEERCAPITULO",
+    "title": "LeerCapitulo",
+    "lang": "es",
+    "domain": "leercapitulo.co",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_fr~mangareader"
+    "id": "zibra:leercapitulo_es~mangareader"
   },
   {
-    "name": "MANGAPLUSPARSER_FR",
-    "title": "MANGA Plus French",
-    "lang": "fr",
-    "domain": "mangaplus.shueisha.co.jp",
+    "name": "LEERCAPITULO",
+    "title": "LeerCapitulo",
+    "lang": "es",
+    "domain": "leercapitulo.co",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_fr~zeist"
+    "id": "zibra:leercapitulo_es~zeist"
   },
   {
-    "name": "MANGAPLUSPARSER_ID",
-    "title": "MANGA Plus Indonesian",
-    "lang": "id",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_id~madara"
-  },
-  {
-    "name": "MANGAPLUSPARSER_ID",
-    "title": "MANGA Plus Indonesian",
-    "lang": "id",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_id~mangareader"
-  },
-  {
-    "name": "MANGAPLUSPARSER_ID",
-    "title": "MANGA Plus Indonesian",
-    "lang": "id",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_id~zeist"
-  },
-  {
-    "name": "MANGAPLUSPARSER_PTBR",
-    "title": "MANGA Plus Portuguese (Brazil)",
-    "lang": "pt",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_ptbr~madara"
-  },
-  {
-    "name": "MANGAPLUSPARSER_PTBR",
-    "title": "MANGA Plus Portuguese (Brazil)",
-    "lang": "pt",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_ptbr~mangareader"
-  },
-  {
-    "name": "MANGAPLUSPARSER_PTBR",
-    "title": "MANGA Plus Portuguese (Brazil)",
-    "lang": "pt",
-    "domain": "mangaplus.shueisha.co.jp",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangaplusparser_ptbr~zeist"
-  },
-  {
-    "name": "MANGAPLUSPARSER_RU",
-    "title": "MANGA Plus Russian",
+    "name": "UNICOMICS",
+    "title": "UniComics",
     "lang": "ru",
-    "domain": "mangaplus.shueisha.co.jp",
+    "domain": "unicomics.ru",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_ru~madara"
+    "id": "zibra:unicomics_ru~madara"
   },
   {
-    "name": "MANGAPLUSPARSER_RU",
-    "title": "MANGA Plus Russian",
+    "name": "UNICOMICS",
+    "title": "UniComics",
     "lang": "ru",
-    "domain": "mangaplus.shueisha.co.jp",
+    "domain": "unicomics.ru",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_ru~mangareader"
+    "id": "zibra:unicomics_ru~mangareader"
   },
   {
-    "name": "MANGAPLUSPARSER_RU",
-    "title": "MANGA Plus Russian",
+    "name": "UNICOMICS",
+    "title": "UniComics",
     "lang": "ru",
-    "domain": "mangaplus.shueisha.co.jp",
+    "domain": "unicomics.ru",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_ru~zeist"
+    "id": "zibra:unicomics_ru~zeist"
   },
   {
-    "name": "MANGAPLUSPARSER_TH",
-    "title": "MANGA Plus Thai",
-    "lang": "th",
-    "domain": "mangaplus.shueisha.co.jp",
+    "name": "MANGALOVE",
+    "title": "MangaLove",
+    "lang": "ru",
+    "domain": "mangalove.ru",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_th~madara"
+    "id": "zibra:mangalove_ru~madara"
   },
   {
-    "name": "MANGAPLUSPARSER_TH",
-    "title": "MANGA Plus Thai",
-    "lang": "th",
-    "domain": "mangaplus.shueisha.co.jp",
+    "name": "MANGALOVE",
+    "title": "MangaLove",
+    "lang": "ru",
+    "domain": "mangalove.ru",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_th~mangareader"
+    "id": "zibra:mangalove_ru~mangareader"
   },
   {
-    "name": "MANGAPLUSPARSER_TH",
-    "title": "MANGA Plus Thai",
-    "lang": "th",
-    "domain": "mangaplus.shueisha.co.jp",
+    "name": "MANGALOVE",
+    "title": "MangaLove",
+    "lang": "ru",
+    "domain": "mangalove.ru",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_th~zeist"
+    "id": "zibra:mangalove_ru~zeist"
   },
   {
-    "name": "MANGAPLUSPARSER_VI",
-    "title": "MANGA Plus Vietnamese",
+    "name": "YAGAMIPROJECT",
+    "title": "YagamiProject",
+    "lang": "ru",
+    "domain": "read.yagami.me",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yagamiproject_ru~madara"
+  },
+  {
+    "name": "YAGAMIPROJECT",
+    "title": "YagamiProject",
+    "lang": "ru",
+    "domain": "read.yagami.me",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yagamiproject_ru~mangareader"
+  },
+  {
+    "name": "YAGAMIPROJECT",
+    "title": "YagamiProject",
+    "lang": "ru",
+    "domain": "read.yagami.me",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yagamiproject_ru~zeist"
+  },
+  {
+    "name": "VITRUYEN",
+    "title": "ViTruyen",
     "lang": "vi",
-    "domain": "mangaplus.shueisha.co.jp",
+    "domain": "vitruyen1.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_vi~madara"
+    "id": "zibra:vitruyen_vi~madara"
   },
   {
-    "name": "MANGAPLUSPARSER_VI",
-    "title": "MANGA Plus Vietnamese",
+    "name": "VITRUYEN",
+    "title": "ViTruyen",
     "lang": "vi",
-    "domain": "mangaplus.shueisha.co.jp",
+    "domain": "vitruyen1.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_vi~mangareader"
+    "id": "zibra:vitruyen_vi~mangareader"
   },
   {
-    "name": "MANGAPLUSPARSER_VI",
-    "title": "MANGA Plus Vietnamese",
+    "name": "VITRUYEN",
+    "title": "ViTruyen",
     "lang": "vi",
-    "domain": "mangaplus.shueisha.co.jp",
+    "domain": "vitruyen1.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_vi~zeist"
+    "id": "zibra:vitruyen_vi~zeist"
   },
   {
-    "name": "MANGAPLUSPARSER_DE",
-    "title": "MANGA Plus German",
-    "lang": "de",
-    "domain": "mangaplus.shueisha.co.jp",
+    "name": "KIRAKIRA",
+    "title": "KiraKira",
+    "lang": "vi",
+    "domain": "truyenkira.net",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_de~madara"
+    "id": "zibra:kirakira_vi~madara"
   },
   {
-    "name": "MANGAPLUSPARSER_DE",
-    "title": "MANGA Plus German",
-    "lang": "de",
-    "domain": "mangaplus.shueisha.co.jp",
+    "name": "KIRAKIRA",
+    "title": "KiraKira",
+    "lang": "vi",
+    "domain": "truyenkira.net",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_de~mangareader"
+    "id": "zibra:kirakira_vi~mangareader"
   },
   {
-    "name": "MANGAPLUSPARSER_DE",
-    "title": "MANGA Plus German",
-    "lang": "de",
-    "domain": "mangaplus.shueisha.co.jp",
+    "name": "KIRAKIRA",
+    "title": "KiraKira",
+    "lang": "vi",
+    "domain": "truyenkira.net",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangaplusparser_de~zeist"
+    "id": "zibra:kirakira_vi~zeist"
   },
   {
-    "name": "HOLOEARTH",
-    "title": "HoloEarth",
-    "lang": "",
-    "domain": "holoearth.com",
+    "name": "SANGCHANHTEAM",
+    "title": "SangChanhTeam",
+    "lang": "vi",
+    "domain": "sangchanhteam.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:holoearth~madara"
+    "list_path": "truyen",
+    "id": "zibra:sangchanhteam_vi~madara"
   },
   {
-    "name": "HOLOEARTH",
-    "title": "HoloEarth",
-    "lang": "",
-    "domain": "holoearth.com",
+    "name": "SANGCHANHTEAM",
+    "title": "SangChanhTeam",
+    "lang": "vi",
+    "domain": "sangchanhteam.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:holoearth~mangareader"
+    "list_path": "truyen",
+    "id": "zibra:sangchanhteam_vi~mangareader"
   },
   {
-    "name": "HOLOEARTH",
-    "title": "HoloEarth",
-    "lang": "",
-    "domain": "holoearth.com",
+    "name": "SANGCHANHTEAM",
+    "title": "SangChanhTeam",
+    "lang": "vi",
+    "domain": "sangchanhteam.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:holoearth~zeist"
+    "list_path": "truyen",
+    "id": "zibra:sangchanhteam_vi~zeist"
   },
   {
-    "name": "MANGAFIRE_EN",
-    "title": "MangaFire English",
-    "lang": "en",
-    "domain": "mangafire.to",
+    "name": "MANHUAVN",
+    "title": "ManhuaVN",
+    "lang": "vi",
+    "domain": "manhuavn2.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_en~madara"
+    "id": "zibra:manhuavn_vi~madara"
   },
   {
-    "name": "MANGAFIRE_EN",
-    "title": "MangaFire English",
-    "lang": "en",
-    "domain": "mangafire.to",
+    "name": "MANHUAVN",
+    "title": "ManhuaVN",
+    "lang": "vi",
+    "domain": "manhuavn2.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_en~mangareader"
+    "id": "zibra:manhuavn_vi~mangareader"
   },
   {
-    "name": "MANGAFIRE_EN",
-    "title": "MangaFire English",
-    "lang": "en",
-    "domain": "mangafire.to",
+    "name": "MANHUAVN",
+    "title": "ManhuaVN",
+    "lang": "vi",
+    "domain": "manhuavn2.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_en~zeist"
+    "id": "zibra:manhuavn_vi~zeist"
   },
   {
-    "name": "MANGAFIRE_ES",
-    "title": "MangaFire Spanish",
-    "lang": "es",
-    "domain": "mangafire.to",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangafire_es~madara"
-  },
-  {
-    "name": "MANGAFIRE_ES",
-    "title": "MangaFire Spanish",
-    "lang": "es",
-    "domain": "mangafire.to",
+    "name": "MANGARAMA",
+    "title": "Mangarama",
+    "lang": "uk",
+    "domain": "mangarama.com.ua",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_es~mangareader"
+    "id": "zibra:mangarama_uk~mangareader"
   },
   {
-    "name": "MANGAFIRE_ES",
-    "title": "MangaFire Spanish",
-    "lang": "es",
-    "domain": "mangafire.to",
+    "name": "MANGARAMA",
+    "title": "Mangarama",
+    "lang": "uk",
+    "domain": "mangarama.com.ua",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_es~zeist"
+    "id": "zibra:mangarama_uk~zeist"
   },
   {
-    "name": "MANGAFIRE_ESLA",
-    "title": "MangaFire Spanish (Latim)",
-    "lang": "es",
-    "domain": "mangafire.to",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangafire_esla~madara"
-  },
-  {
-    "name": "MANGAFIRE_ESLA",
-    "title": "MangaFire Spanish (Latim)",
-    "lang": "es",
-    "domain": "mangafire.to",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangafire_esla~mangareader"
-  },
-  {
-    "name": "MANGAFIRE_ESLA",
-    "title": "MangaFire Spanish (Latim)",
-    "lang": "es",
-    "domain": "mangafire.to",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangafire_esla~zeist"
-  },
-  {
-    "name": "MANGAFIRE_FR",
-    "title": "MangaFire French",
+    "name": "ARALOSBD",
+    "title": "AralosBD",
     "lang": "fr",
-    "domain": "mangafire.to",
+    "domain": "aralosbd.fr",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_fr~madara"
+    "id": "zibra:aralosbd_fr~madara"
   },
   {
-    "name": "MANGAFIRE_FR",
-    "title": "MangaFire French",
+    "name": "ARALOSBD",
+    "title": "AralosBD",
     "lang": "fr",
-    "domain": "mangafire.to",
+    "domain": "aralosbd.fr",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_fr~mangareader"
+    "id": "zibra:aralosbd_fr~mangareader"
   },
   {
-    "name": "MANGAFIRE_FR",
-    "title": "MangaFire French",
+    "name": "ARALOSBD",
+    "title": "AralosBD",
     "lang": "fr",
-    "domain": "mangafire.to",
+    "domain": "aralosbd.fr",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_fr~zeist"
+    "id": "zibra:aralosbd_fr~zeist"
   },
   {
-    "name": "MANGAFIRE_JA",
-    "title": "MangaFire Japanese",
+    "name": "KOMIKO",
+    "title": "Komiko",
+    "lang": "fr",
+    "domain": "komiko.io",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:komiko_fr~madara"
+  },
+  {
+    "name": "KOMIKO",
+    "title": "Komiko",
+    "lang": "fr",
+    "domain": "komiko.io",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:komiko_fr~mangareader"
+  },
+  {
+    "name": "KOMIKO",
+    "title": "Komiko",
+    "lang": "fr",
+    "domain": "komiko.io",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:komiko_fr~zeist"
+  },
+  {
+    "name": "TOONAKI",
+    "title": "Toonaki",
+    "lang": "fr",
+    "domain": "toonaki.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:toonaki_fr~madara"
+  },
+  {
+    "name": "TOONAKI",
+    "title": "Toonaki",
+    "lang": "fr",
+    "domain": "toonaki.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:toonaki_fr~mangareader"
+  },
+  {
+    "name": "TOONAKI",
+    "title": "Toonaki",
+    "lang": "fr",
+    "domain": "toonaki.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:toonaki_fr~zeist"
+  },
+  {
+    "name": "LANORTRAD",
+    "title": "LanorTrad",
+    "lang": "fr",
+    "domain": "lanortrad.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lanortrad_fr~madara"
+  },
+  {
+    "name": "LANORTRAD",
+    "title": "LanorTrad",
+    "lang": "fr",
+    "domain": "lanortrad.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lanortrad_fr~mangareader"
+  },
+  {
+    "name": "LANORTRAD",
+    "title": "LanorTrad",
+    "lang": "fr",
+    "domain": "lanortrad.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lanortrad_fr~zeist"
+  },
+  {
+    "name": "PUNKRECORDS",
+    "title": "Punk Records",
+    "lang": "fr",
+    "domain": "punkrecordz.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:punkrecords_fr~madara"
+  },
+  {
+    "name": "PUNKRECORDS",
+    "title": "Punk Records",
+    "lang": "fr",
+    "domain": "punkrecordz.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:punkrecords_fr~mangareader"
+  },
+  {
+    "name": "PUNKRECORDS",
+    "title": "Punk Records",
+    "lang": "fr",
+    "domain": "punkrecordz.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:punkrecords_fr~zeist"
+  },
+  {
+    "name": "SOFTKOMIK",
+    "title": "Softkomik",
+    "lang": "id",
+    "domain": "softkomik.app",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:softkomik_id~madara"
+  },
+  {
+    "name": "SOFTKOMIK",
+    "title": "Softkomik",
+    "lang": "id",
+    "domain": "softkomik.app",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:softkomik_id~mangareader"
+  },
+  {
+    "name": "SOFTKOMIK",
+    "title": "Softkomik",
+    "lang": "id",
+    "domain": "softkomik.app",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:softkomik_id~zeist"
+  },
+  {
+    "name": "RIZTRANSLATION",
+    "title": "Riztranslation",
+    "lang": "id",
+    "domain": "riztranslation.pages.dev",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:riztranslation_id~madara"
+  },
+  {
+    "name": "RIZTRANSLATION",
+    "title": "Riztranslation",
+    "lang": "id",
+    "domain": "riztranslation.pages.dev",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:riztranslation_id~mangareader"
+  },
+  {
+    "name": "RIZTRANSLATION",
+    "title": "Riztranslation",
+    "lang": "id",
+    "domain": "riztranslation.pages.dev",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:riztranslation_id~zeist"
+  },
+  {
+    "name": "JUINJUTSUTEAMREADER",
+    "title": "Juin Jutsu Team Reader",
+    "lang": "it",
+    "domain": "juinjutsureader.ovh",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:juinjutsuteamreader_it~madara"
+  },
+  {
+    "name": "JUINJUTSUTEAMREADER",
+    "title": "Juin Jutsu Team Reader",
+    "lang": "it",
+    "domain": "juinjutsureader.ovh",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:juinjutsuteamreader_it~mangareader"
+  },
+  {
+    "name": "JUINJUTSUTEAMREADER",
+    "title": "Juin Jutsu Team Reader",
+    "lang": "it",
+    "domain": "juinjutsureader.ovh",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:juinjutsuteamreader_it~zeist"
+  },
+  {
+    "name": "SHINOBISCANS",
+    "title": "Shinobi Scans",
+    "lang": "it",
+    "domain": "shinobiscans.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:shinobiscans_it~mangareader"
+  },
+  {
+    "name": "SHINOBISCANS",
+    "title": "Shinobi Scans",
+    "lang": "it",
+    "domain": "shinobiscans.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:shinobiscans_it~zeist"
+  },
+  {
+    "name": "ZEURELSCAN",
+    "title": "ZeurelScan",
+    "lang": "it",
+    "domain": "zeurelscan.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:zeurelscan_it~madara"
+  },
+  {
+    "name": "ZEURELSCAN",
+    "title": "ZeurelScan",
+    "lang": "it",
+    "domain": "zeurelscan.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:zeurelscan_it~mangareader"
+  },
+  {
+    "name": "ZEURELSCAN",
+    "title": "ZeurelScan",
+    "lang": "it",
+    "domain": "zeurelscan.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:zeurelscan_it~zeist"
+  },
+  {
+    "name": "DONGMANGA",
+    "title": "Dong Manga",
+    "lang": "th",
+    "domain": "dongmanga.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dongmanga_th~madara"
+  },
+  {
+    "name": "DONGMANGA",
+    "title": "Dong Manga",
+    "lang": "th",
+    "domain": "dongmanga.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dongmanga_th~mangareader"
+  },
+  {
+    "name": "DONGMANGA",
+    "title": "Dong Manga",
+    "lang": "th",
+    "domain": "dongmanga.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dongmanga_th~zeist"
+  },
+  {
+    "name": "TOONTAKU",
+    "title": "Toontaku",
+    "lang": "tr",
+    "domain": "toontaku.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:toontaku_tr~madara"
+  },
+  {
+    "name": "TOONTAKU",
+    "title": "Toontaku",
+    "lang": "tr",
+    "domain": "toontaku.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:toontaku_tr~mangareader"
+  },
+  {
+    "name": "TOONTAKU",
+    "title": "Toontaku",
+    "lang": "tr",
+    "domain": "toontaku.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:toontaku_tr~zeist"
+  },
+  {
+    "name": "AESIRSCANS",
+    "title": "AesirScans",
+    "lang": "tr",
+    "domain": "aesirscans.site",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:aesirscans_tr~madara"
+  },
+  {
+    "name": "AESIRSCANS",
+    "title": "AesirScans",
+    "lang": "tr",
+    "domain": "aesirscans.site",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:aesirscans_tr~mangareader"
+  },
+  {
+    "name": "NABIMANGA",
+    "title": "NabiManga",
+    "lang": "tr",
+    "domain": "nabimanga.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nabimanga_tr~madara"
+  },
+  {
+    "name": "NABIMANGA",
+    "title": "NabiManga",
+    "lang": "tr",
+    "domain": "nabimanga.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nabimanga_tr~mangareader"
+  },
+  {
+    "name": "NABIMANGA",
+    "title": "NabiManga",
+    "lang": "tr",
+    "domain": "nabimanga.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nabimanga_tr~zeist"
+  },
+  {
+    "name": "DUCKSCANS",
+    "title": "Duck Scans",
+    "lang": "tr",
+    "domain": "duckscans.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:duckscans_tr~madara"
+  },
+  {
+    "name": "DUCKSCANS",
+    "title": "Duck Scans",
+    "lang": "tr",
+    "domain": "duckscans.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:duckscans_tr~mangareader"
+  },
+  {
+    "name": "DUCKSCANS",
+    "title": "Duck Scans",
+    "lang": "tr",
+    "domain": "duckscans.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:duckscans_tr~zeist"
+  },
+  {
+    "name": "KAZESCANS",
+    "title": "KazeScans",
+    "lang": "tr",
+    "domain": "kazescans.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kazescans_tr~madara"
+  },
+  {
+    "name": "KAZESCANS",
+    "title": "KazeScans",
+    "lang": "tr",
+    "domain": "kazescans.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kazescans_tr~mangareader"
+  },
+  {
+    "name": "MANGADIYAR",
+    "title": "Manga Diyar\u0131",
+    "lang": "tr",
+    "domain": "mangadiyari.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangadiyar_tr~madara"
+  },
+  {
+    "name": "MANGADIYAR",
+    "title": "Manga Diyar\u0131",
+    "lang": "tr",
+    "domain": "mangadiyari.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangadiyar_tr~mangareader"
+  },
+  {
+    "name": "MANGADIYAR",
+    "title": "Manga Diyar\u0131",
+    "lang": "tr",
+    "domain": "mangadiyari.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangadiyar_tr~zeist"
+  },
+  {
+    "name": "AFTERTOON",
+    "title": "AfterToon",
+    "lang": "tr",
+    "domain": "aftertoon.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:aftertoon_tr~madara"
+  },
+  {
+    "name": "AFTERTOON",
+    "title": "AfterToon",
+    "lang": "tr",
+    "domain": "aftertoon.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:aftertoon_tr~mangareader"
+  },
+  {
+    "name": "AFTERTOON",
+    "title": "AfterToon",
+    "lang": "tr",
+    "domain": "aftertoon.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:aftertoon_tr~zeist"
+  },
+  {
+    "name": "SLEPTMANGA",
+    "title": "Slept Manga",
+    "lang": "tr",
+    "domain": "sleptmanga.com.tr",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:sleptmanga_tr~madara"
+  },
+  {
+    "name": "SLEPTMANGA",
+    "title": "Slept Manga",
+    "lang": "tr",
+    "domain": "sleptmanga.com.tr",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:sleptmanga_tr~mangareader"
+  },
+  {
+    "name": "SLEPTMANGA",
+    "title": "Slept Manga",
+    "lang": "tr",
+    "domain": "sleptmanga.com.tr",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:sleptmanga_tr~zeist"
+  },
+  {
+    "name": "MERLINSHOUJO",
+    "title": "Merlin Shoujo",
+    "lang": "tr",
+    "domain": "merlinshoujo.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:merlinshoujo_tr~madara"
+  },
+  {
+    "name": "MERLINSHOUJO",
+    "title": "Merlin Shoujo",
+    "lang": "tr",
+    "domain": "merlinshoujo.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:merlinshoujo_tr~mangareader"
+  },
+  {
+    "name": "MERLINSHOUJO",
+    "title": "Merlin Shoujo",
+    "lang": "tr",
+    "domain": "merlinshoujo.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:merlinshoujo_tr~zeist"
+  },
+  {
+    "name": "SAGRADOIMPU00E9RIODABRITANNIA",
+    "title": "Sagrado Imp\\u00e9rio da Britannia",
+    "lang": "pt",
+    "domain": "imperiodabritannia.net",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:sagradoimpu00e9riodabritannia_pt~madara"
+  },
+  {
+    "name": "SAGRADOIMPU00E9RIODABRITANNIA",
+    "title": "Sagrado Imp\\u00e9rio da Britannia",
+    "lang": "pt",
+    "domain": "imperiodabritannia.net",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:sagradoimpu00e9riodabritannia_pt~mangareader"
+  },
+  {
+    "name": "SAGRADOIMPU00E9RIODABRITANNIA",
+    "title": "Sagrado Imp\\u00e9rio da Britannia",
+    "lang": "pt",
+    "domain": "imperiodabritannia.net",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:sagradoimpu00e9riodabritannia_pt~zeist"
+  },
+  {
+    "name": "ARGOSSCAN",
+    "title": "Argos Scan",
+    "lang": "pt",
+    "domain": "argoscomics.online",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:argosscan_pt~madara"
+  },
+  {
+    "name": "ARGOSSCAN",
+    "title": "Argos Scan",
+    "lang": "pt",
+    "domain": "argoscomics.online",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:argosscan_pt~mangareader"
+  },
+  {
+    "name": "ARGOSSCAN",
+    "title": "Argos Scan",
+    "lang": "pt",
+    "domain": "argoscomics.online",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:argosscan_pt~zeist"
+  },
+  {
+    "name": "GIBIVERSO",
+    "title": "Gibiverso",
+    "lang": "pt",
+    "domain": "gibiverso.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:gibiverso_pt~madara"
+  },
+  {
+    "name": "GIBIVERSO",
+    "title": "Gibiverso",
+    "lang": "pt",
+    "domain": "gibiverso.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:gibiverso_pt~mangareader"
+  },
+  {
+    "name": "GIBIVERSO",
+    "title": "Gibiverso",
+    "lang": "pt",
+    "domain": "gibiverso.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:gibiverso_pt~zeist"
+  },
+  {
+    "name": "TRADUESDOLIPE",
+    "title": "Tradu\u00e7\u00f5es do Lipe",
+    "lang": "pt",
+    "domain": "traducoesdolipe.blogspot.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:traduesdolipe_pt~madara"
+  },
+  {
+    "name": "TRADUESDOLIPE",
+    "title": "Tradu\u00e7\u00f5es do Lipe",
+    "lang": "pt",
+    "domain": "traducoesdolipe.blogspot.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:traduesdolipe_pt~mangareader"
+  },
+  {
+    "name": "HQNOW",
+    "title": "HQ Now!",
+    "lang": "pt",
+    "domain": "hq-now.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:hqnow_pt~madara"
+  },
+  {
+    "name": "HQNOW",
+    "title": "HQ Now!",
+    "lang": "pt",
+    "domain": "hq-now.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:hqnow_pt~mangareader"
+  },
+  {
+    "name": "HQNOW",
+    "title": "HQ Now!",
+    "lang": "pt",
+    "domain": "hq-now.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:hqnow_pt~zeist"
+  },
+  {
+    "name": "DONGMANMANHUA",
+    "title": "Dongman Manhua",
+    "lang": "zh",
+    "domain": "dongmanmanhua.cn",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dongmanmanhua_zh~madara"
+  },
+  {
+    "name": "DONGMANMANHUA",
+    "title": "Dongman Manhua",
+    "lang": "zh",
+    "domain": "dongmanmanhua.cn",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dongmanmanhua_zh~mangareader"
+  },
+  {
+    "name": "DONGMANMANHUA",
+    "title": "Dongman Manhua",
+    "lang": "zh",
+    "domain": "dongmanmanhua.cn",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dongmanmanhua_zh~zeist"
+  },
+  {
+    "name": "COMICABC",
+    "title": "Comicabc",
+    "lang": "zh",
+    "domain": "8comic.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicabc_zh~madara"
+  },
+  {
+    "name": "COMICABC",
+    "title": "Comicabc",
+    "lang": "zh",
+    "domain": "8comic.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicabc_zh~mangareader"
+  },
+  {
+    "name": "COMICABC",
+    "title": "Comicabc",
+    "lang": "zh",
+    "domain": "8comic.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicabc_zh~zeist"
+  },
+  {
+    "name": "CREATIVECOMICCOLLECTION",
+    "title": "Creative Comic Collection",
+    "lang": "zh",
+    "domain": "creative-comic.tw",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:creativecomiccollection_zh~madara"
+  },
+  {
+    "name": "CREATIVECOMICCOLLECTION",
+    "title": "Creative Comic Collection",
+    "lang": "zh",
+    "domain": "creative-comic.tw",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:creativecomiccollection_zh~mangareader"
+  },
+  {
+    "name": "CREATIVECOMICCOLLECTION",
+    "title": "Creative Comic Collection",
+    "lang": "zh",
+    "domain": "creative-comic.tw",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:creativecomiccollection_zh~zeist"
+  },
+  {
+    "name": "KUAIKANMANHUA",
+    "title": "Kuaikanmanhua",
+    "lang": "zh",
+    "domain": "kuaikanmanhua.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kuaikanmanhua_zh~madara"
+  },
+  {
+    "name": "KUAIKANMANHUA",
+    "title": "Kuaikanmanhua",
+    "lang": "zh",
+    "domain": "kuaikanmanhua.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kuaikanmanhua_zh~mangareader"
+  },
+  {
+    "name": "KUAIKANMANHUA",
+    "title": "Kuaikanmanhua",
+    "lang": "zh",
+    "domain": "kuaikanmanhua.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kuaikanmanhua_zh~zeist"
+  },
+  {
+    "name": "MH1234",
+    "title": "MH1234",
+    "lang": "zh",
+    "domain": "m.wmh1234.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mh1234_zh~madara"
+  },
+  {
+    "name": "MH1234",
+    "title": "MH1234",
+    "lang": "zh",
+    "domain": "m.wmh1234.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mh1234_zh~mangareader"
+  },
+  {
+    "name": "MH1234",
+    "title": "MH1234",
+    "lang": "zh",
+    "domain": "m.wmh1234.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mh1234_zh~zeist"
+  },
+  {
+    "name": "TERRAHISTORICUS",
+    "title": "Terra Historicus",
+    "lang": "zh",
+    "domain": "comic.hypergryph.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:terrahistoricus_zh~madara"
+  },
+  {
+    "name": "TERRAHISTORICUS",
+    "title": "Terra Historicus",
+    "lang": "zh",
+    "domain": "comic.hypergryph.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:terrahistoricus_zh~mangareader"
+  },
+  {
+    "name": "TERRAHISTORICUS",
+    "title": "Terra Historicus",
+    "lang": "zh",
+    "domain": "comic.hypergryph.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:terrahistoricus_zh~zeist"
+  },
+  {
+    "name": "XKCD",
+    "title": "xkcd",
+    "lang": "en",
+    "domain": "xkcd.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:xkcd_en~madara"
+  },
+  {
+    "name": "XKCD",
+    "title": "xkcd",
+    "lang": "en",
+    "domain": "xkcd.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:xkcd_en~mangareader"
+  },
+  {
+    "name": "XKCD",
+    "title": "xkcd",
+    "lang": "en",
+    "domain": "xkcd.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:xkcd_en~zeist"
+  },
+  {
+    "name": "XKCD",
+    "title": "xkcd",
+    "lang": "fr",
+    "domain": "xkcd.lapin.org",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:xkcd_fr~madara"
+  },
+  {
+    "name": "XKCD",
+    "title": "xkcd",
+    "lang": "fr",
+    "domain": "xkcd.lapin.org",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:xkcd_fr~mangareader"
+  },
+  {
+    "name": "XKCD",
+    "title": "xkcd",
+    "lang": "fr",
+    "domain": "xkcd.lapin.org",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:xkcd_fr~zeist"
+  },
+  {
+    "name": "JAGODIBUJA",
+    "title": "Jago Dibuja",
+    "lang": "en",
+    "domain": "jagodibuja.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:jagodibuja_en~madara"
+  },
+  {
+    "name": "JAGODIBUJA",
+    "title": "Jago Dibuja",
+    "lang": "en",
+    "domain": "jagodibuja.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:jagodibuja_en~mangareader"
+  },
+  {
+    "name": "JAGODIBUJA",
+    "title": "Jago Dibuja",
+    "lang": "en",
+    "domain": "jagodibuja.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:jagodibuja_en~zeist"
+  },
+  {
+    "name": "MANGAUP",
+    "title": "Manga UP!",
+    "lang": "en",
+    "domain": "global.manga-up.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaup_en~madara"
+  },
+  {
+    "name": "MANGAUP",
+    "title": "Manga UP!",
+    "lang": "en",
+    "domain": "global.manga-up.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaup_en~mangareader"
+  },
+  {
+    "name": "MANGAUP",
+    "title": "Manga UP!",
+    "lang": "en",
+    "domain": "global.manga-up.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaup_en~zeist"
+  },
+  {
+    "name": "KARHSCANS",
+    "title": "Karh Scans",
+    "lang": "ar",
+    "domain": "karh.org",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:karhscans_ar~madara"
+  },
+  {
+    "name": "KARHSCANS",
+    "title": "Karh Scans",
+    "lang": "ar",
+    "domain": "karh.org",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:karhscans_ar~mangareader"
+  },
+  {
+    "name": "KARHSCANS",
+    "title": "Karh Scans",
+    "lang": "ar",
+    "domain": "karh.org",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:karhscans_ar~zeist"
+  },
+  {
+    "name": "D9COMICS",
+    "title": "D9 Comics",
+    "lang": "es",
+    "domain": "d9comics.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:d9comics_es~madara"
+  },
+  {
+    "name": "D9COMICS",
+    "title": "D9 Comics",
+    "lang": "es",
+    "domain": "d9comics.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:d9comics_es~mangareader"
+  },
+  {
+    "name": "D9COMICS",
+    "title": "D9 Comics",
+    "lang": "es",
+    "domain": "d9comics.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:d9comics_es~zeist"
+  },
+  {
+    "name": "ZEALPLANE",
+    "title": "ZealPlane",
+    "lang": "all",
+    "domain": "zealplane.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:zealplane_all~madara"
+  },
+  {
+    "name": "ZEALPLANE",
+    "title": "ZealPlane",
+    "lang": "all",
+    "domain": "zealplane.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:zealplane_all~mangareader"
+  },
+  {
+    "name": "ZEALPLANE",
+    "title": "ZealPlane",
+    "lang": "all",
+    "domain": "zealplane.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:zealplane_all~zeist"
+  },
+  {
+    "name": "CODA",
+    "title": "CODA",
     "lang": "ja",
-    "domain": "mangafire.to",
+    "domain": "coda-cj.jp",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_ja~madara"
+    "id": "zibra:coda_ja~madara"
   },
   {
-    "name": "MANGAFIRE_JA",
-    "title": "MangaFire Japanese",
+    "name": "CODA",
+    "title": "CODA",
     "lang": "ja",
-    "domain": "mangafire.to",
+    "domain": "coda-cj.jp",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_ja~mangareader"
+    "id": "zibra:coda_ja~mangareader"
   },
   {
-    "name": "MANGAFIRE_JA",
-    "title": "MangaFire Japanese",
+    "name": "CODA",
+    "title": "CODA",
     "lang": "ja",
-    "domain": "mangafire.to",
+    "domain": "coda-cj.jp",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_ja~zeist"
+    "id": "zibra:coda_ja~zeist"
   },
   {
-    "name": "MANGAFIRE_PT",
-    "title": "MangaFire Portuguese",
+    "name": "COMIKEY",
+    "title": "Comikey",
     "lang": "pt",
-    "domain": "mangafire.to",
+    "domain": "br.comikey.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_pt~madara"
+    "id": "zibra:comikey_pt~madara"
   },
   {
-    "name": "MANGAFIRE_PT",
-    "title": "MangaFire Portuguese",
+    "name": "COMIKEY",
+    "title": "Comikey",
     "lang": "pt",
-    "domain": "mangafire.to",
+    "domain": "br.comikey.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_pt~mangareader"
+    "id": "zibra:comikey_pt~mangareader"
   },
   {
-    "name": "MANGAFIRE_PT",
-    "title": "MangaFire Portuguese",
+    "name": "COMIKEY",
+    "title": "Comikey",
     "lang": "pt",
-    "domain": "mangafire.to",
+    "domain": "br.comikey.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_pt~zeist"
+    "id": "zibra:comikey_pt~zeist"
   },
   {
-    "name": "MANGAFIRE_PTBR",
-    "title": "MangaFire Portuguese (Brazil)",
-    "lang": "pt",
-    "domain": "mangafire.to",
+    "name": "MANGADRAFT",
+    "title": "Manga Draft",
+    "lang": "all",
+    "domain": "mangadraft.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_ptbr~madara"
+    "id": "zibra:mangadraft_all~madara"
   },
   {
-    "name": "MANGAFIRE_PTBR",
-    "title": "MangaFire Portuguese (Brazil)",
-    "lang": "pt",
-    "domain": "mangafire.to",
+    "name": "MANGADRAFT",
+    "title": "Manga Draft",
+    "lang": "all",
+    "domain": "mangadraft.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_ptbr~mangareader"
+    "id": "zibra:mangadraft_all~mangareader"
   },
   {
-    "name": "MANGAFIRE_PTBR",
-    "title": "MangaFire Portuguese (Brazil)",
-    "lang": "pt",
-    "domain": "mangafire.to",
+    "name": "MANGADRAFT",
+    "title": "Manga Draft",
+    "lang": "all",
+    "domain": "mangadraft.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangafire_ptbr~zeist"
+    "id": "zibra:mangadraft_all~zeist"
   },
   {
-    "name": "WEBTOONS_EN",
-    "title": "Webtoons English",
-    "lang": "en",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_en~madara"
-  },
-  {
-    "name": "WEBTOONS_EN",
-    "title": "Webtoons English",
-    "lang": "en",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_en~mangareader"
-  },
-  {
-    "name": "WEBTOONS_EN",
-    "title": "Webtoons English",
-    "lang": "en",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_en~zeist"
-  },
-  {
-    "name": "WEBTOONS_EN",
-    "title": "Webtoons English",
-    "lang": "en",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_en~generic"
-  },
-  {
-    "name": "WEBTOONS_ID",
-    "title": "Webtoons Indonesia",
-    "lang": "id",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_id~madara"
-  },
-  {
-    "name": "WEBTOONS_ID",
-    "title": "Webtoons Indonesia",
-    "lang": "id",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_id~mangareader"
-  },
-  {
-    "name": "WEBTOONS_ID",
-    "title": "Webtoons Indonesia",
-    "lang": "id",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_id~zeist"
-  },
-  {
-    "name": "WEBTOONS_ID",
-    "title": "Webtoons Indonesia",
-    "lang": "id",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_id~generic"
-  },
-  {
-    "name": "WEBTOONS_ES",
-    "title": "Webtoons Spanish",
-    "lang": "es",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_es~madara"
-  },
-  {
-    "name": "WEBTOONS_ES",
-    "title": "Webtoons Spanish",
-    "lang": "es",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_es~mangareader"
-  },
-  {
-    "name": "WEBTOONS_ES",
-    "title": "Webtoons Spanish",
-    "lang": "es",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_es~zeist"
-  },
-  {
-    "name": "WEBTOONS_ES",
-    "title": "Webtoons Spanish",
-    "lang": "es",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_es~generic"
-  },
-  {
-    "name": "WEBTOONS_FR",
-    "title": "Webtoons French",
-    "lang": "fr",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_fr~madara"
-  },
-  {
-    "name": "WEBTOONS_FR",
-    "title": "Webtoons French",
-    "lang": "fr",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_fr~mangareader"
-  },
-  {
-    "name": "WEBTOONS_FR",
-    "title": "Webtoons French",
-    "lang": "fr",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_fr~zeist"
-  },
-  {
-    "name": "WEBTOONS_FR",
-    "title": "Webtoons French",
-    "lang": "fr",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_fr~generic"
-  },
-  {
-    "name": "WEBTOONS_TH",
-    "title": "Webtoons Thai",
-    "lang": "th",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_th~madara"
-  },
-  {
-    "name": "WEBTOONS_TH",
-    "title": "Webtoons Thai",
-    "lang": "th",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_th~mangareader"
-  },
-  {
-    "name": "WEBTOONS_TH",
-    "title": "Webtoons Thai",
-    "lang": "th",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_th~zeist"
-  },
-  {
-    "name": "WEBTOONS_TH",
-    "title": "Webtoons Thai",
-    "lang": "th",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_th~generic"
-  },
-  {
-    "name": "WEBTOONS_ZH",
-    "title": "Webtoons Chinese",
-    "lang": "zh",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_zh~madara"
-  },
-  {
-    "name": "WEBTOONS_ZH",
-    "title": "Webtoons Chinese",
-    "lang": "zh",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_zh~mangareader"
-  },
-  {
-    "name": "WEBTOONS_ZH",
-    "title": "Webtoons Chinese",
-    "lang": "zh",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_zh~zeist"
-  },
-  {
-    "name": "WEBTOONS_ZH",
-    "title": "Webtoons Chinese",
-    "lang": "zh",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_zh~generic"
-  },
-  {
-    "name": "WEBTOONS_DE",
-    "title": "Webtoons German",
-    "lang": "de",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_de~madara"
-  },
-  {
-    "name": "WEBTOONS_DE",
-    "title": "Webtoons German",
-    "lang": "de",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_de~mangareader"
-  },
-  {
-    "name": "WEBTOONS_DE",
-    "title": "Webtoons German",
-    "lang": "de",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_de~zeist"
-  },
-  {
-    "name": "WEBTOONS_DE",
-    "title": "Webtoons German",
-    "lang": "de",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:webtoons_de~generic"
-  },
-  {
-    "name": "LINEWEBTOONS_EN",
-    "title": "LineWebtoons English",
-    "lang": "en",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_en~madara"
-  },
-  {
-    "name": "LINEWEBTOONS_EN",
-    "title": "LineWebtoons English",
-    "lang": "en",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_en~mangareader"
-  },
-  {
-    "name": "LINEWEBTOONS_EN",
-    "title": "LineWebtoons English",
-    "lang": "en",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_en~zeist"
-  },
-  {
-    "name": "LINEWEBTOONS_EN",
-    "title": "LineWebtoons English",
-    "lang": "en",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_en~generic"
-  },
-  {
-    "name": "LINEWEBTOONS_ZH",
-    "title": "LineWebtoons Chinese",
-    "lang": "zh",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_zh~madara"
-  },
-  {
-    "name": "LINEWEBTOONS_ZH",
-    "title": "LineWebtoons Chinese",
-    "lang": "zh",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_zh~mangareader"
-  },
-  {
-    "name": "LINEWEBTOONS_ZH",
-    "title": "LineWebtoons Chinese",
-    "lang": "zh",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_zh~zeist"
-  },
-  {
-    "name": "LINEWEBTOONS_ZH",
-    "title": "LineWebtoons Chinese",
-    "lang": "zh",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_zh~generic"
-  },
-  {
-    "name": "LINEWEBTOONS_TH",
-    "title": "LineWebtoons Thai",
-    "lang": "th",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_th~madara"
-  },
-  {
-    "name": "LINEWEBTOONS_TH",
-    "title": "LineWebtoons Thai",
-    "lang": "th",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_th~mangareader"
-  },
-  {
-    "name": "LINEWEBTOONS_TH",
-    "title": "LineWebtoons Thai",
-    "lang": "th",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_th~zeist"
-  },
-  {
-    "name": "LINEWEBTOONS_TH",
-    "title": "LineWebtoons Thai",
-    "lang": "th",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_th~generic"
-  },
-  {
-    "name": "LINEWEBTOONS_ID",
-    "title": "LineWebtoons Indonesian",
-    "lang": "id",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_id~madara"
-  },
-  {
-    "name": "LINEWEBTOONS_ID",
-    "title": "LineWebtoons Indonesian",
-    "lang": "id",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_id~mangareader"
-  },
-  {
-    "name": "LINEWEBTOONS_ID",
-    "title": "LineWebtoons Indonesian",
-    "lang": "id",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_id~zeist"
-  },
-  {
-    "name": "LINEWEBTOONS_ID",
-    "title": "LineWebtoons Indonesian",
-    "lang": "id",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_id~generic"
-  },
-  {
-    "name": "LINEWEBTOONS_ES",
-    "title": "LineWebtoons Spanish",
-    "lang": "es",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_es~madara"
-  },
-  {
-    "name": "LINEWEBTOONS_ES",
-    "title": "LineWebtoons Spanish",
-    "lang": "es",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_es~mangareader"
-  },
-  {
-    "name": "LINEWEBTOONS_ES",
-    "title": "LineWebtoons Spanish",
-    "lang": "es",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_es~zeist"
-  },
-  {
-    "name": "LINEWEBTOONS_ES",
-    "title": "LineWebtoons Spanish",
-    "lang": "es",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_es~generic"
-  },
-  {
-    "name": "LINEWEBTOONS_FR",
-    "title": "LineWebtoons French",
-    "lang": "fr",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_fr~madara"
-  },
-  {
-    "name": "LINEWEBTOONS_FR",
-    "title": "LineWebtoons French",
-    "lang": "fr",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_fr~mangareader"
-  },
-  {
-    "name": "LINEWEBTOONS_FR",
-    "title": "LineWebtoons French",
-    "lang": "fr",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_fr~zeist"
-  },
-  {
-    "name": "LINEWEBTOONS_FR",
-    "title": "LineWebtoons French",
-    "lang": "fr",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_fr~generic"
-  },
-  {
-    "name": "LINEWEBTOONS_DE",
-    "title": "LineWebtoons German",
-    "lang": "de",
-    "domain": "webtoons.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_de~madara"
-  },
-  {
-    "name": "LINEWEBTOONS_DE",
-    "title": "LineWebtoons German",
-    "lang": "de",
-    "domain": "webtoons.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_de~mangareader"
-  },
-  {
-    "name": "LINEWEBTOONS_DE",
-    "title": "LineWebtoons German",
-    "lang": "de",
-    "domain": "webtoons.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_de~zeist"
-  },
-  {
-    "name": "LINEWEBTOONS_DE",
-    "title": "LineWebtoons German",
-    "lang": "de",
-    "domain": "webtoons.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:linewebtoons_de~generic"
-  },
-  {
-    "name": "MISSKON",
-    "title": "MissKon",
-    "lang": "",
-    "domain": "misskon.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:misskon~madara"
-  },
-  {
-    "name": "MISSKON",
-    "title": "MissKon",
-    "lang": "",
-    "domain": "misskon.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:misskon~mangareader"
-  },
-  {
-    "name": "MISSKON",
-    "title": "MissKon",
-    "lang": "",
-    "domain": "misskon.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:misskon~zeist"
-  },
-  {
-    "name": "DANKE",
-    "title": "DankeFursLesen",
-    "lang": "en",
-    "domain": "danke.moe",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:danke~madara"
-  },
-  {
-    "name": "DANKE",
-    "title": "DankeFursLesen",
-    "lang": "en",
-    "domain": "danke.moe",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:danke~mangareader"
-  },
-  {
-    "name": "DANKE",
-    "title": "DankeFursLesen",
-    "lang": "en",
-    "domain": "danke.moe",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:danke~zeist"
-  },
-  {
-    "name": "SUSSYSCAN",
-    "title": "SussyScan",
-    "lang": "pt",
-    "domain": "sussytoons.wtf",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sussyscan~madara"
-  },
-  {
-    "name": "SUSSYSCAN",
-    "title": "SussyScan",
-    "lang": "pt",
-    "domain": "sussytoons.wtf",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sussyscan~mangareader"
-  },
-  {
-    "name": "SUSSYSCAN",
-    "title": "SussyScan",
-    "lang": "pt",
-    "domain": "sussytoons.wtf",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:sussyscan~zeist"
-  },
-  {
-    "name": "SCYLLACOMICS",
-    "title": "ScyllaComics",
-    "lang": "en",
-    "domain": "scyllacomics.xyz",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:scyllacomics~madara"
-  },
-  {
-    "name": "SCYLLACOMICS",
-    "title": "ScyllaComics",
-    "lang": "en",
-    "domain": "scyllacomics.xyz",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:scyllacomics~mangareader"
-  },
-  {
-    "name": "SCYLLACOMICS",
-    "title": "ScyllaComics",
-    "lang": "en",
-    "domain": "scyllacomics.xyz",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:scyllacomics~zeist"
-  },
-  {
-    "name": "MAID_ID",
-    "title": "MaidId",
-    "lang": "id",
-    "domain": "maid.my.id",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:maid_id~madara"
-  },
-  {
-    "name": "MAID_ID",
-    "title": "MaidId",
-    "lang": "id",
-    "domain": "maid.my.id",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:maid_id~mangareader"
-  },
-  {
-    "name": "MAID_ID",
-    "title": "MaidId",
-    "lang": "id",
-    "domain": "maid.my.id",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:maid_id~zeist"
-  },
-  {
-    "name": "FMTEAM",
-    "title": "FmTeam",
-    "lang": "fr",
-    "domain": "fmteam.fr",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:fmteam~madara"
-  },
-  {
-    "name": "FMTEAM",
-    "title": "FmTeam",
-    "lang": "fr",
-    "domain": "fmteam.fr",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:fmteam~mangareader"
-  },
-  {
-    "name": "FMTEAM",
-    "title": "FmTeam",
-    "lang": "fr",
-    "domain": "fmteam.fr",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:fmteam~zeist"
-  },
-  {
-    "name": "MANGAPUMA",
-    "title": "MangaPuma",
-    "lang": "en",
-    "domain": "mangapuma.com",
-    "family": "madara",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangapuma~madara"
-  },
-  {
-    "name": "MANGAPUMA",
-    "title": "MangaPuma",
-    "lang": "en",
-    "domain": "mangapuma.com",
-    "family": "mangareader",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangapuma~mangareader"
-  },
-  {
-    "name": "MANGAPUMA",
-    "title": "MangaPuma",
-    "lang": "en",
-    "domain": "mangapuma.com",
-    "family": "zeist",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:mangapuma~zeist"
-  },
-  {
-    "name": "KLZ9",
-    "title": "Klz9",
+    "name": "DIGIMONWEB",
+    "title": "Digimon Web",
     "lang": "ja",
-    "domain": "klz9.com",
+    "domain": "digimon.net",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:klz9~madara"
+    "id": "zibra:digimonweb_ja~madara"
   },
   {
-    "name": "KLZ9",
-    "title": "Klz9",
+    "name": "DIGIMONWEB",
+    "title": "Digimon Web",
     "lang": "ja",
-    "domain": "klz9.com",
+    "domain": "digimon.net",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:klz9~mangareader"
+    "id": "zibra:digimonweb_ja~mangareader"
   },
   {
-    "name": "KLZ9",
-    "title": "Klz9",
+    "name": "DIGIMONWEB",
+    "title": "Digimon Web",
     "lang": "ja",
-    "domain": "klz9.com",
+    "domain": "digimon.net",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:klz9~zeist"
+    "id": "zibra:digimonweb_ja~zeist"
   },
   {
-    "name": "KLZ9",
-    "title": "Klz9",
-    "lang": "ja",
-    "domain": "klz9.com",
-    "family": "generic",
-    "is_broken": false,
-    "is_nsfw": false,
-    "id": "zibra:klz9~generic"
-  },
-  {
-    "name": "FURYOSOCIETY",
-    "title": "FuryoSociety",
-    "lang": "fr",
-    "domain": "furyosociety.com",
+    "name": "TEAMX",
+    "title": "Team X",
+    "lang": "ar",
+    "domain": "fareeqx.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:furyosociety~madara"
+    "id": "zibra:teamx_ar~madara"
   },
   {
-    "name": "FURYOSOCIETY",
-    "title": "FuryoSociety",
-    "lang": "fr",
-    "domain": "furyosociety.com",
+    "name": "TEAMX",
+    "title": "Team X",
+    "lang": "ar",
+    "domain": "fareeqx.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:furyosociety~mangareader"
+    "id": "zibra:teamx_ar~mangareader"
   },
   {
-    "name": "FURYOSOCIETY",
-    "title": "FuryoSociety",
-    "lang": "fr",
-    "domain": "furyosociety.com",
+    "name": "TEAMX",
+    "title": "Team X",
+    "lang": "ar",
+    "domain": "fareeqx.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:furyosociety~zeist"
+    "id": "zibra:teamx_ar~zeist"
   },
   {
-    "name": "MANGAKAWAII",
-    "title": "MangaKawaii Fr",
-    "lang": "fr",
-    "domain": "mangakawaii.io",
+    "name": "REUOMANGA",
+    "title": "REUO MANGA",
+    "lang": "ar",
+    "domain": "mgadoji.blogspot.com",
     "family": "madara",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangakawaii~madara"
+    "id": "zibra:reuomanga_ar~madara"
   },
   {
-    "name": "MANGAKAWAII",
-    "title": "MangaKawaii Fr",
-    "lang": "fr",
-    "domain": "mangakawaii.io",
+    "name": "REUOMANGA",
+    "title": "REUO MANGA",
+    "lang": "ar",
+    "domain": "mgadoji.blogspot.com",
     "family": "mangareader",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangakawaii~mangareader"
+    "id": "zibra:reuomanga_ar~mangareader"
   },
   {
-    "name": "MANGAKAWAII",
-    "title": "MangaKawaii Fr",
-    "lang": "fr",
-    "domain": "mangakawaii.io",
+    "name": "DESPAIRMANGA",
+    "title": "Despair Manga",
+    "lang": "ar",
+    "domain": "despair-world.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:despairmanga_ar~madara"
+  },
+  {
+    "name": "DESPAIRMANGA",
+    "title": "Despair Manga",
+    "lang": "ar",
+    "domain": "despair-world.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:despairmanga_ar~mangareader"
+  },
+  {
+    "name": "DESPAIRMANGA",
+    "title": "Despair Manga",
+    "lang": "ar",
+    "domain": "despair-world.com",
     "family": "zeist",
     "is_broken": false,
     "is_nsfw": false,
-    "id": "zibra:mangakawaii~zeist"
+    "id": "zibra:despairmanga_ar~zeist"
+  },
+  {
+    "name": "ESHADOW",
+    "title": "EShadow",
+    "lang": "ar",
+    "domain": "shadowss.net",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:eshadow_ar~madara"
+  },
+  {
+    "name": "ESHADOW",
+    "title": "EShadow",
+    "lang": "ar",
+    "domain": "shadowss.net",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:eshadow_ar~mangareader"
+  },
+  {
+    "name": "ESHADOW",
+    "title": "EShadow",
+    "lang": "ar",
+    "domain": "shadowss.net",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:eshadow_ar~zeist"
+  },
+  {
+    "name": "ARIATOON",
+    "title": "AriaToon",
+    "lang": "ar",
+    "domain": "ariatoon.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ariatoon_ar~madara"
+  },
+  {
+    "name": "ARIATOON",
+    "title": "AriaToon",
+    "lang": "ar",
+    "domain": "ariatoon.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ariatoon_ar~mangareader"
+  },
+  {
+    "name": "ARIATOON",
+    "title": "AriaToon",
+    "lang": "ar",
+    "domain": "ariatoon.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ariatoon_ar~zeist"
+  },
+  {
+    "name": "MANGATIK",
+    "title": "MangaTik",
+    "lang": "ar",
+    "domain": "mangatik.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangatik_ar~madara"
+  },
+  {
+    "name": "MANGATIK",
+    "title": "MangaTik",
+    "lang": "ar",
+    "domain": "mangatik.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangatik_ar~mangareader"
+  },
+  {
+    "name": "MANGATIK",
+    "title": "MangaTik",
+    "lang": "ar",
+    "domain": "mangatik.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangatik_ar~zeist"
+  },
+  {
+    "name": "MISTSCANS",
+    "title": "Mist Scans",
+    "lang": "en",
+    "domain": "mistscans.org",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mistscans_en~madara"
+  },
+  {
+    "name": "MISTSCANS",
+    "title": "Mist Scans",
+    "lang": "en",
+    "domain": "mistscans.org",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mistscans_en~mangareader"
+  },
+  {
+    "name": "MISTSCANS",
+    "title": "Mist Scans",
+    "lang": "en",
+    "domain": "mistscans.org",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mistscans_en~zeist"
+  },
+  {
+    "name": "KAPPABEAST",
+    "title": "KappaBeast",
+    "lang": "en",
+    "domain": "kappabeast.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kappabeast_en~madara"
+  },
+  {
+    "name": "KAPPABEAST",
+    "title": "KappaBeast",
+    "lang": "en",
+    "domain": "kappabeast.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kappabeast_en~mangareader"
+  },
+  {
+    "name": "KAPPABEAST",
+    "title": "KappaBeast",
+    "lang": "en",
+    "domain": "kappabeast.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kappabeast_en~zeist"
+  },
+  {
+    "name": "WETRIEDTLS",
+    "title": "We Tried TLS",
+    "lang": "en",
+    "domain": "wetriedtls.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:wetriedtls_en~madara"
+  },
+  {
+    "name": "WETRIEDTLS",
+    "title": "We Tried TLS",
+    "lang": "en",
+    "domain": "wetriedtls.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:wetriedtls_en~mangareader"
+  },
+  {
+    "name": "WETRIEDTLS",
+    "title": "We Tried TLS",
+    "lang": "en",
+    "domain": "wetriedtls.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:wetriedtls_en~zeist"
+  },
+  {
+    "name": "DIVASCANS",
+    "title": "DivaScans",
+    "lang": "en",
+    "domain": "divascans.org",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:divascans_en~madara"
+  },
+  {
+    "name": "DIVASCANS",
+    "title": "DivaScans",
+    "lang": "en",
+    "domain": "divascans.org",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:divascans_en~mangareader"
+  },
+  {
+    "name": "DIVASCANS",
+    "title": "DivaScans",
+    "lang": "en",
+    "domain": "divascans.org",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:divascans_en~zeist"
+  },
+  {
+    "name": "MKISSA",
+    "title": "Mkissa",
+    "lang": "en",
+    "domain": "mkissa.to",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mkissa_en~madara"
+  },
+  {
+    "name": "MKISSA",
+    "title": "Mkissa",
+    "lang": "en",
+    "domain": "mkissa.to",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mkissa_en~mangareader"
+  },
+  {
+    "name": "MKISSA",
+    "title": "Mkissa",
+    "lang": "en",
+    "domain": "mkissa.to",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mkissa_en~zeist"
+  },
+  {
+    "name": "ITHINKILIKEYOU",
+    "title": "IThinkILikeYou",
+    "lang": "en",
+    "domain": "ithinkilikeyou.net",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ithinkilikeyou_en~madara"
+  },
+  {
+    "name": "ITHINKILIKEYOU",
+    "title": "IThinkILikeYou",
+    "lang": "en",
+    "domain": "ithinkilikeyou.net",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ithinkilikeyou_en~mangareader"
+  },
+  {
+    "name": "ITHINKILIKEYOU",
+    "title": "IThinkILikeYou",
+    "lang": "en",
+    "domain": "ithinkilikeyou.net",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ithinkilikeyou_en~zeist"
+  },
+  {
+    "name": "MANGAKATANA",
+    "title": "MangaKatana",
+    "lang": "en",
+    "domain": "mangakatana.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangakatana_en~madara"
+  },
+  {
+    "name": "MANGAKATANA",
+    "title": "MangaKatana",
+    "lang": "en",
+    "domain": "mangakatana.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangakatana_en~mangareader"
+  },
+  {
+    "name": "MANGAKATANA",
+    "title": "MangaKatana",
+    "lang": "en",
+    "domain": "mangakatana.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangakatana_en~zeist"
+  },
+  {
+    "name": "MANGAONI",
+    "title": "MangaOni",
+    "lang": "es",
+    "domain": "manga-oni.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaoni_es~madara"
+  },
+  {
+    "name": "MANGAONI",
+    "title": "MangaOni",
+    "lang": "es",
+    "domain": "manga-oni.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaoni_es~mangareader"
+  },
+  {
+    "name": "MANGAONI",
+    "title": "MangaOni",
+    "lang": "es",
+    "domain": "manga-oni.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaoni_es~zeist"
+  },
+  {
+    "name": "PLATINUMLILYSCAN",
+    "title": "Platinum Lily Scan",
+    "lang": "es",
+    "domain": "platinumlilyscan.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:platinumlilyscan_es~madara"
+  },
+  {
+    "name": "PLATINUMLILYSCAN",
+    "title": "Platinum Lily Scan",
+    "lang": "es",
+    "domain": "platinumlilyscan.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:platinumlilyscan_es~mangareader"
+  },
+  {
+    "name": "PLATINUMLILYSCAN",
+    "title": "Platinum Lily Scan",
+    "lang": "es",
+    "domain": "platinumlilyscan.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:platinumlilyscan_es~zeist"
+  },
+  {
+    "name": "TWOKINDS",
+    "title": "Twokinds \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u043e\u043c",
+    "lang": "ru",
+    "domain": "twokinds.ru",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:twokinds_ru~madara"
+  },
+  {
+    "name": "TWOKINDS",
+    "title": "Twokinds \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u043e\u043c",
+    "lang": "ru",
+    "domain": "twokinds.ru",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:twokinds_ru~mangareader"
+  },
+  {
+    "name": "TWOKINDS",
+    "title": "Twokinds \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u043e\u043c",
+    "lang": "ru",
+    "domain": "twokinds.ru",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:twokinds_ru~zeist"
+  },
+  {
+    "name": "SENKURO",
+    "title": "Senkuro",
+    "lang": "ru",
+    "domain": "senkuro.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:senkuro_ru~madara"
+  },
+  {
+    "name": "SENKURO",
+    "title": "Senkuro",
+    "lang": "ru",
+    "domain": "senkuro.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:senkuro_ru~mangareader"
+  },
+  {
+    "name": "SENKURO",
+    "title": "Senkuro",
+    "lang": "ru",
+    "domain": "senkuro.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:senkuro_ru~zeist"
+  },
+  {
+    "name": "DESU",
+    "title": "Desu",
+    "lang": "ru",
+    "domain": "desu.uno",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:desu_ru~madara"
+  },
+  {
+    "name": "DESU",
+    "title": "Desu",
+    "lang": "ru",
+    "domain": "desu.uno",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:desu_ru~mangareader"
+  },
+  {
+    "name": "DESU",
+    "title": "Desu",
+    "lang": "ru",
+    "domain": "desu.uno",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:desu_ru~zeist"
+  },
+  {
+    "name": "KOMIKAPK",
+    "title": "KomikAPK",
+    "lang": "id",
+    "domain": "komikapk.app",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:komikapk_id~madara"
+  },
+  {
+    "name": "KOMIKAPK",
+    "title": "KomikAPK",
+    "lang": "id",
+    "domain": "komikapk.app",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:komikapk_id~mangareader"
+  },
+  {
+    "name": "KOMIKAPK",
+    "title": "KomikAPK",
+    "lang": "id",
+    "domain": "komikapk.app",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:komikapk_id~zeist"
+  },
+  {
+    "name": "LAGOONSCANS",
+    "title": "Lagoon Scans",
+    "lang": "en",
+    "domain": "lagoonscans.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lagoonscans_en~madara"
+  },
+  {
+    "name": "LAGOONSCANS",
+    "title": "Lagoon Scans",
+    "lang": "en",
+    "domain": "lagoonscans.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lagoonscans_en~zeist"
+  },
+  {
+    "name": "GREEDSCANS",
+    "title": "Greed Scans",
+    "lang": "en",
+    "domain": "greedscans.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:greedscans_en~madara"
+  },
+  {
+    "name": "GREEDSCANS",
+    "title": "Greed Scans",
+    "lang": "en",
+    "domain": "greedscans.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:greedscans_en~zeist"
+  },
+  {
+    "name": "ARENASCANS",
+    "title": "Arenascans",
+    "lang": "en",
+    "domain": "arenascan.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:arenascans_en~madara"
+  },
+  {
+    "name": "ARENASCANS",
+    "title": "Arenascans",
+    "lang": "en",
+    "domain": "arenascan.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:arenascans_en~zeist"
+  },
+  {
+    "name": "YOMUMANGAS",
+    "title": "Yomu Mangas",
+    "lang": "pt",
+    "domain": "yomumangas.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yomumangas_pt~madara"
+  },
+  {
+    "name": "YOMUMANGAS",
+    "title": "Yomu Mangas",
+    "lang": "pt",
+    "domain": "yomumangas.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yomumangas_pt~mangareader"
+  },
+  {
+    "name": "YOMUMANGAS",
+    "title": "Yomu Mangas",
+    "lang": "pt",
+    "domain": "yomumangas.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yomumangas_pt~zeist"
+  },
+  {
+    "name": "LUNARMANGA",
+    "title": "Lunar Manga",
+    "lang": "all",
+    "domain": "lunarx.to",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lunarmanga_all~madara"
+  },
+  {
+    "name": "LUNARMANGA",
+    "title": "Lunar Manga",
+    "lang": "all",
+    "domain": "lunarx.to",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lunarmanga_all~mangareader"
+  },
+  {
+    "name": "LUNARMANGA",
+    "title": "Lunar Manga",
+    "lang": "all",
+    "domain": "lunarx.to",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:lunarmanga_all~zeist"
+  },
+  {
+    "name": "DILARTUBE",
+    "title": "Dilar Tube",
+    "lang": "ar",
+    "domain": "v2.dilar.tube",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dilartube_ar~madara"
+  },
+  {
+    "name": "DILARTUBE",
+    "title": "Dilar Tube",
+    "lang": "ar",
+    "domain": "v2.dilar.tube",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dilartube_ar~mangareader"
+  },
+  {
+    "name": "DILARTUBE",
+    "title": "Dilar Tube",
+    "lang": "ar",
+    "domain": "v2.dilar.tube",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dilartube_ar~zeist"
+  },
+  {
+    "name": "YURIONLINE",
+    "title": "YuriOnline",
+    "lang": "es",
+    "domain": "yuri-online.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yurionline_es~mangareader"
+  },
+  {
+    "name": "YURIONLINE",
+    "title": "YuriOnline",
+    "lang": "es",
+    "domain": "yuri-online.com",
+    "family": "zeist",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yurionline_es~zeist"
   }
 ]
