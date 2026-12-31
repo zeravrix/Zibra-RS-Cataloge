@@ -226,6 +226,41 @@ impl LiveSourceRegistry {
         }
     }
 
+    /// Call when a source fails. If its site redirects elsewhere and the new address lists
+    /// titles, saves that address and returns the rebuilt registry.
+    pub async fn follow_move(
+        &self,
+        source_id: &str,
+        client: &reqwest::Client,
+        store: &zibra_core::AppSettingsStore,
+        library: Option<Arc<zibra_core::LibraryStore>>,
+    ) -> Option<Self> {
+        let old = self.get(source_id)?.base_url().to_string();
+        let landed = client.get(&old).send().await.ok()?.error_for_status().ok()?;
+        let host = moved_host(&old, landed.url())?;
+        if zibra_core::net::reaches_private(landed.url().as_str()).await {
+            return None;
+        }
+        let mut settings = store.load();
+        settings.custom_source_domains.insert(source_id.to_string(), host.clone());
+        let registry = Self::new_with_client_settings_and_library(client.clone(), &settings, library);
+        let source = registry.get(source_id)?;
+        // Some sources use a fixed API and ignore custom addresses.
+        if crate::catalog::host_key(source.base_url()) != crate::catalog::host_key(&format!("https://{host}")) {
+            return None;
+        }
+        // Parked pages and invite links also redirect, but list nothing.
+        if source.latest(1).await.ok()?.items.is_empty() {
+            return None;
+        }
+        store
+            .update(|s| {
+                s.custom_source_domains.insert(source_id.to_string(), host);
+            })
+            .ok()?;
+        Some(registry)
+    }
+
     pub fn get(&self, id: &str) -> Option<Arc<dyn Source>> {
         self.source_map.get(id).cloned()
     }
@@ -344,5 +379,22 @@ impl LiveSourceRegistry {
             }
         }
         combined
+    }
+}
+
+/// The new host, if `landed` is an HTTPS address on a different site than `old`.
+fn moved_host(old: &str, landed: &url::Url) -> Option<String> {
+    let host = landed.host_str().filter(|_| landed.scheme() == "https")?;
+    (crate::catalog::host_key(old) != crate::catalog::host_key(landed.as_str())).then(|| host.to_string())
+}
+
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn only_a_different_https_site_counts_as_a_move() {
+        let moved = |to: &str| super::moved_host("https://mangalik.net", &url::Url::parse(to).unwrap());
+        assert_eq!(moved("https://mangaleknet.com/").as_deref(), Some("mangaleknet.com"));
+        assert_eq!(moved("https://www.mangalik.net/home"), None);
+        assert_eq!(moved("http://mangaleknet.com/"), None);
     }
 }

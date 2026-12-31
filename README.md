@@ -58,3 +58,7 @@ cargo run --release -p zibra-sources --example health > health.tsv
 ## License
 
 This project is licensed under the **GNU General Public License v3.0**.
+
+## Moved sites
+
+When a source fails, call `LiveSourceRegistry::follow_move`. It follows the site's redirect, keeps the new address only if it lists titles, and returns the rebuilt registry.
