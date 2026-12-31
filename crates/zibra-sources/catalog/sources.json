@@ -359,10 +359,9 @@
     "title": "Kiryuu",
     "lang": "id",
     "domain": "kiryuu.io",
-    "family": "mangareader",
+    "family": "madara",
     "is_broken": false,
-    "is_nsfw": false,
-    "list_path": "/manga/"
+    "is_nsfw": false
   },
   {
     "name": "SEKAIKOMIK",
@@ -929,10 +928,9 @@
     "title": "Natsu",
     "lang": "id",
     "domain": "natsu.id",
-    "family": "mangareader",
+    "family": "madara",
     "is_broken": false,
-    "is_nsfw": false,
-    "list_path": "/manga"
+    "is_nsfw": false
   },
   {
     "name": "AINZSCANS",
