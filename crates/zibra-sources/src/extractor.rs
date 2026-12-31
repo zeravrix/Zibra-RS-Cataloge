@@ -33,8 +33,9 @@ static TS_READER_REGEX: Lazy<Regex> = Lazy::new(|| {
     Regex::new(r#"(?s)ts_reader\.run\s*\(\s*(\{.*?\})\s*\)"#).unwrap()
 });
 static CHAPTER_PRELOADED_REGEX: Lazy<Regex> = Lazy::new(|| {
-    Regex::new(r#"(?s)(?:chapter_preloaded_images|chapter_images|image_list|pages_list|reader_images|chapImages)\s*=\s*(\[.*?\])"#).unwrap()
+    Regex::new(r#"(?s)(?:chapter_preloaded_images|chapter_images|image_list|pages_list|reader_images|chapImages|var pages)\s*=\s*(\[.*?\])"#).unwrap()
 });
+static KEYOAPP_CDN_REGEX: Lazy<Regex> = Lazy::new(|| Regex::new(r"realUrl\s*=\s*`[^`]+//([^/`]+)").unwrap());
 static EMBEDDED_IMG_URL_REGEX: Lazy<Regex> = Lazy::new(|| {
     Regex::new(r#"https?://[^"'\s<>\\]+\.(?:webp|jpg|jpeg|png|avif)(?:\?[^"'\s<>\\]*)?"#).unwrap()
 });
@@ -266,9 +267,10 @@ pub fn extract_chapter_pages(
         if let Some(caps) = CHAPTER_PRELOADED_REGEX.captures(html) {
             if let Some(json_str) = caps.get(1) {
                 let cleaned = json_str.as_str().replace("\\/", "/");
-                if let Ok(arr) = serde_json::from_str::<Vec<String>>(&cleaned) {
-                    for u in arr {
-                        if let Some(res) = resolve_url(chapter_url, &u) {
+                if let Ok(arr) = serde_json::from_str::<Vec<serde_json::Value>>(&cleaned) {
+                    // Plain strings, or FoolSlide's {"url": ...} objects.
+                    for u in arr.iter().filter_map(|v| v.as_str().or_else(|| v["url"].as_str())) {
+                        if let Some(res) = resolve_url(chapter_url, u) {
                             if !is_junk_asset(&res) {
                                 urls.push(res);
                             }
@@ -276,6 +278,14 @@ pub fn extract_chapter_pages(
                     }
                 }
             }
+        }
+    }
+
+    // Keyoapp puts only an image id on each page; the CDN host is in a script.
+    if urls.is_empty() {
+        if let (Some(host), Ok(sel)) = (KEYOAPP_CDN_REGEX.captures(html), Selector::parse("#pages > img[uid]")) {
+            let doc = Html::parse_document(html);
+            urls.extend(doc.select(&sel).filter_map(|el| el.value().attr("uid")).map(|uid| format!("https://{}/uploads/{uid}", &host[1])));
         }
     }
 
@@ -682,5 +692,17 @@ mod tests {
         assert_eq!(parse_chapter_number("فصل 12"), Some(12.0));
         assert_eq!(parse_chapter_number("Episode 7"), Some(7.0));
         assert_eq!(parse_chapter_number("42"), Some(42.0));
+    }
+}
+
+#[cfg(test)]
+mod ported_reader_tests {
+    use super::*;
+
+    #[test]
+    fn foolslide_and_keyoapp_pages() {
+        let urls = |h: &str| extract_chapter_pages(h, "https://a.test/c/1", "img.none", &HashMap::new()).into_iter().map(|p| p.image_url).collect::<Vec<_>>();
+        assert_eq!(urls(r#"<script>var pages = [{"url":"https:\/\/a.test\/1.jpg"}];</script>"#), ["https://a.test/1.jpg"]);
+        assert_eq!(urls(r#"<div id="pages"><img uid="x1"></div><script>let realUrl = `https://cdn.test/uploads/${id}`;</script>"#), ["https://cdn.test/uploads/x1"]);
     }
 }

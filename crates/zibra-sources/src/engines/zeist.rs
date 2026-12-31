@@ -12,7 +12,7 @@ use std::collections::{HashMap, HashSet};
 use zibra_core::{Chapter, Manga, MangaPage, SourceTag};
 
 static CL_LOAD_REGEX: Lazy<Regex> =
-    Lazy::new(|| Regex::new(r#"(?i)cl\.load\s*\(\s*[^)]*?['"]([^'"]+)['"]"#).unwrap());
+    Lazy::new(|| Regex::new(r#"(?i)(?:cl\.load\s*\(\s*[^)]*?|clwd\.run\s*\(\s*|\blabel\s*=\s*)['"]([^'"]+)['"]"#).unwrap());
 static LABEL_SEL: Lazy<Selector> =
     Lazy::new(|| Selector::parse(".post-labels a, a[rel='tag'], .tags a, a[href*='/search/label/']").unwrap());
 static CH_CONTAINER_SEL: Lazy<Selector> = Lazy::new(|| {
