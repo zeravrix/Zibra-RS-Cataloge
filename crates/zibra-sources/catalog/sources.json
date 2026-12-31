@@ -12216,5 +12216,832 @@
     "family": "generic",
     "is_broken": true,
     "is_nsfw": false
+  },
+  {
+    "name": "BUNMANGA",
+    "title": "Bun Manga",
+    "lang": "en",
+    "domain": "bunmanga.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:bunmanga_en"
+  },
+  {
+    "name": "MANHUAPLUSTOP",
+    "title": "ManhuaPlus.top",
+    "lang": "en",
+    "domain": "manhuaplus.top",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:manhuaplustop_en"
+  },
+  {
+    "name": "KAYNSCANS",
+    "title": "Kayn Scans",
+    "lang": "en",
+    "domain": "kaynscans.com",
+    "family": "vinetheme",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kaynscans_en"
+  },
+  {
+    "name": "JNOVEL",
+    "title": "J-Novel",
+    "lang": "en",
+    "domain": "j-novel.club",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:jnovel_en"
+  },
+  {
+    "name": "ORIONSCANS",
+    "title": "Orion Scans",
+    "lang": "en",
+    "domain": "orion-scans.com",
+    "family": "iken",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:orionscans_en"
+  },
+  {
+    "name": "AKAZASCANS",
+    "title": "Akaza Scans",
+    "lang": "en",
+    "domain": "akazascans.org",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:akazascans_en"
+  },
+  {
+    "name": "READBLEACHMANGAONLINE",
+    "title": "Read Bleach Manga Online",
+    "lang": "en",
+    "domain": "ww8.readbleachmanga.com",
+    "family": "mangacatalog",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:readbleachmangaonline_en"
+  },
+  {
+    "name": "ORIYAMI",
+    "title": "OriYami",
+    "lang": "en",
+    "domain": "oriyami.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:oriyami_en"
+  },
+  {
+    "name": "KAIJIMANGAONLINE",
+    "title": "Kaiji Manga Online",
+    "lang": "en",
+    "domain": "w9.kaijimanga.com",
+    "family": "solomanga",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kaijimangaonline_en"
+  },
+  {
+    "name": "MANGAYI",
+    "title": "MangaYi",
+    "lang": "en",
+    "domain": "mangayi.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangayi_en"
+  },
+  {
+    "name": "TOONGRAB",
+    "title": "ToonGrab",
+    "lang": "en",
+    "domain": "toongrab.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:toongrab_en"
+  },
+  {
+    "name": "NOVATOON",
+    "title": "Novatoon",
+    "lang": "en",
+    "domain": "novatoon.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:novatoon_en"
+  },
+  {
+    "name": "OTRANSLATIONS",
+    "title": "O Translations",
+    "lang": "en",
+    "domain": "otl.moe",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:otranslations_en"
+  },
+  {
+    "name": "BAETOON",
+    "title": "Baetoon",
+    "lang": "en",
+    "domain": "baetoon.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:baetoon_en"
+  },
+  {
+    "name": "RURIDRAGONMANGAONLINE",
+    "title": "RuriDragon Manga Online",
+    "lang": "en",
+    "domain": "w2.ruridragon.com",
+    "family": "solomanga",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ruridragonmangaonline_en"
+  },
+  {
+    "name": "ASTERSCANS",
+    "title": "Aster Scans",
+    "lang": "en",
+    "domain": "asterscans.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:asterscans_en"
+  },
+  {
+    "name": "MANGACK",
+    "title": "Mangack",
+    "lang": "en",
+    "domain": "mangack.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangack_en"
+  },
+  {
+    "name": "THEGIRLFROMRANDOMCHATTINGMANGAONLINE",
+    "title": "The Girl from Random Chatting Manga Online",
+    "lang": "en",
+    "domain": "thegirlfromrandomchatting.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:thegirlfromrandomchattingmangaonline_en"
+  },
+  {
+    "name": "ELFTOON",
+    "title": "Elf Toon",
+    "lang": "en",
+    "domain": "elftoon.net",
+    "family": "vinetheme",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:elftoon_en"
+  },
+  {
+    "name": "SANASCANS",
+    "title": "Sana Scans",
+    "lang": "en",
+    "domain": "sanascans.com",
+    "family": "iken",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:sanascans_en"
+  },
+  {
+    "name": "KILLSIXBILLIONDEMONS",
+    "title": "Kill Six Billion Demons",
+    "lang": "en",
+    "domain": "killsixbilliondemons.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:killsixbilliondemons_en"
+  },
+  {
+    "name": "NYXSCANS",
+    "title": "Nyx Scans",
+    "lang": "en",
+    "domain": "nyxscans.com",
+    "family": "iken",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nyxscans_en"
+  },
+  {
+    "name": "RINKOCOMICS",
+    "title": "Rinko Comics",
+    "lang": "en",
+    "domain": "rinkocomics.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:rinkocomics_en"
+  },
+  {
+    "name": "GAKAMANGAS",
+    "title": "GakaMangas",
+    "lang": "en",
+    "domain": "gakamangas.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:gakamangas_en"
+  },
+  {
+    "name": "VALIRSCANS",
+    "title": "Valir Scans",
+    "lang": "en",
+    "domain": "valirscans.org",
+    "family": "vinetheme",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:valirscans_en"
+  },
+  {
+    "name": "NYRAXMANGA",
+    "title": "Nyrax Manga",
+    "lang": "en",
+    "domain": "nyraxmanga.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:nyraxmanga_en"
+  },
+  {
+    "name": "RITHARSCANS",
+    "title": "RitharScans",
+    "lang": "en",
+    "domain": "ritharscans.com",
+    "family": "keyoapp",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ritharscans_en"
+  },
+  {
+    "name": "EVASCANS",
+    "title": "Eva Scans",
+    "lang": "en",
+    "domain": "evascans.net",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "list_path": "series",
+    "id": "zibra:evascans_en"
+  },
+  {
+    "name": "CLOWNCORPS",
+    "title": "Clown Corps",
+    "lang": "en",
+    "domain": "clowncorps.net",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:clowncorps_en"
+  },
+  {
+    "name": "THEINTERPRETATIONOFSHADOWS",
+    "title": "The Interpretation of Shadows",
+    "lang": "en",
+    "domain": "tioscomic.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:theinterpretationofshadows_en"
+  },
+  {
+    "name": "MANGACHERRI",
+    "title": "MangaCherri",
+    "lang": "en",
+    "domain": "mangacherri.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangacherri_en"
+  },
+  {
+    "name": "TOWEROFGODMANGAONLINE",
+    "title": "Tower Of God Manga Online",
+    "lang": "en",
+    "domain": "w85.thetowerofgod.com",
+    "family": "mangacatalog",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:towerofgodmangaonline_en"
+  },
+  {
+    "name": "MANGAMIKANUNORIGINAL",
+    "title": "MangaMikan (unoriginal)",
+    "lang": "en",
+    "domain": "mangamikan.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangamikanunoriginal_en"
+  },
+  {
+    "name": "MADARASCANS",
+    "title": "Madara Scans",
+    "lang": "en",
+    "domain": "madarascans.net",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "list_path": "series",
+    "id": "zibra:madarascans_en"
+  },
+  {
+    "name": "ICHICOMI",
+    "title": "Ichicomi",
+    "lang": "ja",
+    "domain": "ichicomi.com",
+    "family": "gigaviewer",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ichicomi_ja"
+  },
+  {
+    "name": "MAGCOMI",
+    "title": "MAGCOMI",
+    "lang": "ja",
+    "domain": "magcomi.com",
+    "family": "gigaviewer",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:magcomi_ja"
+  },
+  {
+    "name": "COMICYOURS",
+    "title": "Comic Y-OURs",
+    "lang": "ja",
+    "domain": "comic-y-ours.com",
+    "family": "gigaviewer",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicyours_ja"
+  },
+  {
+    "name": "TONARINOYOUNGJUMP",
+    "title": "Tonari no Young Jump",
+    "lang": "ja",
+    "domain": "tonarinoyj.jp",
+    "family": "gigaviewer",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:tonarinoyoungjump_ja"
+  },
+  {
+    "name": "MANGATIMESQUARE",
+    "title": "Manga Time Square",
+    "lang": "ja",
+    "domain": "mangatime-square.com",
+    "family": "gigaviewer",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangatimesquare_ja"
+  },
+  {
+    "name": "KMANSIN09",
+    "title": "Kmansin09",
+    "lang": "ja",
+    "domain": "kmansin09.top",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:kmansin09_ja"
+  },
+  {
+    "name": "COMICACTION",
+    "title": "Comic Action",
+    "lang": "ja",
+    "domain": "comic-action.com",
+    "family": "gigaviewer",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicaction_ja"
+  },
+  {
+    "name": "COMICDAYS",
+    "title": "Comic Days",
+    "lang": "ja",
+    "domain": "comic-days.com",
+    "family": "gigaviewer",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicdays_ja"
+  },
+  {
+    "name": "COMICGARDO",
+    "title": "Comic Gardo",
+    "lang": "ja",
+    "domain": "comic-gardo.com",
+    "family": "gigaviewer",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comicgardo_ja"
+  },
+  {
+    "name": "RAKUENTRANSLATIONS",
+    "title": "Rakuen Translations",
+    "lang": "es",
+    "domain": "rakuentranslations.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:rakuentranslations_es"
+  },
+  {
+    "name": "INVENTARIOOCULTO",
+    "title": "Inventario Oculto",
+    "lang": "es",
+    "domain": "inventariooculto.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:inventariooculto_es"
+  },
+  {
+    "name": "MONOPOLYSCAN",
+    "title": "Monopoly Scan",
+    "lang": "es",
+    "domain": "monopolymanhua.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:monopolyscan_es"
+  },
+  {
+    "name": "INMORTALSCAN",
+    "title": "Inmortal Scan",
+    "lang": "es",
+    "domain": "scan-inmortal.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "list_path": "mg",
+    "id": "zibra:inmortalscan_es"
+  },
+  {
+    "name": "TAURUSFANSUB",
+    "title": "Taurus Fansub",
+    "lang": "es",
+    "domain": "lectortaurus.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:taurusfansub_es"
+  },
+  {
+    "name": "ASTRAMANGA",
+    "title": "AstraManga",
+    "lang": "ru",
+    "domain": "astramanga.org",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:astramanga_ru"
+  },
+  {
+    "name": "TRUYENTUOITHO",
+    "title": "TruyenTuoiTho",
+    "lang": "vi",
+    "domain": "truyentuoitho.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:truyentuoitho_vi"
+  },
+  {
+    "name": "COTRUYENDAY",
+    "title": "CoTruyenDay",
+    "lang": "vi",
+    "domain": "cotruyenday1.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:cotruyenday_vi"
+  },
+  {
+    "name": "MANGASKA",
+    "title": "Mangas Kaï",
+    "lang": "fr",
+    "domain": "mangaskai.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangaska_fr"
+  },
+  {
+    "name": "SCANREADER",
+    "title": "Scan Reader",
+    "lang": "fr",
+    "domain": "scanreader.net",
+    "family": "scanreader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:scanreader_fr"
+  },
+  {
+    "name": "MANGANOVA",
+    "title": "MangaNova",
+    "lang": "fr",
+    "domain": "manga-nova.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:manganova_fr"
+  },
+  {
+    "name": "DASSOUSCAN",
+    "title": "Dassou Scan",
+    "lang": "fr",
+    "domain": "dassouscan.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:dassouscan_fr"
+  },
+  {
+    "name": "BACAKOMIK",
+    "title": "BacaKomik",
+    "lang": "id",
+    "domain": "bacakomik.cx",
+    "family": "komikindo",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:bacakomik_id"
+  },
+  {
+    "name": "KOMIKUCOM",
+    "title": "Komiku.com",
+    "lang": "id",
+    "domain": "01.komiku.asia",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:komikucom_id"
+  },
+  {
+    "name": "BACAMI",
+    "title": "Bacami",
+    "lang": "id",
+    "domain": "v1.bacami.site",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:bacami_id"
+  },
+  {
+    "name": "ANIMESHINIGAMI",
+    "title": "AnimeShinigami",
+    "lang": "it",
+    "domain": "animeshinigami.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:animeshinigami_it"
+  },
+  {
+    "name": "UTSUKUSHII",
+    "title": "Utsukushii",
+    "lang": "bg",
+    "domain": "utsukushii-bg.com",
+    "family": "mmrcms",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:utsukushii_bg"
+  },
+  {
+    "name": "FLASHMANGA",
+    "title": "Flash-Manga",
+    "lang": "th",
+    "domain": "flash-manga.net",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:flashmanga_th"
+  },
+  {
+    "name": "DOODMANGA",
+    "title": "Doodmanga",
+    "lang": "th",
+    "domain": "doodmanga.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:doodmanga_th"
+  },
+  {
+    "name": "RYAMANGA",
+    "title": "Rüya Manga",
+    "lang": "tr",
+    "domain": "ruyamanga2.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:ryamanga_tr"
+  },
+  {
+    "name": "FLORESSCANS",
+    "title": "Flores Scans",
+    "lang": "tr",
+    "domain": "floresscans.com",
+    "family": "golgebahcesi",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:floresscans_tr"
+  },
+  {
+    "name": "SAGZELLIK",
+    "title": "Saç Güzellik",
+    "lang": "tr",
+    "domain": "sacguzellik.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "list_path": "seri-oku",
+    "id": "zibra:sagzellik_tr"
+  },
+  {
+    "name": "MANGALIVREBLOG",
+    "title": "Manga Livre Blog",
+    "lang": "pt",
+    "domain": "mangalivre.blog",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangalivreblog_pt"
+  },
+  {
+    "name": "GODA",
+    "title": "GoDa",
+    "lang": "zh",
+    "domain": "baozimh.org",
+    "family": "goda",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:goda_zh"
+  },
+  {
+    "name": "GUAZIMANHUA",
+    "title": "Guazimanhua",
+    "lang": "zh",
+    "domain": "guazimanhua.com",
+    "family": "generic",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:guazimanhua_zh"
+  },
+  {
+    "name": "3ASQ",
+    "title": "3asq",
+    "lang": "ar",
+    "domain": "3asq.online",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:3asq_ar"
+  },
+  {
+    "name": "HIZOMANGA",
+    "title": "HizoManga",
+    "lang": "ar",
+    "domain": "hizomanga.net",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "list_path": "serie",
+    "id": "zibra:hizomanga_ar"
+  },
+  {
+    "name": "COMIZYIO",
+    "title": "Comizy.io",
+    "lang": "en",
+    "domain": "comizy.io",
+    "family": "mangak",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:comizyio_en"
+  },
+  {
+    "name": "MANGAKIO",
+    "title": "MangaKIO",
+    "lang": "en",
+    "domain": "mangak.io",
+    "family": "mangak",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangakio_en"
+  },
+  {
+    "name": "MANGAHERE",
+    "title": "MangaHere",
+    "lang": "en",
+    "domain": "mangahere.cc",
+    "family": "en",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangahere_en"
+  },
+  {
+    "name": "MANGAHUBIO",
+    "title": "MangaHubIO",
+    "lang": "en",
+    "domain": "mangahub.io",
+    "family": "mangahub",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangahubio_en"
+  },
+  {
+    "name": "MGREADLIKEMANGA",
+    "title": "MGRead (LikeManga)",
+    "lang": "en",
+    "domain": "mgread.io",
+    "family": "likemanga",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mgreadlikemanga_en"
+  },
+  {
+    "name": "THRIVE",
+    "title": "Thrive",
+    "lang": "id",
+    "domain": "thrive.moe",
+    "family": "id",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:thrive_id"
+  },
+  {
+    "name": "MADARASCANS",
+    "title": "Madara Scans",
+    "lang": "en",
+    "domain": "madarascans.com",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "list_path": "series",
+    "id": "zibra:madarascans_en"
+  },
+  {
+    "name": "BACAKOMIK",
+    "title": "BacaKomik",
+    "lang": "id",
+    "domain": "bacakomik.my",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "list_path": "daftar-komik",
+    "id": "zibra:bacakomik_id"
+  },
+  {
+    "name": "QISCANS",
+    "title": "Qi Scans",
+    "lang": "en",
+    "domain": "qimanhwa.com",
+    "family": "iken",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:qiscans_en"
+  },
+  {
+    "name": "MANGATUK",
+    "title": "MangaTuk",
+    "lang": "ar",
+    "domain": "mangatuk.com",
+    "family": "ar",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangatuk_ar"
+  },
+  {
+    "name": "BKKMANGA",
+    "title": "Bkkmanga",
+    "lang": "th",
+    "domain": "bkkmanga.com",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:bkkmanga_th"
+  },
+  {
+    "name": "YURIONAIR",
+    "title": "Yuri On Air",
+    "lang": "pt",
+    "domain": "yurionair.top",
+    "family": "madara",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:yurionair_pt"
   }
 ]
