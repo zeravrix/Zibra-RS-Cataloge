@@ -13041,5 +13041,15 @@
     "is_broken": false,
     "is_nsfw": false,
     "id": "zibra:yurionair_pt"
+  },
+  {
+    "name": "MANGARAMA",
+    "title": "Mangarama",
+    "lang": "uk",
+    "domain": "mangarama.com.ua",
+    "family": "mangareader",
+    "is_broken": false,
+    "is_nsfw": false,
+    "id": "zibra:mangarama_uk"
   }
 ]
